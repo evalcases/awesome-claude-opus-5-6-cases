@@ -10,7 +10,7 @@ The best real-world Claude Opus 5.6 outputs people posted, picked by [EvalCases]
 **Released:** 2026-12-20  
 **On EvalCases:** https://www.evalcases.com/models/claude-opus-5-6
 
-## Cases (19)
+## Cases (21)
 
 <table>
 <tr>
@@ -35,11 +35,15 @@ The best real-world Claude Opus 5.6 outputs people posted, picked by [EvalCases]
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/tuskedfriend-opus-5-6-multistyle-one-prompt"><img src="assets/thumbs/tuskedfriend-opus-5-6-multistyle-one-prompt.jpg" width="200" alt="Opus 5.6/Next + Blender: Multi-Style Animation in One Prompt"></a><br><a href="cases/tuskedfriend-opus-5-6-multistyle-one-prompt.md">Opus 5.6/Next + Blender: Multi-Style Animation in One Prompt</a> · 👍 226</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/vib3coded-opus-5-6-grand-prix-pencil-racing"><img src="assets/thumbs/vib3coded-opus-5-6-grand-prix-pencil-racing.jpg" width="200" alt="Grand Prix — Pencil Racing: 3D Colored-Pencil Formula 1 Game (Under 1 MB)"></a><br><a href="cases/vib3coded-opus-5-6-grand-prix-pencil-racing.md">Grand Prix — Pencil Racing: 3D Colored-Pencil Formula 1 Game (Under 1 MB)</a> · 👍 138</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorax-opus-5-6-blender-bicycle-wave"><img src="assets/thumbs/explorax-opus-5-6-blender-bicycle-wave.jpg" width="200" alt="Opus 5.6 + Blender: Bicycle Under Frozen Wave"></a><br><a href="cases/explorax-opus-5-6-blender-bicycle-wave.md">Opus 5.6 + Blender: Bicycle Under Frozen Wave</a> · 👍 108</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/earth-4-5-billion-year-history-threejs-opus-5-6"><img src="assets/thumbs/earth-4-5-billion-year-history-threejs-opus-5-6.jpg" width="200" alt="Butterfly's-Eye Flight Through 4.5 Billion Years of Earth's History"></a><br><a href="cases/earth-4-5-billion-year-history-threejs-opus-5-6.md">Butterfly's-Eye Flight Through 4.5 Billion Years of Earth's History</a> · 👍 114</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs"><img src="assets/thumbs/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs.jpg" width="200" alt="Golden-Hour New York City 4K 60fps Film in One 2,920-Line HTML File"></a><br><a href="cases/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs.md">Golden-Hour New York City 4K 60fps Film in One 2,920-Line HTML File</a> · 👍 97</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/earth-4-5-billion-year-history-threejs-opus-5-6"><img src="assets/thumbs/earth-4-5-billion-year-history-threejs-opus-5-6.jpg" width="200" alt="Butterfly's-Eye Flight Through 4.5 Billion Years of Earth's History"></a><br><a href="cases/earth-4-5-billion-year-history-threejs-opus-5-6.md">Butterfly's-Eye Flight Through 4.5 Billion Years of Earth's History</a> · 👍 114</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jakeronthia-claude-opus-5-6-2130225791388496179"><img src="assets/thumbs/jakeronthia-claude-opus-5-6-2130225791388496179.jpg" width="200" alt="Opus 5.6: This game was generare with 1 prompt"></a><br><a href="cases/jakeronthia-claude-opus-5-6-2130225791388496179.md">Opus 5.6: This game was generare with 1 prompt</a> · 👍 88</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs"><img src="assets/thumbs/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs.jpg" width="200" alt="Golden-Hour New York City 4K 60fps Film in One 2,920-Line HTML File"></a><br><a href="cases/aipulseda1ly-opus-5-6-nyc-golden-hour-threejs.md">Golden-Hour New York City 4K 60fps Film in One 2,920-Line HTML File</a> · 👍 49</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/n1njacodex-opus-5-6-hanami-gp-ukiyoe-racing"><img src="assets/thumbs/n1njacodex-opus-5-6-hanami-gp-ukiyoe-racing.jpg" width="200" alt="HANAMI GP — Sky Circuit: 3D Ukiyo-e Woodblock Arcade Racing Game (700 KB)"></a><br><a href="cases/n1njacodex-opus-5-6-hanami-gp-ukiyoe-racing.md">HANAMI GP — Sky Circuit: 3D Ukiyo-e Woodblock Arcade Racing Game (700 KB)</a> · 👍 50</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/jetbrains-opus-5-6-40s-4k-city-film-code"><img src="assets/thumbs/jetbrains-opus-5-6-40s-4k-city-film-code.jpg" width="200" alt="40-Second 4K Film of 37,000 Buildings Generated Entirely in Code"></a><br><a href="cases/jetbrains-opus-5-6-40s-4k-city-film-code.md">40-Second 4K Film of 37,000 Buildings Generated Entirely in Code</a> · 👍 53</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/lifesinger-opus-5-6-video"><img src="assets/thumbs/lifesinger-opus-5-6-video.jpg" width="200" alt="Opus 5.6 Video, Limited by the Writer's Text"></a><br><a href="cases/lifesinger-opus-5-6-video.md">Opus 5.6 Video, Limited by the Writer's Text</a> · 👍 33</td>
 </tr>
 </table>
