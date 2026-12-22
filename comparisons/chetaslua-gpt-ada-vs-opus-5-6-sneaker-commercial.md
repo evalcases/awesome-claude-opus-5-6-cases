@@ -10,7 +10,7 @@ Side-by-side one-shot comparison of GPT-Ada and Claude Opus 5.6 on the same pure
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | One-shot |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 38k views · 536 likes · 20 reposts · 156 bookmarks · 42 replies (as of 2026-12-22) |
+| Original post | 332k views · 2.3k likes · 89 reposts · 786 bookmarks · 115 replies (as of 2026-12-22) |
 
 ## Prompt
 

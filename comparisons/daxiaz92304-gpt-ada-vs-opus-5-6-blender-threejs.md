@@ -10,7 +10,7 @@ Top-and-bottom comparison of a rainy rally car cockpit scene created by GPT-Ada 
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Three.js |
 | Author | [@DaxiaZ92304](https://x.com/DaxiaZ92304) |
-| Original post | 11k views · 13 likes · 0 reposts · 4 bookmarks · 24 replies (as of 2026-12-22) |
+| Original post | 679k views · 1.4k likes · 58 reposts · 672 bookmarks · 601 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

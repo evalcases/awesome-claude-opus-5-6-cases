@@ -10,7 +10,7 @@ A playable 3D Formula 1 browser racing game styled like a handmade colored-penci
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Shader, Three.js |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 2.8k views · 70 likes · 15 reposts · 40 bookmarks · 28 replies (as of 2026-12-22) |
+| Original post | 6.7k views · 138 likes · 21 reposts · 61 bookmarks · 37 replies (as of 2026-12-22) |
 
 ## Prompt
 
