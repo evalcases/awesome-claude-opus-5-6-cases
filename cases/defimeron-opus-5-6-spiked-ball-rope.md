@@ -10,7 +10,7 @@ defimeron shows Opus 5.6 driving Blender to animate a spiked ball on a rope with
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@defimeron](https://x.com/defimeron) |
-| Original post | 174k views · 334 likes · 30 reposts · 313 bookmarks · 98 replies (as of 2026-12-21) |
+| Original post | 174k views · 334 likes · 30 reposts · 313 bookmarks · 98 replies (as of 2026-12-22) |
 
 ## Output
 
