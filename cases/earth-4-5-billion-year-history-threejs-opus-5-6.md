@@ -10,7 +10,7 @@ A 45-second one-take three.js short film seen from a butterfly's first-person vi
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@aura_uniiiii](https://x.com/aura_uniiiii) |
-| Original post | 10k views · 114 likes · 8 reposts · 30 bookmarks · 45 replies (as of 2026-12-21) |
+| Original post | 10k views · 114 likes · 8 reposts · 30 bookmarks · 45 replies (as of 2026-12-22) |
 
 ## Prompt
 
