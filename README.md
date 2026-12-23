@@ -10,7 +10,7 @@ The best real-world Claude Opus 5.6 outputs people posted, picked by [EvalCases]
 **Released:** 2026-12-21  
 **On EvalCases:** https://www.evalcases.com/models/claude-opus-5-6
 
-## Cases (101)
+## Cases (102)
 
 <table>
 <tr>
@@ -165,6 +165,7 @@ The best real-world Claude Opus 5.6 outputs people posted, picked by [EvalCases]
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sentinel-dog-short-film-opus-5-6"><img src="assets/thumbs/sentinel-dog-short-film-opus-5-6.jpg" width="200" alt="One-Minute Short Film of a Dog Guarding His House"></a><br><a href="cases/sentinel-dog-short-film-opus-5-6.md">One-Minute Short Film of a Dog Guarding His House</a> · 👍 21</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/bloomberg-style-market-terminal-opus-5-6"><img src="assets/thumbs/bloomberg-style-market-terminal-opus-5-6.jpg" width="200" alt="Bloomberg-Style Market Terminal Built with Opus 5.6"></a><br><a href="cases/bloomberg-style-market-terminal-opus-5-6.md">Bloomberg-Style Market Terminal Built with Opus 5.6</a> · 👍 12</td>
 </tr>
 </table>
 
