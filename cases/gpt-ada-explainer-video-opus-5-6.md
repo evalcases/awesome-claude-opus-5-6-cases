@@ -9,7 +9,7 @@ An animated explainer video about the GPT-Ada model, made by Opus 5.6: motion-gr
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@LexnLin](https://x.com/LexnLin) |
-| Original post | 3.2k views · 61 likes · 0 reposts · 12 bookmarks · 6 replies (as of 2026-12-23) |
+| Original post | 8.5k views · 169 likes · 5 reposts · 37 bookmarks · 10 replies (as of 2026-12-23) |
 
 ## Output
 

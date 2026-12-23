@@ -9,7 +9,7 @@ A playable hockey game in the style of NHL games, made with Opus 5.6 on Tesana i
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Rubzem](https://x.com/Rubzem) |
-| Original post | 80k views · 415 likes · 31 reposts · 227 bookmarks · 63 replies (as of 2026-12-23) |
+| Original post | 596k views · 2.1k likes · 182 reposts · 1.2k bookmarks · 329 replies (as of 2026-12-23) |
 
 ## Output
 
