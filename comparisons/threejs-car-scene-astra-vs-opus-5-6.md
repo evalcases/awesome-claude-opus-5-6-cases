@@ -9,7 +9,7 @@ The same car built with the same prompt in Three.js: Astra 6.3 on top and Opus 5
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@pr0mptcat](https://x.com/pr0mptcat) |
-| Original post | 18k views · 170 likes · 14 reposts · 55 bookmarks · 21 replies (as of 2026-12-22) |
+| Original post | 19k views · 171 likes · 14 reposts · 55 bookmarks · 21 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 
