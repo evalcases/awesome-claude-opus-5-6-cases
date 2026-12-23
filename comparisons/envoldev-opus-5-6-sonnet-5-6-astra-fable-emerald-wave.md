@@ -9,7 +9,7 @@ Four-way extra-high-effort pure-code ocean wave simulation comparing Claude Opus
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 11k views · 48 likes · 4 reposts · 19 bookmarks · 10 replies (as of 2026-12-22) |
+| Original post | 88k views · 183 likes · 12 reposts · 93 bookmarks · 25 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 

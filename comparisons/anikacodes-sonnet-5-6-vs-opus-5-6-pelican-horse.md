@@ -9,7 +9,7 @@ Head-to-head comparison of Claude Sonnet 5.6 and Claude Opus 5.6 on the same pel
 | Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AnikaCodes](https://x.com/AnikaCodes) |
-| Original post | 3.4k views · 74 likes · 1 reposts · 6 bookmarks · 22 replies (as of 2026-12-22) |
+| Original post | 3.5k views · 74 likes · 1 reposts · 6 bookmarks · 22 replies (as of 2026-12-22) |
 
 ## Side-by-side output
 
