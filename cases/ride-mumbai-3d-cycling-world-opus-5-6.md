@@ -13,7 +13,7 @@ An interactive 3D recreation of Mumbai where players can cycle around iconic lan
 
 ## Output
 
-[![Ride Mumbai: Interactive 3D City Cycling World — watch on EvalCases](https://files.evalcases.com/cases/ride-mumbai-3d-cycling-world-opus-5-6/x-poster-75a89979d36c.jpg)](https://www.evalcases.com/cases/ride-mumbai-3d-cycling-world-opus-5-6)
+[![Ride Mumbai: Interactive 3D City Cycling World — watch on EvalCases](https://files.evalcases.com/cases/ride-mumbai-3d-cycling-world-opus-5-6/poster-f5ab9fc4c450.jpg)](https://www.evalcases.com/cases/ride-mumbai-3d-cycling-world-opus-5-6)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/ride-mumbai-3d-cycling-world-opus-5-6)
 
