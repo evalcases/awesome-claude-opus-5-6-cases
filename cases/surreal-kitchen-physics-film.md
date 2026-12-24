@@ -9,7 +9,7 @@ A one-minute photoreal film made with code and 3D software, where a hammer shatt
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@DaLucasGonzalez](https://x.com/DaLucasGonzalez) |
-| Original post | 623k views · 2.8k likes · 207 reposts · 1.7k bookmarks · 71 replies (as of 2026-12-23) |
+| Original post | 647k views · 3k likes · 217 reposts · 1.7k bookmarks · 74 replies (as of 2026-12-24) |
 
 ## Output
 

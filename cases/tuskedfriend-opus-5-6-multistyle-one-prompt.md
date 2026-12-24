@@ -10,7 +10,7 @@ tuskedfriend shares a Blender animation made by Opus 5.6/Next that covers severa
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@tuskedfriend](https://x.com/tuskedfriend) |
-| Original post | 12k views · 226 likes · 8 reposts · 87 bookmarks · 13 replies (as of 2026-12-23) |
+| Original post | 12k views · 226 likes · 8 reposts · 87 bookmarks · 13 replies (as of 2026-12-24) |
 
 ## Output
 
