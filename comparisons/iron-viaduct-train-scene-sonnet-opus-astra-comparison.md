@@ -9,7 +9,7 @@ A stacked comparison of the same Iron Viaduct prompt given to three models, labe
 | Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 82k views · 51 likes · 3 reposts · 27 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 86k views · 52 likes · 3 reposts · 26 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

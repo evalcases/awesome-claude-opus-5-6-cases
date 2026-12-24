@@ -10,7 +10,7 @@ A game sequence of a Dune battle scene made in Unreal Engine 5.9: dropships over
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@echtzeittokyo](https://x.com/echtzeittokyo) |
-| Original post | 152k views · 1.9k likes · 135 reposts · 1k bookmarks · 77 replies (as of 2026-12-23) |
+| Original post | 186k views · 2.1k likes · 155 reposts · 1.1k bookmarks · 81 replies (as of 2026-12-24) |
 
 ## Output
 
