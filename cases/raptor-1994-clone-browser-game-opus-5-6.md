@@ -9,7 +9,7 @@ A clone of the 1994 shooter Raptor, built with Claude Opus 5.6 in about 30 minut
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Schmidtlepp](https://x.com/Schmidtlepp) |
-| Original post | 8.2k views · 24 likes · 1 reposts · 5 bookmarks · 22 replies (as of 2026-12-24) |
+| Original post | 8.8k views · 25 likes · 1 reposts · 5 bookmarks · 23 replies (as of 2026-12-24) |
 
 ## Output
 

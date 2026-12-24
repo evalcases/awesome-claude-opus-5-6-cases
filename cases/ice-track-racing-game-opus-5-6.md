@@ -9,7 +9,7 @@ A racing game on an icy track, made with Opus 5.6 in a couple of hours by someon
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@KuusiToni](https://x.com/KuusiToni) |
-| Original post | 6.2k views · 56 likes · 3 reposts · 11 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 6.3k views · 56 likes · 3 reposts · 11 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

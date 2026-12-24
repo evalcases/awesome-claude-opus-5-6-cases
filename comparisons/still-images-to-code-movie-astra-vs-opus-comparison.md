@@ -9,7 +9,7 @@ The same four still images turned into movies using only code; GPT-6.3 Astra on 
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 9.6k views · 91 likes · 3 reposts · 24 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 11k views · 104 likes · 3 reposts · 27 bookmarks · 7 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

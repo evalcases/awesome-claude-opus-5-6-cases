@@ -9,7 +9,7 @@ A flythrough of a futuristic megacity with ring structures and towers, made as a
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@Dr_Singularity](https://x.com/Dr_Singularity) |
-| Original post | 6.9k views · 176 likes · 14 reposts · 50 bookmarks · 10 replies (as of 2026-12-24) |
+| Original post | 7.2k views · 182 likes · 14 reposts · 49 bookmarks · 10 replies (as of 2026-12-24) |
 
 ## Output
 

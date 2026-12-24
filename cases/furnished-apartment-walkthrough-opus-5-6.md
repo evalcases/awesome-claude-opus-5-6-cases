@@ -9,7 +9,7 @@ An empty apartment the author was viewing, furnished by Claude Opus 5.6 and show
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@martindifer](https://x.com/martindifer) |
-| Original post | 11k views · 134 likes · 4 reposts · 124 bookmarks · 17 replies (as of 2026-12-24) |
+| Original post | 11k views · 135 likes · 4 reposts · 122 bookmarks · 17 replies (as of 2026-12-24) |
 
 ## Output
 

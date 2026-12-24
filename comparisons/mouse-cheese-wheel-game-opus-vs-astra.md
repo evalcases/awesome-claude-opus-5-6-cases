@@ -9,7 +9,7 @@ Side-by-side playtest comparing a mouse-on-a-cheese-wheel game built from the sa
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ianmiles](https://x.com/ianmiles) |
-| Original post | 7.9k views · 5 likes · 0 reposts · 1 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 8.2k views · 5 likes · 0 reposts · 1 bookmarks · 0 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

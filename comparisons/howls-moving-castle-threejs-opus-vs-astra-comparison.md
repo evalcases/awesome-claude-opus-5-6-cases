@@ -10,7 +10,7 @@ Two Three.js builds of a giant Howl's Moving Castle from the same prompt, Opus 5
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@0xJeyx](https://x.com/0xJeyx) |
-| Original post | 7.9k views · 88 likes · 9 reposts · 58 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 8k views · 89 likes · 10 reposts · 58 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

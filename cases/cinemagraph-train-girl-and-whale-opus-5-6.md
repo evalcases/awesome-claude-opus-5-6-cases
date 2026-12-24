@@ -10,7 +10,7 @@ A cinemagraph-style animation that started from one of the author's illustration
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Python |
 | Author | [@shironagasu_ai](https://x.com/shironagasu_ai) |
-| Original post | 77k views · 2.4k likes · 148 reposts · 739 bookmarks · 27 replies (as of 2026-12-24) |
+| Original post | 160k views · 4k likes · 231 reposts · 1.2k bookmarks · 44 replies (as of 2026-12-24) |
 
 ## Output
 

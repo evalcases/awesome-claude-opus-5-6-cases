@@ -10,7 +10,7 @@ A low-poly anime-style game demo with shrine gates and characters, made by Opus 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@gamemangaanime](https://x.com/gamemangaanime) |
-| Original post | 3.5k views · 65 likes · 8 reposts · 44 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 3.7k views · 66 likes · 8 reposts · 45 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Output
 

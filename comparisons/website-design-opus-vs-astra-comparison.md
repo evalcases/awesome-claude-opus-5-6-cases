@@ -9,7 +9,7 @@ Two landing-page designs made from the same design prompt, shown side by side: O
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@blueemi99](https://x.com/blueemi99) |
-| Original post | 17k views · 222 likes · 3 reposts · 162 bookmarks · 26 replies (as of 2026-12-24) |
+| Original post | 18k views · 225 likes · 3 reposts · 165 bookmarks · 26 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

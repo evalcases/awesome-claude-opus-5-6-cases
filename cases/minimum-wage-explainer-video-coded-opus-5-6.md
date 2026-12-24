@@ -9,7 +9,7 @@ A video about the minimum wage in Turkey, with visuals made entirely in code by 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@sarpstar](https://x.com/sarpstar) |
-| Original post | 10k views · 87 likes · 10 reposts · 27 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 11k views · 113 likes · 11 reposts · 33 bookmarks · 4 replies (as of 2026-12-24) |
 
 ## Output
 

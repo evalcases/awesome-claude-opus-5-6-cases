@@ -9,7 +9,7 @@ A joke video about Neil Armstrong 19 days back from the Moon, with a smile meter
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@arc_courier](https://x.com/arc_courier) |
-| Original post | 210k views · 137 likes · 27 reposts · 84 bookmarks · 13 replies (as of 2026-12-24) |
+| Original post | 312k views · 174 likes · 38 reposts · 108 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

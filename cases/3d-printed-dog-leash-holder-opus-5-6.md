@@ -9,7 +9,7 @@ A photo of a 3D-printed dog leash holder on a printer bed, modeled with Opus 5.6
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@LeoTechMaker](https://x.com/LeoTechMaker) |
-| Original post | 12k views · 155 likes · 3 reposts · 27 bookmarks · 13 replies (as of 2026-12-24) |
+| Original post | 14k views · 166 likes · 3 reposts · 28 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 
