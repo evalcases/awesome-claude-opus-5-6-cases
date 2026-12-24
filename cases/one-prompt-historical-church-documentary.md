@@ -9,7 +9,7 @@ A two-minute historical documentary orchestrated from a single prompt by Claude 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@MayorKingAI](https://x.com/MayorKingAI) |
-| Original post | 4.9k views · 68 likes · 11 reposts · 6 bookmarks · 15 replies (as of 2026-12-23) |
+| Original post | 5.9k views · 61 likes · 11 reposts · 7 bookmarks · 22 replies (as of 2026-12-24) |
 
 ## Output
 

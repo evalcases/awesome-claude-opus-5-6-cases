@@ -9,7 +9,7 @@ A swarm of 100+ Claude Opus 5.6 agents recreated Manhattan in code as a 3D city 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@anmoltukrel](https://x.com/anmoltukrel) |
-| Original post | 3.1M views · 21k likes · 1.5k reposts · 18k bookmarks · 986 replies (as of 2026-12-23) |
+| Original post | 3.7M views · 23k likes · 1.7k reposts · 20k bookmarks · 1.1k replies (as of 2026-12-24) |
 
 ## Output
 
