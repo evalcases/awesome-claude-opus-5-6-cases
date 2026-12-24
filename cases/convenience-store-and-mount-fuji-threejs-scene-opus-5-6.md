@@ -9,7 +9,7 @@ A photorealistic real-time Three.js scene of a Japanese convenience store with M
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 195k views · 2.3k likes · 195 reposts · 2.5k bookmarks · 36 replies (as of 2026-12-24) |
+| Original post | 279k views · 2.4k likes · 209 reposts · 2.6k bookmarks · 41 replies (as of 2026-12-24) |
 
 ## Prompt
 

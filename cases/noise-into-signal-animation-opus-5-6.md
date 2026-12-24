@@ -9,7 +9,7 @@ A short animation in which noise briefly turns into signal, made with Claude Opu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@cammakingminds](https://x.com/cammakingminds) |
-| Original post | 1.2M views · 5.5k likes · 408 reposts · 3.7k bookmarks · 236 replies (as of 2026-12-24) |
+| Original post | 1.2M views · 5.6k likes · 417 reposts · 3.7k bookmarks · 238 replies (as of 2026-12-24) |
 
 ## Output
 

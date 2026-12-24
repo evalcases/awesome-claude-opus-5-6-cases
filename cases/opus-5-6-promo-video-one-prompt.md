@@ -9,7 +9,7 @@ A 30-second promotional video made in one shot by Claude Opus 5.6 from the promp
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kgsi](https://x.com/kgsi) |
-| Original post | 9.9k views · 74 likes · 4 reposts · 44 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 10k views · 74 likes · 4 reposts · 44 bookmarks · 1 replies (as of 2026-12-24) |
 
 ## Prompt
 

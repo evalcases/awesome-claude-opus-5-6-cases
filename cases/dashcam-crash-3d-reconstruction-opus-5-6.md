@@ -9,7 +9,7 @@ A real crash rebuilt in 3D by Claude Opus 5.6 using about 2,300 lines of Python,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@edgecase411](https://x.com/edgecase411) |
-| Original post | 169k views · 393 likes · 23 reposts · 119 bookmarks · 24 replies (as of 2026-12-24) |
+| Original post | 187k views · 407 likes · 22 reposts · 125 bookmarks · 24 replies (as of 2026-12-24) |
 
 ## Output
 

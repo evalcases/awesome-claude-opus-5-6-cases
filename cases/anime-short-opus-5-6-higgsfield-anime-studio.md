@@ -9,7 +9,7 @@ An anime short made end to end by Claude Opus 5.6 connected to Higgsfield Anime 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 16k views · 249 likes · 186 reposts · 38 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 17k views · 253 likes · 186 reposts · 41 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An open-world recreation of Valencia in 1704 that the author is building with Cl
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@alexgcalvet](https://x.com/alexgcalvet) |
-| Original post | 35k views · 596 likes · 44 reposts · 163 bookmarks · 118 replies (as of 2026-12-24) |
+| Original post | 38k views · 608 likes · 46 reposts · 170 bookmarks · 120 replies (as of 2026-12-24) |
 
 ## Output
 
