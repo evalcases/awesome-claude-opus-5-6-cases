@@ -9,7 +9,7 @@ An animated football tactics board labeled 'Deport 0-1 Real Madrid', with player
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@MHassanFootball](https://x.com/MHassanFootball) |
-| Original post | 18k views · 141 likes · 2 reposts · 97 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 33k views · 190 likes · 2 reposts · 151 bookmarks · 9 replies (as of 2026-12-24) |
 
 ## Output
 

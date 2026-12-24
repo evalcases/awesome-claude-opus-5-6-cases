@@ -9,7 +9,7 @@ A 3D downhill skateboarding game playable in the browser, with score, speed and 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xtobiet_](https://x.com/0xtobiet_) |
-| Original post | 3.2k views · 173 likes · 21 reposts · 12 bookmarks · 116 replies (as of 2026-12-23) |
+| Original post | 6.8k views · 250 likes · 30 reposts · 20 bookmarks · 140 replies (as of 2026-12-24) |
 
 ## Output
 
