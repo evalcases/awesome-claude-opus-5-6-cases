@@ -9,7 +9,7 @@ A 30-second broadcast-style clip of two invented open-wheel cars fighting for th
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@alexalbert__](https://x.com/alexalbert__) |
-| Original post | 4.1M views · 9.4k likes · 389 reposts · 2.8k bookmarks · 460 replies (as of 2026-12-24) |
+| Original post | 4.2M views · 9.4k likes · 392 reposts · 2.8k bookmarks · 460 replies (as of 2026-12-24) |
 
 ## Prompt
 
