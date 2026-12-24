@@ -9,7 +9,7 @@ A 3D digital twin of a machine shop with two Haas VF-2 machines, built by Opus 5
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@sixtensor](https://x.com/sixtensor) |
-| Original post | 32k views · 261 likes · 31 reposts · 187 bookmarks · 21 replies (as of 2026-12-23) |
+| Original post | 76k views · 510 likes · 44 reposts · 358 bookmarks · 26 replies (as of 2026-12-24) |
 
 ## Prompt
 

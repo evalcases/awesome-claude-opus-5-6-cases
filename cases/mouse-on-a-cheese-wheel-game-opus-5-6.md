@@ -9,7 +9,7 @@ A stream clip shows the latest version of the viral 3D game 'Mouse on a Cheese W
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@xQc_dailyy](https://x.com/xQc_dailyy) |
-| Original post | 447k views · 6k likes · 78 reposts · 1.1k bookmarks · 63 replies (as of 2026-12-23) |
+| Original post | 862k views · 8.2k likes · 118 reposts · 1.5k bookmarks · 96 replies (as of 2026-12-24) |
 
 ## Output
 

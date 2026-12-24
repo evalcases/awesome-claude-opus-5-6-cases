@@ -10,7 +10,7 @@ A Blender short featuring a small round mechanical character with a smiling face
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@SkyeSharkie](https://x.com/SkyeSharkie) |
-| Original post | 2.8k views · 99 likes · 21 reposts · 34 bookmarks · 13 replies (as of 2026-12-23) |
+| Original post | 3.8k views · 114 likes · 25 reposts · 38 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

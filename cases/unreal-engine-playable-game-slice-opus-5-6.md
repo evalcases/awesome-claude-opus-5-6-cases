@@ -10,7 +10,7 @@ A screen recording of a realtime playable game slice built in Unreal Engine: a c
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@robbietilton](https://x.com/robbietilton) |
-| Original post | 4.6k views · 104 likes · 5 reposts · 31 bookmarks · 15 replies (as of 2026-12-23) |
+| Original post | 17k views · 384 likes · 18 reposts · 160 bookmarks · 26 replies (as of 2026-12-24) |
 
 ## Output
 

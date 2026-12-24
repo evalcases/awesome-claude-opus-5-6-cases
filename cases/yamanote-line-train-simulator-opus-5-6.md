@@ -9,7 +9,7 @@ A train simulator app for the JR Yamanote Line in Tokyo, with a station platform
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@TaikiYoshidaJP](https://x.com/TaikiYoshidaJP) |
-| Original post | 17k views · 138 likes · 17 reposts · 79 bookmarks · 5 replies (as of 2026-12-23) |
+| Original post | 31k views · 230 likes · 25 reposts · 129 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Prompt
 

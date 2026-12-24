@@ -9,7 +9,7 @@ A showcase of Liquid Glass style UI components: a design canvas of widgets, butt
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@uixalamin](https://x.com/uixalamin) |
-| Original post | 3.5k views · 98 likes · 5 reposts · 54 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 39k views · 681 likes · 32 reposts · 576 bookmarks · 24 replies (as of 2026-12-24) |
 
 ## Output
 

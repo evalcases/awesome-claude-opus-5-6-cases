@@ -9,7 +9,7 @@ Four website videos made with Opus 5.6: a yellow domino page that says 'Push the
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@LexnLin](https://x.com/LexnLin) |
-| Original post | 4.3k views · 120 likes · 4 reposts · 58 bookmarks · 13 replies (as of 2026-12-23) |
+| Original post | 6.8k views · 176 likes · 8 reposts · 82 bookmarks · 14 replies (as of 2026-12-24) |
 
 ## Output
 

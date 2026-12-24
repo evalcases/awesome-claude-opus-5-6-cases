@@ -9,7 +9,7 @@ A driving game where better driving advances the graphics from 1977 pixels towar
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mkeremturhan](https://x.com/mkeremturhan) |
-| Original post | 3.5k views · 112 likes · 7 reposts · 36 bookmarks · 10 replies (as of 2026-12-23) |
+| Original post | 22k views · 574 likes · 69 reposts · 190 bookmarks · 48 replies (as of 2026-12-24) |
 
 ## Output
 

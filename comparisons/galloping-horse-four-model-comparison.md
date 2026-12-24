@@ -9,7 +9,7 @@ A four-panel video shows a horse galloping, labeled Claude Opus 5.6, Claude Sonn
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [DeepSeek V4.1 Flash](https://github.com/evalcases/awesome-deepseek-v4-1-flash-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@jony_palino](https://x.com/jony_palino) |
-| Original post | 6.4k views · 22 likes · 1 reposts · 9 bookmarks · 7 replies (as of 2026-12-23) |
+| Original post | 15k views · 48 likes · 2 reposts · 17 bookmarks · 11 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 
