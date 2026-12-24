@@ -9,7 +9,7 @@ Side-by-side comparison of Claude Opus 5.6 and GPT-Ada building an abandoned flo
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@sorennxbt](https://x.com/sorennxbt) |
-| Original post | 26k views · 77 likes · 5 reposts · 50 bookmarks · 44 replies (as of 2026-12-23) |
+| Original post | 43k views · 84 likes · 5 reposts · 54 bookmarks · 50 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 

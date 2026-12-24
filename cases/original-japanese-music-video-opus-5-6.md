@@ -9,7 +9,7 @@ A 5-minute original Japanese animated music video created by an independent crea
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@nayuengin](https://x.com/nayuengin) |
-| Original post | 36k views · 105 likes · 13 reposts · 24 bookmarks · 11 replies (as of 2026-12-23) |
+| Original post | 168k views · 310 likes · 30 reposts · 89 bookmarks · 29 replies (as of 2026-12-24) |
 
 ## Output
 
