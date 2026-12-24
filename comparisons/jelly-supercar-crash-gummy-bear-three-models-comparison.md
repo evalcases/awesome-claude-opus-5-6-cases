@@ -9,7 +9,7 @@ A stacked comparison of the same prompt given to three models, labeled Claude Op
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@0xRhinoX](https://x.com/0xRhinoX) |
-| Original post | 7.1k views · 58 likes · 9 reposts · 10 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 13k views · 119 likes · 10 reposts · 20 bookmarks · 11 replies (as of 2026-12-24) |
 
 ## Side-by-side output
 
