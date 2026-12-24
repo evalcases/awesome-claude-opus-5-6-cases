@@ -19,7 +19,7 @@ Fait moi ressentir la singularité
 
 ## Output
 
-[![An Animation Meant to Make You Feel the Singularity — watch on EvalCases](https://files.evalcases.com/cases/singularity-feeling-animation-opus-5-6/x-poster-4ec9647ebc2a.jpg)](https://www.evalcases.com/cases/singularity-feeling-animation-opus-5-6)
+[![An Animation Meant to Make You Feel the Singularity — watch on EvalCases](https://files.evalcases.com/cases/singularity-feeling-animation-opus-5-6/poster-ff0e8d2160fe.jpg)](https://www.evalcases.com/cases/singularity-feeling-animation-opus-5-6)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/singularity-feeling-animation-opus-5-6)
 
