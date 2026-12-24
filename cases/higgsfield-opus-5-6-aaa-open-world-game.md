@@ -9,7 +9,7 @@ Higgsfield connected Higgsfield MCP to Claude Opus 5.6 to generate characters, v
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 860k views · 5.8k likes · 694 reposts · 3.3k bookmarks · 179 replies (as of 2026-12-23) |
+| Original post | 1.3M views · 5.9k likes · 703 reposts · 3.4k bookmarks · 185 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Claude Opus 5.6 High takes the classic pelican riding a bicycle prompt to an ani
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@alexboge](https://x.com/alexboge) |
-| Original post | 19k views · 275 likes · 46 reposts · 58 bookmarks · 8 replies (as of 2026-12-23) |
+| Original post | 20k views · 284 likes · 47 reposts · 59 bookmarks · 8 replies (as of 2026-12-24) |
 
 ## Prompt
 

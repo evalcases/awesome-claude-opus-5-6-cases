@@ -9,7 +9,7 @@ A full-scale naval combat game with dynamic weather, projectile physics, and des
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 56k views · 715 likes · 338 reposts · 264 bookmarks · 35 replies (as of 2026-12-23) |
+| Original post | 57k views · 723 likes · 339 reposts · 263 bookmarks · 35 replies (as of 2026-12-24) |
 
 ## Output
 

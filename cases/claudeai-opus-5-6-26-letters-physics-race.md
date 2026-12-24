@@ -9,7 +9,7 @@ An early experiment showcased by Anthropic: 26 letters learn to cross a room in 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@claudeai](https://x.com/claudeai) |
-| Original post | 793k views · 8.5k likes · 406 reposts · 1.4k bookmarks · 362 replies (as of 2026-12-23) |
+| Original post | 808k views · 8.5k likes · 411 reposts · 1.4k bookmarks · 364 replies (as of 2026-12-24) |
 
 ## Output
 
