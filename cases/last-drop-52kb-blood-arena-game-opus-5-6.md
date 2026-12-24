@@ -9,7 +9,7 @@ Last Drop, a 52KB mini-game with 3 bosses, a full soundtrack and a 3D arena that
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@rohit3a](https://x.com/rohit3a) |
-| Original post | 14k views · 83 likes · 0 reposts · 12 bookmarks · 11 replies (as of 2026-12-23) |
+| Original post | 56k views · 206 likes · 3 reposts · 50 bookmarks · 20 replies (as of 2026-12-24) |
 
 ## Output
 

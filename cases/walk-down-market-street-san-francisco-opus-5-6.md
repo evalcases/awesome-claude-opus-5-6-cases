@@ -9,7 +9,7 @@ A coded walk down Market Street in San Francisco made by Claude Opus 5.6, with e
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@deepwhitman](https://x.com/deepwhitman) |
-| Original post | 139k views · 895 likes · 60 reposts · 284 bookmarks · 110 replies (as of 2026-12-23) |
+| Original post | 209k views · 940 likes · 66 reposts · 302 bookmarks · 127 replies (as of 2026-12-24) |
 
 ## Output
 

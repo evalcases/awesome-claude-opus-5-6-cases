@@ -9,7 +9,7 @@ A pure 3D animation in Three.js of a bee flying through a city and through grass
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@PawelHuryn](https://x.com/PawelHuryn) |
-| Original post | 5.7k views · 67 likes · 3 reposts · 26 bookmarks · 6 replies (as of 2026-12-23) |
+| Original post | 13k views · 112 likes · 7 reposts · 65 bookmarks · 6 replies (as of 2026-12-24) |
 
 ## Prompt
 

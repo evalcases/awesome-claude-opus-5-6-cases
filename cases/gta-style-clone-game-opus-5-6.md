@@ -9,7 +9,7 @@ A GTA-style clone game created by Claude Opus 5.6, shared as a Claude artifact.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AndrewOnXYZ](https://x.com/AndrewOnXYZ) |
-| Original post | 8.9k views · 92 likes · 6 reposts · 77 bookmarks · 10 replies (as of 2026-12-23) |
+| Original post | 8.9k views · 92 likes · 6 reposts · 77 bookmarks · 10 replies (as of 2026-12-24) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 3D character sculpt modeled step by step through verbal art direction with Cla
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@DanFessler](https://x.com/DanFessler) |
-| Original post | 16k views · 165 likes · 2 reposts · 83 bookmarks · 21 replies (as of 2026-12-23) |
+| Original post | 22k views · 198 likes · 4 reposts · 116 bookmarks · 27 replies (as of 2026-12-24) |
 
 ## Output
 

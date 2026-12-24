@@ -9,7 +9,7 @@ A 12-minute anime episode about Einstein made autonomously by Claude Opus 5.6 th
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 21k views · 355 likes · 268 reposts · 139 bookmarks · 16 replies (as of 2026-12-23) |
+| Original post | 41k views · 493 likes · 306 reposts · 179 bookmarks · 24 replies (as of 2026-12-24) |
 
 ## Output
 

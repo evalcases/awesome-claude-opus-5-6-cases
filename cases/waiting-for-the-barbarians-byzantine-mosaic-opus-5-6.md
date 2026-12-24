@@ -9,7 +9,7 @@ A Byzantine mosaic animation of a new translation of Cavafy's 1904 poem "Waiting
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@emollick](https://x.com/emollick) |
-| Original post | 9.7k views · 45 likes · 3 reposts · 24 bookmarks · 23 replies (as of 2026-12-23) |
+| Original post | 30k views · 294 likes · 30 reposts · 144 bookmarks · 45 replies (as of 2026-12-24) |
 
 ## Output
 

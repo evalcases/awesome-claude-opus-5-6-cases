@@ -9,7 +9,7 @@ A photorealistic desert exploration scene inspired by Dune: a lone traveler cros
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@semichenkko](https://x.com/semichenkko) |
-| Original post | 158k views · 1.1k likes · 62 reposts · 1.8k bookmarks · 21 replies (as of 2026-12-23) |
+| Original post | 505k views · 3.1k likes · 156 reposts · 5.2k bookmarks · 68 replies (as of 2026-12-24) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A highly detailed 3D scene with 62.6 million polygons and 197,000+ procedurally 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 6.7k views · 151 likes · 131 reposts · 15 bookmarks · 3 replies (as of 2026-12-23) |
+| Original post | 15k views · 229 likes · 179 reposts · 25 bookmarks · 5 replies (as of 2026-12-24) |
 
 ## Output
 

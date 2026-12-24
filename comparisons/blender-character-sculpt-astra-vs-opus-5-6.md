@@ -9,7 +9,7 @@ Astra 6.3 and Opus 5.6, both hooked up to Blender, sculpt the same reference cha
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@meent0](https://x.com/meent0) |
-| Original post | 406k views · 1.3k likes · 63 reposts · 1.3k bookmarks · 56 replies (as of 2026-12-23) |
+| Original post | 407k views · 1.3k likes · 63 reposts · 1.3k bookmarks · 56 replies (as of 2026-12-24) |
 
 ## Prompt
 
