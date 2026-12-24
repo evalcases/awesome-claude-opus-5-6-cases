@@ -9,7 +9,7 @@ A continuous code-rendered zoom from a misty redwood forest through a leaf, its 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Stefan_3D_AI](https://x.com/Stefan_3D_AI) |
-| Original post | 8.8k views · 216 likes · 13 reposts · 76 bookmarks · 9 replies (as of 2026-12-23) |
+| Original post | 9.1k views · 219 likes · 14 reposts · 77 bookmarks · 10 replies (as of 2026-12-24) |
 
 ## Output
 

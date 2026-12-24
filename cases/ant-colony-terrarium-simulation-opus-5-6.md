@@ -9,7 +9,7 @@ A close-up ant colony simulation showing workers, a queen and brood moving throu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@ForwardEditor](https://x.com/ForwardEditor) |
-| Original post | 223k views · 2.3k likes · 140 reposts · 825 bookmarks · 145 replies (as of 2026-12-23) |
+| Original post | 227k views · 2.3k likes · 142 reposts · 836 bookmarks · 152 replies (as of 2026-12-24) |
 
 ## Output
 
