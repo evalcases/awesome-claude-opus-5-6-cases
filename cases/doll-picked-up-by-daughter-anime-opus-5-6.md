@@ -9,7 +9,7 @@ An anime about a doll picked up by the author's daughter that turns out to be ve
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 4.1k views · 136 likes · 122 reposts · 4 bookmarks · 0 replies (as of 2026-12-24) |
+| Original post | 8.2k views · 190 likes · 165 reposts · 7 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 

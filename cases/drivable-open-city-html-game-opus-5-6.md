@@ -9,7 +9,7 @@ A drivable open-city game in the style of GTA, built as one HTML file without Un
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@JamesMalsawm](https://x.com/JamesMalsawm) |
-| Original post | 74k views · 66 likes · 1 reposts · 44 bookmarks · 71 replies (as of 2026-12-24) |
+| Original post | 74k views · 67 likes · 1 reposts · 44 bookmarks · 72 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A real-time interactive water simulation inside a glass tank, with balls and obj
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@PattyBoyyAcc](https://x.com/PattyBoyyAcc) |
-| Original post | 7k views · 48 likes · 0 reposts · 27 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 7.1k views · 50 likes · 0 reposts · 29 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Two versions of a one-minute short film about a dog guarding his house, called t
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@KenTheRogers](https://x.com/KenTheRogers) |
-| Original post | 8.6k views · 29 likes · 3 reposts · 13 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 9.2k views · 29 likes · 3 reposts · 13 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Prompt
 

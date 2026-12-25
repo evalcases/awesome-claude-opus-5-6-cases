@@ -9,7 +9,7 @@ A 3D build of "The Eudaimonia Machine", an environment for deep work, shown as a
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@MoizIbnYousaf](https://x.com/MoizIbnYousaf) |
-| Original post | 6.5k views · 4 likes · 3 reposts · 6 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 7.5k views · 7 likes · 3 reposts · 7 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

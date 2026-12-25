@@ -10,7 +10,7 @@ A trailer and a raw gameplay clip for Cats vs. Dogs, a multiplayer first-person 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@0xRishi](https://x.com/0xRishi) |
-| Original post | 65k views · 602 likes · 27 reposts · 354 bookmarks · 46 replies (as of 2026-12-24) |
+| Original post | 72k views · 611 likes · 27 reposts · 359 bookmarks · 46 replies (as of 2026-12-25) |
 
 ## Output
 

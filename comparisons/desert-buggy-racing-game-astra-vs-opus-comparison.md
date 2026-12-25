@@ -9,7 +9,7 @@ The same desert buggy racing game prompt given to two models, Astra 6.3 on top a
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Octoberry](https://x.com/Octoberry) |
-| Original post | 3.1k views · 61 likes · 1 reposts · 12 bookmarks · 25 replies (as of 2026-12-24) |
+| Original post | 4.9k views · 99 likes · 4 reposts · 15 bookmarks · 38 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

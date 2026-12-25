@@ -9,7 +9,7 @@ A video compares hard-surface engine meshes in three labeled columns: the refere
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@philippsieben](https://x.com/philippsieben) |
-| Original post | 5.5k views · 85 likes · 7 reposts · 36 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 5.6k views · 87 likes · 7 reposts · 37 bookmarks · 7 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

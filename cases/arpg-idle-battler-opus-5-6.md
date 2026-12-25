@@ -9,7 +9,7 @@ A small ARPG idle battler made with Opus 5.6. The author says the only external 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@loktar00](https://x.com/loktar00) |
-| Original post | 36k views · 783 likes · 38 reposts · 541 bookmarks · 48 replies (as of 2026-12-24) |
+| Original post | 37k views · 795 likes · 40 reposts · 552 bookmarks · 49 replies (as of 2026-12-25) |
 
 ## Output
 

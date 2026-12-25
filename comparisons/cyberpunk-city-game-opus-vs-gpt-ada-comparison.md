@@ -9,7 +9,7 @@ A split-screen cyberpunk-like game built in Unreal Engine, Opus 5.6 on top and G
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@tekari0](https://x.com/tekari0) |
-| Original post | 6.9k views · 59 likes · 5 reposts · 13 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 13k views · 63 likes · 6 reposts · 16 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

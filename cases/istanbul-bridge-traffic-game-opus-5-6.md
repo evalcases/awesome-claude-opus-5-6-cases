@@ -9,7 +9,7 @@ A driving game about getting across a morning bridge without getting stuck in tr
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@aslanon](https://x.com/aslanon) |
-| Original post | 14k views · 38 likes · 0 reposts · 34 bookmarks · 10 replies (as of 2026-12-24) |
+| Original post | 15k views · 40 likes · 0 reposts · 34 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A 3D reconstruction of a real crash scene built from Tesla FSD dashcam footage, 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@edgecase411](https://x.com/edgecase411) |
-| Original post | 13k views · 78 likes · 9 reposts · 20 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 13k views · 78 likes · 9 reposts · 20 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 

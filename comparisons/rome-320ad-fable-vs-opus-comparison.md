@@ -9,7 +9,7 @@ Side-by-side builds of Rome in 320 AD, Fable 5.2 on the left and Opus 5.6 on the
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@petergostev](https://x.com/petergostev) |
-| Original post | 17k views · 268 likes · 16 reposts · 90 bookmarks · 25 replies (as of 2026-12-24) |
+| Original post | 71k views · 619 likes · 30 reposts · 247 bookmarks · 40 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 
