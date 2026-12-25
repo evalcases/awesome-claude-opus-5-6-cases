@@ -9,7 +9,7 @@ Claude Opus 5.6 built a free Bloomberg-style market terminal with quotes, charts
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@DefiWimar](https://x.com/DefiWimar) |
-| Original post | 295k views · 3.7k likes · 220 reposts · 2.2k bookmarks · 99 replies (as of 2026-12-24) |
+| Original post | 361k views · 4.9k likes · 262 reposts · 2.6k bookmarks · 126 replies (as of 2026-12-25) |
 
 ## Output
 
