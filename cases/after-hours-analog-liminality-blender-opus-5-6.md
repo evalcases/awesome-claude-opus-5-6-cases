@@ -10,7 +10,7 @@ A liminal analog-video scene set in an empty diner, titled After Hours. Made wit
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@ARTiV3RSE](https://x.com/ARTiV3RSE) |
-| Original post | 5.9k views · 238 likes · 15 reposts · 93 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 36k views · 1.1k likes · 75 reposts · 437 bookmarks · 11 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A space voyage film made by Opus 5.6, with fal used for painted textures, skies 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 2.4k views · 50 likes · 2 reposts · 8 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 5k views · 100 likes · 4 reposts · 20 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Output
 

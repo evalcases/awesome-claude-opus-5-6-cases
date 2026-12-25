@@ -9,7 +9,7 @@ An interactive 3D recreation of Mumbai where players can cycle around iconic lan
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@VaibhavSisinty](https://x.com/VaibhavSisinty) |
-| Original post | 21k views · 233 likes · 13 reposts · 86 bookmarks · 38 replies (as of 2026-12-24) |
+| Original post | 22k views · 237 likes · 13 reposts · 89 bookmarks · 39 replies (as of 2026-12-25) |
 
 ## Output
 

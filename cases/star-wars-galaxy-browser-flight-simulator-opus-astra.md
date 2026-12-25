@@ -9,7 +9,7 @@ Claude Opus 5.6 and GPT-6.3 Astra built an open browser-based Star Wars galaxy f
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@PBarbaste](https://x.com/PBarbaste) |
-| Original post | 36k views · 884 likes · 98 reposts · 492 bookmarks · 41 replies (as of 2026-12-24) |
+| Original post | 37k views · 889 likes · 99 reposts · 492 bookmarks · 43 replies (as of 2026-12-25) |
 
 ## Output
 
