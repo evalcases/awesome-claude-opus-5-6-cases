@@ -9,7 +9,7 @@ A card unpack animation for the upcoming Roblox game GaugeFall, made with Opus 5
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@icoretech_inc](https://x.com/icoretech_inc) |
-| Original post | 6.6k views · 1 likes · 0 reposts · 1 bookmarks · 1 replies (as of 2026-12-24) |
+| Original post | 26k views · 16 likes · 2 reposts · 4 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

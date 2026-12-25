@@ -10,7 +10,7 @@ A short film that mocks people who say AI cannot do this or that, made by Opus 5
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@Avenoxai](https://x.com/Avenoxai) |
-| Original post | 18k views · 223 likes · 8 reposts · 130 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 2.7M views · 1.3k likes · 38 reposts · 746 bookmarks · 90 replies (as of 2026-12-25) |
 
 ## Output
 

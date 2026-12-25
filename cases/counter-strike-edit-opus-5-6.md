@@ -9,7 +9,7 @@ A short Counter-Strike gameplay edit made by Claude Opus 5.6.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@zoeirocs](https://x.com/zoeirocs) |
-| Original post | 6.8k views · 23 likes · 1 reposts · 2 bookmarks · 3 replies (as of 2026-12-24) |
+| Original post | 21k views · 38 likes · 1 reposts · 10 bookmarks · 10 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Opus 5.6 turned a 10-second turntable video of an anime character into a detaile
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@momotomo1](https://x.com/momotomo1) |
-| Original post | 9.7k views · 170 likes · 18 reposts · 248 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 9.7k views · 170 likes · 18 reposts · 248 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

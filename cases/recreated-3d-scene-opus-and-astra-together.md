@@ -9,7 +9,7 @@ A recreation of a GPT-Ada 3D scene prompt, made by Opus 5.6 and Astra 6.3 workin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 5.1k views · 93 likes · 6 reposts · 29 bookmarks · 15 replies (as of 2026-12-24) |
+| Original post | 7.4k views · 126 likes · 8 reposts · 41 bookmarks · 17 replies (as of 2026-12-25) |
 
 ## Output
 
