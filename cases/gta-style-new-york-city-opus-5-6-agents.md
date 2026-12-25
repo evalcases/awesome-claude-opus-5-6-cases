@@ -9,7 +9,7 @@ A GTA-style New York built by more than 100 Opus 5.6 agents in 10 hours: aerial 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 8.9k views · 59 likes · 2 reposts · 22 bookmarks · 5 replies (as of 2026-12-24) |
+| Original post | 9k views · 59 likes · 2 reposts · 22 bookmarks · 5 replies (as of 2026-12-25) |
 
 ## Output
 
