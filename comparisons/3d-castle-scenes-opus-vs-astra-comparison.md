@@ -9,7 +9,7 @@ The same 3D theme built by two models, with Claude Opus 5.6 on top and GPT-6.3 A
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@shota7180](https://x.com/shota7180) |
-| Original post | 9.4k views · 41 likes · 7 reposts · 10 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 9.9k views · 43 likes · 7 reposts · 10 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

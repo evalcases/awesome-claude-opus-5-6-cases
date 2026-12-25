@@ -9,7 +9,7 @@ A short gameplay video of a game that the author says was made by the new model 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@iTzCOPEX](https://x.com/iTzCOPEX) |
-| Original post | 14k views · 52 likes · 2 reposts · 42 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 15k views · 58 likes · 3 reposts · 45 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

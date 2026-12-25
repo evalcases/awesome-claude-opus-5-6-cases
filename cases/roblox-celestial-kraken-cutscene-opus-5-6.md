@@ -9,7 +9,7 @@ A Roblox cutscene with celestial kraken VFX, built by Opus 5.6 in about 9 hours 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@phasenull](https://x.com/phasenull) |
-| Original post | 135k views · 995 likes · 31 reposts · 626 bookmarks · 23 replies (as of 2026-12-24) |
+| Original post | 138k views · 1k likes · 31 reposts · 639 bookmarks · 23 replies (as of 2026-12-25) |
 
 ## Output
 

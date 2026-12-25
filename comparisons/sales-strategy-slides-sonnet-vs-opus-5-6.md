@@ -9,7 +9,7 @@ Side-by-side comparison of Claude Sonnet 5.6 and Claude Opus 5.6 generating sale
 | Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@shota7180](https://x.com/shota7180) |
-| Original post | 5.2k views · 31 likes · 4 reposts · 11 bookmarks · 6 replies (as of 2026-12-24) |
+| Original post | 5.5k views · 31 likes · 4 reposts · 11 bookmarks · 6 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

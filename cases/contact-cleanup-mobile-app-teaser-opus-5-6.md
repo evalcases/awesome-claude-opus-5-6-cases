@@ -9,7 +9,7 @@ A mobile app for clearing out phone contacts, designed by Opus 5.6 in Liquid Gla
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@kwuchu](https://x.com/kwuchu) |
-| Original post | 3.9k views · 59 likes · 3 reposts · 22 bookmarks · 4 replies (as of 2026-12-24) |
+| Original post | 4.5k views · 60 likes · 3 reposts · 22 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Output
 

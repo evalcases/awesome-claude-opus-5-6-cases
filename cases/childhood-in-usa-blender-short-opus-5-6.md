@@ -10,7 +10,7 @@ A nostalgic Blender animated short depicting childhood memories in the USA, dire
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 16k views · 180 likes · 7 reposts · 24 bookmarks · 20 replies (as of 2026-12-24) |
+| Original post | 16k views · 183 likes · 7 reposts · 24 bookmarks · 20 replies (as of 2026-12-25) |
 
 ## Output
 

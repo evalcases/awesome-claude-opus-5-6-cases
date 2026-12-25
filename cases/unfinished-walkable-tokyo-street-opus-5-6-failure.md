@@ -10,7 +10,7 @@ A walkable Tokyo street scene in Three.js that Opus 5.6 did not finish despite s
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@atakantech](https://x.com/atakantech) |
-| Original post | 5.1k views · 12 likes · 0 reposts · 7 bookmarks · 7 replies (as of 2026-12-24) |
+| Original post | 5.2k views · 12 likes · 0 reposts · 7 bookmarks · 7 replies (as of 2026-12-25) |
 
 ## Output
 

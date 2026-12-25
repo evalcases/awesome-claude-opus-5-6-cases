@@ -9,7 +9,7 @@ A chess game between GPT-6.3 Astra (top) and Claude Opus 5.6 (bottom), shown on 
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@agtpress](https://x.com/agtpress) |
-| Original post | 38k views · 52 likes · 2 reposts · 26 bookmarks · 2 replies (as of 2026-12-24) |
+| Original post | 38k views · 52 likes · 2 reposts · 26 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 
