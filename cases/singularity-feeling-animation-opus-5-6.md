@@ -9,7 +9,7 @@ A vertical animation that opens on a glow in darkness, made after the author ask
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@profpicsou](https://x.com/profpicsou) |
-| Original post | 6.5k views · 38 likes · 2 reposts · 22 bookmarks · 4 replies (as of 2026-12-24) |
+| Original post | 13k views · 76 likes · 8 reposts · 57 bookmarks · 8 replies (as of 2026-12-25) |
 
 ## Prompt
 
