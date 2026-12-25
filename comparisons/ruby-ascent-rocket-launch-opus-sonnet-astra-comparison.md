@@ -9,7 +9,7 @@ The same Ruby Ascent rocket launch prompt rendered by three models stacked verti
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 12k views · 42 likes · 5 reposts · 9 bookmarks · 9 replies (as of 2026-12-25) |
+| Original post | 13k views · 42 likes · 5 reposts · 9 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ Opus 5.6 builds a 3D anime-style character model, shown in a browser viewer with
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@IHayato](https://x.com/IHayato) |
-| Original post | 16k views · 172 likes · 14 reposts · 148 bookmarks · 3 replies (as of 2026-12-25) |
+| Original post | 16k views · 173 likes · 14 reposts · 148 bookmarks · 3 replies (as of 2026-12-25) |
 
 ## Output
 

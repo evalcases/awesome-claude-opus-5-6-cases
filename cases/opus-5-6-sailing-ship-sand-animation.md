@@ -10,7 +10,7 @@ A sailing ship moves through blowing sand, from a 3D animation pipeline that Cla
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, One-shot |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 19k views · 230 likes · 118 reposts · 111 bookmarks · 27 replies (as of 2026-12-25) |
+| Original post | 20k views · 233 likes · 118 reposts · 111 bookmarks · 27 replies (as of 2026-12-25) |
 
 ## Output
 

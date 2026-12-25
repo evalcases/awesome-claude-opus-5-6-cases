@@ -9,7 +9,7 @@ Opus 5.6 builds vector-graphics VTuber characters, shown as a lineup of stylized
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@pi11chi](https://x.com/pi11chi) |
-| Original post | 25k views · 42 likes · 0 reposts · 5 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 29k views · 52 likes · 0 reposts · 9 bookmarks · 2 replies (as of 2026-12-25) |
 
 ## Output
 

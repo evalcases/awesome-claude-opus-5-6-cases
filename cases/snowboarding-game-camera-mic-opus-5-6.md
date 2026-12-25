@@ -9,7 +9,7 @@ A snowboarding game built by @maxleiter with Claude Opus 5.6, using code and 3D 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ClaudeDevs](https://x.com/ClaudeDevs) |
-| Original post | 214k views · 1.6k likes · 56 reposts · 576 bookmarks · 46 replies (as of 2026-12-25) |
+| Original post | 223k views · 1.6k likes · 60 reposts · 600 bookmarks · 48 replies (as of 2026-12-25) |
 
 ## Output
 

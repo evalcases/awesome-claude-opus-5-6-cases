@@ -9,7 +9,7 @@ A skateboarding game inspired by the early 2010s, made by Opus 5.6 in a day.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@chazm_ball](https://x.com/chazm_ball) |
-| Original post | 20k views · 312 likes · 11 reposts · 92 bookmarks · 35 replies (as of 2026-12-25) |
+| Original post | 20k views · 315 likes · 11 reposts · 92 bookmarks · 34 replies (as of 2026-12-25) |
 
 ## Output
 

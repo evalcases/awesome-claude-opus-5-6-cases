@@ -9,7 +9,7 @@ A personal Singapore travel map built with Opus 5.6 from bookmarked TikToks. Pin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@MakiHacks](https://x.com/MakiHacks) |
-| Original post | 5.1k views · 97 likes · 3 reposts · 50 bookmarks · 18 replies (as of 2026-12-25) |
+| Original post | 5.2k views · 98 likes · 3 reposts · 50 bookmarks · 18 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A film starring a toucan, made by Opus 5.6 in code and Blender after 6 hours, wi
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@eduwxyz_](https://x.com/eduwxyz_) |
-| Original post | 7.9k views · 111 likes · 0 reposts · 39 bookmarks · 13 replies (as of 2026-12-25) |
+| Original post | 8.1k views · 111 likes · 0 reposts · 39 bookmarks · 13 replies (as of 2026-12-25) |
 
 ## Prompt
 

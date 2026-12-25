@@ -10,7 +10,7 @@ Higgsfield shares a film and says no video model was used, only Claude Opus 5.6,
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 53k views · 444 likes · 125 reposts · 210 bookmarks · 32 replies (as of 2026-12-25) |
+| Original post | 56k views · 455 likes · 125 reposts · 219 bookmarks · 32 replies (as of 2026-12-25) |
 
 ## Output
 

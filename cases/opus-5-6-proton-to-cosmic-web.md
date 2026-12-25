@@ -10,7 +10,7 @@ Higgsfield shows a continuous animation from a proton to the cosmic web, coded i
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Python |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 42k views · 623 likes · 163 reposts · 285 bookmarks · 36 replies (as of 2026-12-25) |
+| Original post | 45k views · 652 likes · 165 reposts · 293 bookmarks · 37 replies (as of 2026-12-25) |
 
 ## Output
 

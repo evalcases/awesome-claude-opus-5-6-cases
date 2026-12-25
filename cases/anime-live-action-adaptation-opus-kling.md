@@ -9,7 +9,7 @@ Claude Opus 5.6 directs a live-action adaptation of an anime scene, matching fra
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 31k views · 341 likes · 244 reposts · 60 bookmarks · 14 replies (as of 2026-12-25) |
+| Original post | 33k views · 347 likes · 244 reposts · 61 bookmarks · 15 replies (as of 2026-12-25) |
 
 ## Output
 

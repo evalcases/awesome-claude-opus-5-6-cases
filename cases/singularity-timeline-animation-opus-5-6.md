@@ -9,7 +9,7 @@ A coded animation about the singularity, moving from a field of particles labele
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@SilenceCaPrompt](https://x.com/SilenceCaPrompt) |
-| Original post | 150k views · 824 likes · 158 reposts · 518 bookmarks · 45 replies (as of 2026-12-25) |
+| Original post | 153k views · 835 likes · 158 reposts · 526 bookmarks · 46 replies (as of 2026-12-25) |
 
 ## Prompt
 

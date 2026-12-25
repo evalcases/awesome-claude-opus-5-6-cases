@@ -9,7 +9,7 @@ A cloaked figure stands in a stormy ocean, generated with Higgsfield Kling 4.5 P
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 33k views · 377 likes · 228 reposts · 116 bookmarks · 26 replies (as of 2026-12-25) |
+| Original post | 35k views · 386 likes · 229 reposts · 119 bookmarks · 26 replies (as of 2026-12-25) |
 
 ## Output
 
