@@ -10,7 +10,7 @@ A split-screen comparison of an Anthropic video and a recreation built fully in 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | One-shot |
 | Author | [@hridyaagrawal](https://x.com/hridyaagrawal) |
-| Original post | 31k views · 308 likes · 6 reposts · 370 bookmarks · 16 replies (as of 2026-12-24) |
+| Original post | 39k views · 360 likes · 7 reposts · 432 bookmarks · 17 replies (as of 2026-12-25) |
 
 ## Output
 
