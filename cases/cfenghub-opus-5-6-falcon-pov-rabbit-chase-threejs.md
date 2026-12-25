@@ -10,7 +10,7 @@ Built by Claude Opus 5.6 in 44 minutes ($13) in pure Three.js from a single Chin
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@cfenghub](https://x.com/cfenghub) |
-| Original post | 5k views · 45 likes · 0 reposts · 15 bookmarks · 11 replies (as of 2026-12-24) |
+| Original post | 5.1k views · 45 likes · 0 reposts · 15 bookmarks · 11 replies (as of 2026-12-25) |
 
 ## Prompt
 

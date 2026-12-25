@@ -9,7 +9,7 @@ A motion design animation made by Claude Opus 5.6 with the author's guidance, us
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@AmirMushich](https://x.com/AmirMushich) |
-| Original post | 337k views · 6.3k likes · 612 reposts · 5.9k bookmarks · 128 replies (as of 2026-12-24) |
+| Original post | 352k views · 6.4k likes · 629 reposts · 6k bookmarks · 130 replies (as of 2026-12-25) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A simple game made in one day with Opus 5.6, in which the player can travel arou
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@rsngprad](https://x.com/rsngprad) |
-| Original post | 97k views · 1.8k likes · 131 reposts · 879 bookmarks · 58 replies (as of 2026-12-24) |
+| Original post | 554k views · 2.1k likes · 165 reposts · 1.1k bookmarks · 67 replies (as of 2026-12-25) |
 
 ## Output
 

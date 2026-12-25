@@ -10,7 +10,7 @@ A complete 3D arcade racing game in Japanese ukiyo-e woodblock print style built
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@N1njaCodex](https://x.com/N1njaCodex) |
-| Original post | 4.4k views · 52 likes · 18 reposts · 37 bookmarks · 26 replies (as of 2026-12-24) |
+| Original post | 4.6k views · 53 likes · 18 reposts · 37 bookmarks · 26 replies (as of 2026-12-25) |
 
 ## Prompt
 

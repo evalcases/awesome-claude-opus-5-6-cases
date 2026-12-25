@@ -9,7 +9,7 @@ Three-way side-by-side comparison of Claude Opus 5.6 (top), Claude Sonnet 5.6 (m
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@srikanthvaluri](https://x.com/srikanthvaluri) |
-| Original post | 5k views · 31 likes · 1 reposts · 5 bookmarks · 9 replies (as of 2026-12-24) |
+| Original post | 5.1k views · 31 likes · 1 reposts · 5 bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Side-by-side output
 

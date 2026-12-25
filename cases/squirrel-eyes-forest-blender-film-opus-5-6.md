@@ -9,7 +9,7 @@ A first-person squirrel POV through a procedurally generated forest, built from 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@DanielZambrini](https://x.com/DanielZambrini) |
-| Original post | 739k views · 8k likes · 471 reposts · 5.3k bookmarks · 382 replies (as of 2026-12-24) |
+| Original post | 866k views · 8.6k likes · 522 reposts · 5.7k bookmarks · 415 replies (as of 2026-12-25) |
 
 ## Output
 
