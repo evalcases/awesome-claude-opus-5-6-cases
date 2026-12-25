@@ -8,6 +8,7 @@ The author asked Opus 5.6 to make a video on human evolution through different s
 |---|---|
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
+| Tags | Three.js |
 | Author | [@camperaigg](https://x.com/camperaigg) |
 | Original post | 319k views · 2.5k likes · 147 reposts · 1.2k bookmarks · 179 replies (as of 2026-12-25) |
 

@@ -8,6 +8,7 @@ A third-person samurai game scene in a rainy feudal Japanese village, shown as t
 |---|---|
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
+| Tags | Blender |
 | Author | [@semichenkko](https://x.com/semichenkko) |
 | Original post | 144k views · 913 likes · 45 reposts · 1.7k bookmarks · 35 replies (as of 2026-12-24) |
 
