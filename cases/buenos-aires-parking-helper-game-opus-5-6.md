@@ -9,7 +9,7 @@ A browser game where you play the Buenos Aires parking helper who "helps" driver
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@t0m_c](https://x.com/t0m_c) |
-| Original post | 98k views · 928 likes · 36 reposts · 298 bookmarks · 47 replies (as of 2026-12-24) |
+| Original post | 100k views · 930 likes · 36 reposts · 298 bookmarks · 47 replies (as of 2026-12-25) |
 
 ## Output
 

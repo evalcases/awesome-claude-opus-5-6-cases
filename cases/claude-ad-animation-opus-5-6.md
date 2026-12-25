@@ -9,7 +9,7 @@ An advertisement animation for Claude made with Claude Opus 5.6.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@LexnLin](https://x.com/LexnLin) |
-| Original post | 7k views · 199 likes · 3 reposts · 67 bookmarks · 13 replies (as of 2026-12-24) |
+| Original post | 7.2k views · 199 likes · 3 reposts · 70 bookmarks · 13 replies (as of 2026-12-25) |
 
 ## Output
 

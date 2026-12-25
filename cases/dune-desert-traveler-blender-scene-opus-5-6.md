@@ -10,7 +10,7 @@ A photorealistic desert exploration scene inspired by Dune: a lone traveler cros
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@semichenkko](https://x.com/semichenkko) |
-| Original post | 523k views · 3.3k likes · 165 reposts · 5.3k bookmarks · 70 replies (as of 2026-12-24) |
+| Original post | 529k views · 3.3k likes · 166 reposts · 5.4k bookmarks · 71 replies (as of 2026-12-25) |
 
 ## Prompt
 
