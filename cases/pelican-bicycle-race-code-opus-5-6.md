@@ -10,7 +10,7 @@ A pelican bicycle race generated directly in code, with the soundtrack synthesiz
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Python |
 | Author | [@xiaohu](https://x.com/xiaohu) |
-| Original post | 5.9k views · 27 likes · 1 reposts · 7 bookmarks · 22 replies (as of 2026-12-24) |
+| Original post | 27k views · 89 likes · 4 reposts · 31 bookmarks · 51 replies (as of 2026-12-25) |
 
 ## Output
 

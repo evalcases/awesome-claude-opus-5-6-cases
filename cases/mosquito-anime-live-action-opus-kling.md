@@ -9,7 +9,7 @@ A live-action adaptation of a mosquito scene from an anime. The author says Clau
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-daily-comedy](https://www.evalcases.com/categories/video-daily-comedy) |
 | Author | [@daimajinart](https://x.com/daimajinart) |
-| Original post | 1.2M views · 2.4k likes · 346 reposts · 908 bookmarks · 8 replies (as of 2026-12-24) |
+| Original post | 2.1M views · 4.3k likes · 470 reposts · 1.7k bookmarks · 9 replies (as of 2026-12-25) |
 
 ## Output
 
