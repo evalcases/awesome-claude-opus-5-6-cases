@@ -14,7 +14,7 @@ Opus 5.6 built volumetric fire and smoke from GPU particles for three.js, with l
 
 ## Output
 
-[![Volumetric Fire and Smoke for Three.js — watch on EvalCases](https://files.evalcases.com/cases/opus-5-6-threejs-volumetric-fire-smoke/x-poster-3314559ce9f3.jpg)](https://www.evalcases.com/cases/opus-5-6-threejs-volumetric-fire-smoke)
+[![Volumetric Fire and Smoke for Three.js — watch on EvalCases](https://files.evalcases.com/cases/opus-5-6-threejs-volumetric-fire-smoke/poster-eeac7e7d4ae3.jpg)](https://www.evalcases.com/cases/opus-5-6-threejs-volumetric-fire-smoke)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/opus-5-6-threejs-volumetric-fire-smoke)
 
