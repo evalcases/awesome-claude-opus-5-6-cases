@@ -9,7 +9,7 @@ A pelican riding a bicycle rendered as a 20KB demoscene executable written in C+
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@goodside](https://x.com/goodside) |
-| Original post | 359k views · 2.3k likes · 138 reposts · 699 bookmarks · 88 replies (as of 2026-12-25) |
+| Original post | 361k views · 2.3k likes · 140 reposts · 701 bookmarks · 89 replies (as of 2026-12-26) |
 
 ## Output
 

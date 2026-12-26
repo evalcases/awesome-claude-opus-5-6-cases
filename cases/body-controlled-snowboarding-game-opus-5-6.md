@@ -9,7 +9,7 @@ A snowboarding game you play with your body using the camera, made with Claude O
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@maxleiter](https://x.com/maxleiter) |
-| Original post | 301k views · 2k likes · 153 reposts · 1.5k bookmarks · 146 replies (as of 2026-12-25) |
+| Original post | 305k views · 2k likes · 153 reposts · 1.5k bookmarks · 148 replies (as of 2026-12-26) |
 
 ## Output
 

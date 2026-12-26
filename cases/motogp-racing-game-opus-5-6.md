@@ -9,7 +9,7 @@ A whole MotoGP racing game built in hours with Claude Opus 5.6, without Unity or
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexcooldev](https://x.com/alexcooldev) |
-| Original post | 12k views · 113 likes · 7 reposts · 30 bookmarks · 10 replies (as of 2026-12-25) |
+| Original post | 12k views · 114 likes · 7 reposts · 31 bookmarks · 10 replies (as of 2026-12-26) |
 
 ## Output
 
