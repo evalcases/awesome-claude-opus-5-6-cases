@@ -10,7 +10,7 @@ Claude Opus 5.6 reconstructed real landscapes in 3D, modeled household objects i
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 48k views · 590 likes · 285 reposts · 154 bookmarks · 29 replies (as of 2026-12-25) |
+| Original post | 49k views · 592 likes · 289 reposts · 155 bookmarks · 29 replies (as of 2026-12-26) |
 
 ## Output
 

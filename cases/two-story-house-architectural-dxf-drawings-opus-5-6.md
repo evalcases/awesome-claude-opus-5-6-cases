@@ -10,7 +10,7 @@ Claude Opus 5.6 wrote Python code to draw 13,747 CAD objects across six architec
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Tags | Python |
 | Author | [@Solvaix](https://x.com/Solvaix) |
-| Original post | 981k views · 3.8k likes · 484 reposts · 3.1k bookmarks · 202 replies (as of 2026-12-25) |
+| Original post | 1M views · 3.9k likes · 492 reposts · 3.2k bookmarks · 205 replies (as of 2026-12-26) |
 
 ## Output
 

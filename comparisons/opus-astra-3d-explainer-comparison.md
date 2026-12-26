@@ -10,7 +10,7 @@ Claude Opus 5.6 and GPT-6.3 Astra each made a 3D explainer video in Blender from
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Blender |
 | Author | [@thegreatola](https://x.com/thegreatola) |
-| Original post | 4.9k views · 53 likes · 1 reposts · 13 bookmarks · 22 replies (as of 2026-12-25) |
+| Original post | 5k views · 53 likes · 1 reposts · 13 bookmarks · 22 replies (as of 2026-12-26) |
 
 ## Prompt
 

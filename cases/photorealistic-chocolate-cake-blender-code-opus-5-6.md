@@ -10,7 +10,7 @@ Thirteen Claude Opus 5.6 agents worked for 4 hours using 100+ references to buil
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@DhruvvSaroha](https://x.com/DhruvvSaroha) |
-| Original post | 27k views · 400 likes · 26 reposts · 270 bookmarks · 39 replies (as of 2026-12-25) |
+| Original post | 28k views · 403 likes · 27 reposts · 270 bookmarks · 40 replies (as of 2026-12-26) |
 
 ## Output
 

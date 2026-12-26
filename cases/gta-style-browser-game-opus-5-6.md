@@ -9,7 +9,7 @@ A GTA 6-style game that runs in the browser. The post says someone asked Claude 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 9.9k views · 71 likes · 2 reposts · 22 bookmarks · 3 replies (as of 2026-12-25) |
+| Original post | 10k views · 72 likes · 2 reposts · 23 bookmarks · 3 replies (as of 2026-12-26) |
 
 ## Output
 

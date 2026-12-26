@@ -10,7 +10,7 @@ A set of aircraft models made in Blender with Opus 5.6, including jets, helicopt
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@jackaviation69](https://x.com/jackaviation69) |
-| Original post | 5.9k views · 76 likes · 5 reposts · 44 bookmarks · 34 replies (as of 2026-12-25) |
+| Original post | 6.1k views · 77 likes · 5 reposts · 44 bookmarks · 34 replies (as of 2026-12-26) |
 
 ## Output
 
