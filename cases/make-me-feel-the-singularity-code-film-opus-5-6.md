@@ -9,7 +9,7 @@ A film generated entirely in code, including the sound, after the author asked C
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Avenoxai](https://x.com/Avenoxai) |
-| Original post | 6.1M views · 38k likes · 3.6k reposts · 20k bookmarks · 987 replies (as of 2026-12-25) |
+| Original post | 6.2M views · 38k likes · 3.6k reposts · 20k bookmarks · 989 replies (as of 2026-12-26) |
 
 ## Output
 
