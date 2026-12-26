@@ -9,7 +9,7 @@ A live 3D map of trains, trams, buses, ferries and planes across the Netherlands
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@mtttmmrmns](https://x.com/mtttmmrmns) |
-| Original post | 26k views · 461 likes · 50 reposts · 246 bookmarks · 67 replies (as of 2026-12-25) |
+| Original post | 28k views · 488 likes · 52 reposts · 249 bookmarks · 67 replies (as of 2026-12-26) |
 
 ## Output
 

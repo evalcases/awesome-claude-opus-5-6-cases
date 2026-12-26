@@ -10,7 +10,7 @@ A skate game about an office worker with an enormous butt who kickflips into a g
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@claudeyslav](https://x.com/claudeyslav) |
-| Original post | 22k views · 15 likes · 0 reposts · 3 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 25k views · 16 likes · 0 reposts · 3 bookmarks · 7 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -10,7 +10,7 @@ The same car built with the same prompt in Three.js: Astra 6.3 on top and Opus 5
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@pr0mptcat](https://x.com/pr0mptcat) |
-| Original post | 19k views · 172 likes · 14 reposts · 56 bookmarks · 21 replies (as of 2026-12-25) |
+| Original post | 19k views · 172 likes · 14 reposts · 56 bookmarks · 21 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
