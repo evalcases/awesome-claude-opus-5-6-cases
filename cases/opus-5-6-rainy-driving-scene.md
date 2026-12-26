@@ -9,7 +9,7 @@ Claude Opus 5.6 produced a rally driving game on a wet forest road, with lap, ti
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@TusharXo](https://x.com/TusharXo) |
-| Original post | 22k views · 117 likes · 2 reposts · 48 bookmarks · 11 replies (as of 2026-12-25) |
+| Original post | 25k views · 118 likes · 2 reposts · 51 bookmarks · 11 replies (as of 2026-12-26) |
 
 ## Output
 

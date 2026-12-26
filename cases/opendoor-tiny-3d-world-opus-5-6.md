@@ -9,7 +9,7 @@ Claude Opus 5.6 built Opendoor as a tiny 3D island world with a hot-air balloon,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EquityDad](https://x.com/EquityDad) |
-| Original post | 6.6k views · 59 likes · 6 reposts · 17 bookmarks · 2 replies (as of 2026-12-25) |
+| Original post | 6.8k views · 59 likes · 6 reposts · 17 bookmarks · 2 replies (as of 2026-12-26) |
 
 ## Output
 
