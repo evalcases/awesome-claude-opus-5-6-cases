@@ -9,7 +9,7 @@ A chess game in which Claude Opus 5.6 plays Stockfish while Stockfish is missing
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexmichael](https://x.com/alexmichael) |
-| Original post | 24k views · 78 likes · 0 reposts · 6 bookmarks · 5 replies (as of 2026-12-25) |
+| Original post | 24k views · 78 likes · 0 reposts · 6 bookmarks · 5 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -10,7 +10,7 @@ Swords made by Opus 5.6 using only Three.js, with no external assets.
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 10k views · 200 likes · 6 reposts · 55 bookmarks · 31 replies (as of 2026-12-25) |
+| Original post | 11k views · 202 likes · 6 reposts · 55 bookmarks · 31 replies (as of 2026-12-26) |
 
 ## Output
 

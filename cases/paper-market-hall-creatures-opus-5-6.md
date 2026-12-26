@@ -9,7 +9,7 @@ A stylized market hall built like a paper model, with hunched dark creatures and
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@R0qu3R1b31r0](https://x.com/R0qu3R1b31r0) |
-| Original post | 18k views · 160 likes · 4 reposts · 5 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 18k views · 159 likes · 4 reposts · 5 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A film that runs for 100 years, drawn live in the browser from code written by O
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@tokenburnerhq](https://x.com/tokenburnerhq) |
-| Original post | 5.2k views · 1 likes · 0 reposts · 0 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 5.2k views · 1 likes · 0 reposts · 0 bookmarks · 1 replies (as of 2026-12-26) |
 
 ## Output
 

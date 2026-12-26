@@ -9,7 +9,7 @@ A pixel-art browser game where a little candle runs across a chart and tries not
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@quietsprite](https://x.com/quietsprite) |
-| Original post | 5.5k views · 1 likes · 0 reposts · 0 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 5.5k views · 1 likes · 0 reposts · 0 bookmarks · 1 replies (as of 2026-12-26) |
 
 ## Output
 
