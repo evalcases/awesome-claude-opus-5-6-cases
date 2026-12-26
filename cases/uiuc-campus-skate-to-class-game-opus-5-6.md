@@ -9,7 +9,7 @@ Claude Opus 5.6 recreated the University of Illinois campus using real building 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@suraj3](https://x.com/suraj3) |
-| Original post | 164k views · 1.5k likes · 89 reposts · 628 bookmarks · 71 replies (as of 2026-12-25) |
+| Original post | 166k views · 1.5k likes · 89 reposts · 628 bookmarks · 71 replies (as of 2026-12-26) |
 
 ## Output
 
