@@ -10,7 +10,7 @@ A first-person squirrel POV through a procedurally generated forest, built from 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@DanielZambrini](https://x.com/DanielZambrini) |
-| Original post | 952k views · 8.9k likes · 552 reposts · 6k bookmarks · 435 replies (as of 2026-12-25) |
+| Original post | 969k views · 9k likes · 557 reposts · 6k bookmarks · 446 replies (as of 2026-12-26) |
 
 ## Output
 
