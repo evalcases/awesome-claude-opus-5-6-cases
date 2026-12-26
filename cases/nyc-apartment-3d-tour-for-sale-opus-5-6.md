@@ -10,7 +10,7 @@ A walkthrough of a code-generated NYC apartment where price tags sit on furnitur
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Three.js |
 | Author | [@davidfromkansas](https://x.com/davidfromkansas) |
-| Original post | 6.3k views · 115 likes · 3 reposts · 40 bookmarks · 27 replies (as of 2026-12-25) |
+| Original post | 6.4k views · 116 likes · 3 reposts · 41 bookmarks · 27 replies (as of 2026-12-26) |
 
 ## Prompt
 

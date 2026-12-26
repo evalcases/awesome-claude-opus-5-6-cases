@@ -9,7 +9,7 @@ A stacked comparison of two 20-second shorts made purely from code with no exter
 | Models | [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@cfenghub](https://x.com/cfenghub) |
-| Original post | 26k views · 134 likes · 4 reposts · 35 bookmarks · 44 replies (as of 2026-12-25) |
+| Original post | 26k views · 134 likes · 4 reposts · 36 bookmarks · 44 replies (as of 2026-12-26) |
 
 ## Side-by-side output
 
