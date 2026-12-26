@@ -9,7 +9,7 @@ A video in which the ocean, moonlight and a whale are drawn entirely from charac
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gota_bara](https://x.com/gota_bara) |
-| Original post | 20k views · 179 likes · 25 reposts · 79 bookmarks · 4 replies (as of 2026-12-25) |
+| Original post | 20k views · 180 likes · 25 reposts · 78 bookmarks · 4 replies (as of 2026-12-25) |
 
 ## Output
 

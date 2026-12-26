@@ -9,7 +9,7 @@ An interactive sand jar builder where you add layers of sand and fill the jar wi
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ChrisGPT](https://x.com/ChrisGPT) |
-| Original post | 5.5k views · 59 likes · 0 reposts · 7 bookmarks · 7 replies (as of 2026-12-25) |
+| Original post | 5.8k views · 61 likes · 0 reposts · 7 bookmarks · 7 replies (as of 2026-12-25) |
 
 ## Output
 

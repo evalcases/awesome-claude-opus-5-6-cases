@@ -9,7 +9,7 @@ An animation titled "字" made with Claude Opus 5.6: radicals collide to form ne
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@lemomo_ai](https://x.com/lemomo_ai) |
-| Original post | 15k views · 124 likes · 12 reposts · 64 bookmarks · 33 replies (as of 2026-12-25) |
+| Original post | 17k views · 135 likes · 13 reposts · 67 bookmarks · 35 replies (as of 2026-12-25) |
 
 ## Output
 

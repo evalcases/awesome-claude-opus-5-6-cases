@@ -9,7 +9,7 @@ A proposal deck that Opus 5.6 designed from source material without any design i
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@fsm_shimizu](https://x.com/fsm_shimizu) |
-| Original post | 20k views · 23 likes · 0 reposts · 15 bookmarks · 1 replies (as of 2026-12-25) |
+| Original post | 20k views · 23 likes · 0 reposts · 14 bookmarks · 1 replies (as of 2026-12-25) |
 
 ## Output
 
