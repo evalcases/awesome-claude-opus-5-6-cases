@@ -9,7 +9,7 @@ A three-minute documentary about AI taking over the world, made in code with Cla
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@erdiolog](https://x.com/erdiolog) |
-| Original post | 174k views · 1.1k likes · 162 reposts · 963 bookmarks · 69 replies (as of 2026-12-26) |
+| Original post | 177k views · 1.2k likes · 165 reposts · 977 bookmarks · 71 replies (as of 2026-12-26) |
 
 ## Output
 

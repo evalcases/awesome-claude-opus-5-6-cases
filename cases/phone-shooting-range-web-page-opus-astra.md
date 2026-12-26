@@ -9,7 +9,7 @@ A shooting-range web page that opens on a phone, where the player can dump a mag
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@allyoutpost](https://x.com/allyoutpost) |
-| Original post | 226k views · 1.8k likes · 74 reposts · 772 bookmarks · 25 replies (as of 2026-12-26) |
+| Original post | 373k views · 2.1k likes · 92 reposts · 921 bookmarks · 29 replies (as of 2026-12-26) |
 
 ## Output
 

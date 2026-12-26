@@ -9,7 +9,7 @@ A film in which every frame is code, made by Opus 5.6 in 1.5 hours after the aut
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CarleoneAi](https://x.com/CarleoneAi) |
-| Original post | 128k views · 600 likes · 21 reposts · 459 bookmarks · 16 replies (as of 2026-12-26) |
+| Original post | 130k views · 614 likes · 21 reposts · 475 bookmarks · 16 replies (as of 2026-12-26) |
 
 ## Output
 
