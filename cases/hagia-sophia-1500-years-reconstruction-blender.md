@@ -10,7 +10,7 @@ A nearly 2-minute 3D historical film reconstructing 1,500 years of Hagia Sophia 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@mesutfelat](https://x.com/mesutfelat) |
-| Original post | 10k views · 84 likes · 13 reposts · 37 bookmarks · 8 replies (as of 2026-12-26) |
+| Original post | 11k views · 88 likes · 13 reposts · 40 bookmarks · 8 replies (as of 2026-12-27) |
 
 ## Output
 

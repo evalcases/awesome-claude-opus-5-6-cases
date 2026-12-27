@@ -9,7 +9,7 @@ Side-by-side NVIDIA Isaac Sim soft-tissue hysterectomy benchmark testing GPT-6.3
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@VeridienAI](https://x.com/VeridienAI) |
-| Original post | 1.7M views · 2.4k likes · 207 reposts · 1.2k bookmarks · 128 replies (as of 2026-12-26) |
+| Original post | 1.9M views · 2.6k likes · 221 reposts · 1.3k bookmarks · 142 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 
