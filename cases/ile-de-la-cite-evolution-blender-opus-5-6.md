@@ -10,7 +10,7 @@ A 3D animation of how the Ile de la Cite in Paris changed from before Lutetia to
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@tristanmf](https://x.com/tristanmf) |
-| Original post | 15k views · 164 likes · 12 reposts · 68 bookmarks · 21 replies (as of 2026-12-26) |
+| Original post | 15k views · 164 likes · 12 reposts · 67 bookmarks · 21 replies (as of 2026-12-27) |
 
 ## Output
 

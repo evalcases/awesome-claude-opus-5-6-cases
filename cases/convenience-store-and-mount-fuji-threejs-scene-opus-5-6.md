@@ -10,7 +10,7 @@ A photorealistic real-time Three.js scene of a Japanese convenience store with M
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 296k views · 2.4k likes · 208 reposts · 2.6k bookmarks · 41 replies (as of 2026-12-26) |
+| Original post | 299k views · 2.4k likes · 208 reposts · 2.6k bookmarks · 41 replies (as of 2026-12-27) |
 
 ## Prompt
 

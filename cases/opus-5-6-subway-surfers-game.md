@@ -9,7 +9,7 @@ A browser subway-surfing game built with Claude Opus 5.6 in about 7 hours, shown
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@bosunatiklama](https://x.com/bosunatiklama) |
-| Original post | 1.7M views · 2.3k likes · 30 reposts · 814 bookmarks · 84 replies (as of 2026-12-26) |
+| Original post | 2.1M views · 2.4k likes · 32 reposts · 860 bookmarks · 86 replies (as of 2026-12-27) |
 
 ## Output
 

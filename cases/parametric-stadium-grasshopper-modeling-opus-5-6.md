@@ -9,7 +9,7 @@ A fully procedural stadium modeled in Grasshopper 2 by Claude Opus 5.6, with cus
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@shion_takk](https://x.com/shion_takk) |
-| Original post | 22k views · 54 likes · 2 reposts · 37 bookmarks · 1 replies (as of 2026-12-26) |
+| Original post | 22k views · 54 likes · 2 reposts · 37 bookmarks · 1 replies (as of 2026-12-27) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Torchlight Depths, a self-playing 3D isometric dungeon action game in three.js w
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@loktar00](https://x.com/loktar00) |
-| Original post | 151k views · 1.5k likes · 80 reposts · 1.7k bookmarks · 46 replies (as of 2026-12-26) |
+| Original post | 192k views · 1.7k likes · 96 reposts · 1.8k bookmarks · 47 replies (as of 2026-12-27) |
 
 ## Prompt
 
