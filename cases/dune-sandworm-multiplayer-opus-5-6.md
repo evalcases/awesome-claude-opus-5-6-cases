@@ -9,7 +9,7 @@ A multiplayer sandworm game inspired by the Dune worm drift scene, made with Opu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@deni_ersht](https://x.com/deni_ersht) |
-| Original post | 1.9M views · 4k likes · 254 reposts · 2k bookmarks · 198 replies (as of 2026-12-26) |
+| Original post | 4.7M views · 5.9k likes · 452 reposts · 3.3k bookmarks · 317 replies (as of 2026-12-27) |
 
 ## Output
 
