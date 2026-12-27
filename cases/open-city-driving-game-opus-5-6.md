@@ -9,7 +9,7 @@ A playable open-city scene: an aerial view of a coastal city, first-person motor
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@neoldu](https://x.com/neoldu) |
-| Original post | 460k views · 676 likes · 19 reposts · 376 bookmarks · 86 replies (as of 2026-12-26) |
+| Original post | 465k views · 708 likes · 21 reposts · 389 bookmarks · 88 replies (as of 2026-12-27) |
 
 ## Output
 

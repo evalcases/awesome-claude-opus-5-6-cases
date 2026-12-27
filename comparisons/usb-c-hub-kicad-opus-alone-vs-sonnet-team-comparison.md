@@ -9,7 +9,7 @@ Side-by-side design of the same USB-C hub in KiCad: Opus 5.6 alone on the left, 
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Other](https://www.evalcases.com/categories/other) |
 | Author | [@Michaelskywal](https://x.com/Michaelskywal) |
-| Original post | 10k views · 67 likes · 4 reposts · 32 bookmarks · 14 replies (as of 2026-12-26) |
+| Original post | 10k views · 69 likes · 4 reposts · 34 bookmarks · 14 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 
