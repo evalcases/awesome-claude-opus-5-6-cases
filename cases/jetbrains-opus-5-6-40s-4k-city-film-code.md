@@ -9,7 +9,7 @@ Given a single prompt in JetBrains Air, Claude Opus 5.6 produced a 40-second 4K 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@jetbrains](https://x.com/jetbrains) |
-| Original post | 7.8k views · 60 likes · 0 reposts · 12 bookmarks · 3 replies (as of 2026-12-26) |
+| Original post | 7.8k views · 60 likes · 0 reposts · 12 bookmarks · 3 replies (as of 2026-12-27) |
 
 ## Output
 
