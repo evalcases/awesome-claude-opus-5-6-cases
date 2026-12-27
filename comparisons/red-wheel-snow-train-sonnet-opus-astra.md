@@ -9,7 +9,7 @@ A three-way stacked comparison of a red snow-plow train on a mountain railway, l
 | Models | [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 8k views · 13 likes · 2 reposts · 3 bookmarks · 3 replies (as of 2026-12-26) |
+| Original post | 8.2k views · 15 likes · 2 reposts · 3 bookmarks · 3 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 

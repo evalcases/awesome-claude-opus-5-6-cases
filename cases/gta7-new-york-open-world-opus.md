@@ -9,7 +9,7 @@ A playable GTA-style open-world scene in a rainy neon New York, built by Claude 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@holyliquidd](https://x.com/holyliquidd) |
-| Original post | 379k views · 623 likes · 31 reposts · 236 bookmarks · 308 replies (as of 2026-12-26) |
+| Original post | 430k views · 631 likes · 32 reposts · 240 bookmarks · 319 replies (as of 2026-12-27) |
 
 ## Output
 
