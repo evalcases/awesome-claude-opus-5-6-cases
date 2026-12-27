@@ -9,7 +9,7 @@ A long visual journey moves through painted landscapes, including an Impressioni
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@onedio](https://x.com/onedio) |
-| Original post | 33k views · 46 likes · 5 reposts · 9 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 33k views · 45 likes · 5 reposts · 9 bookmarks · 1 replies (as of 2026-12-27) |
 
 ## Output
 

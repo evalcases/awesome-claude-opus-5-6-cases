@@ -9,7 +9,7 @@ A stacked comparison shows an ant-scale scene labeled Opus 5.6 on top and a glow
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@73lV_](https://x.com/73lV_) |
-| Original post | 8.6k views · 38 likes · 5 reposts · 4 bookmarks · 10 replies (as of 2026-12-27) |
+| Original post | 8.9k views · 38 likes · 5 reposts · 3 bookmarks · 10 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 
