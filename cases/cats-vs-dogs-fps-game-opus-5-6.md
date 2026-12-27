@@ -10,7 +10,7 @@ A first-person shooter called CATS vs DOGS, vibe coded with @0xRishi in under a 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@FaZeBloo](https://x.com/FaZeBloo) |
-| Original post | 517k views · 920 likes · 48 reposts · 508 bookmarks · 98 replies (as of 2026-12-26) |
+| Original post | 520k views · 922 likes · 48 reposts · 509 bookmarks · 97 replies (as of 2026-12-27) |
 
 ## Output
 

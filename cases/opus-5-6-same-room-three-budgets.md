@@ -10,7 +10,7 @@ Opus 5.6 rebuilds the same room in Blender on three budgets, $500, $5,000 and $5
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Python |
 | Author | [@mika_systems](https://x.com/mika_systems) |
-| Original post | 17k views · 161 likes · 13 reposts · 205 bookmarks · 7 replies (as of 2026-12-26) |
+| Original post | 17k views · 163 likes · 13 reposts · 207 bookmarks · 7 replies (as of 2026-12-27) |
 
 ## Prompt
 

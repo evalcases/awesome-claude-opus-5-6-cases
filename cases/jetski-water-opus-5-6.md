@@ -9,7 +9,7 @@ A split-screen clip places an Opus 5.6 jet ski ride, labeled as made in 42 minut
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@planetoftechs](https://x.com/planetoftechs) |
-| Original post | 29k views · 64 likes · 6 reposts · 43 bookmarks · 14 replies (as of 2026-12-26) |
+| Original post | 29k views · 64 likes · 6 reposts · 43 bookmarks · 14 replies (as of 2026-12-27) |
 
 ## Output
 

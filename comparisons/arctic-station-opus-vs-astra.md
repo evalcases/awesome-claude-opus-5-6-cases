@@ -9,7 +9,7 @@ A stacked comparison of the same arctic research station prompt in Blender, with
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@lumenxbt](https://x.com/lumenxbt) |
-| Original post | 13k views · 29 likes · 0 reposts · 10 bookmarks · 11 replies (as of 2026-12-26) |
+| Original post | 13k views · 29 likes · 0 reposts · 10 bookmarks · 11 replies (as of 2026-12-27) |
 
 ## Side-by-side output
 

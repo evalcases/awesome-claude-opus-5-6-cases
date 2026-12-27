@@ -10,7 +10,7 @@ Claude Opus 5.6 makes a video meant to show what it feels like to be an AI, open
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 286k views · 1.9k likes · 140 reposts · 917 bookmarks · 164 replies (as of 2026-12-26) |
+| Original post | 376k views · 2k likes · 141 reposts · 960 bookmarks · 169 replies (as of 2026-12-27) |
 
 ## Prompt
 
