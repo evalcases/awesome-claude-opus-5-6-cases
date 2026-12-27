@@ -9,7 +9,7 @@ A film of Hagia Sophia across 1,500 years, with the church burning, the dome col
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mesutfelat](https://x.com/mesutfelat) |
-| Original post | 38k views · 137 likes · 17 reposts · 93 bookmarks · 9 replies (as of 2026-12-26) |
+| Original post | 39k views · 142 likes · 19 reposts · 94 bookmarks · 9 replies (as of 2026-12-27) |
 
 ## Output
 

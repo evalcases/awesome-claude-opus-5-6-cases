@@ -9,7 +9,7 @@ A Hollywood-style sci-fi action movie VFX scene built using a 100% AI-driven cin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@mr_igor_sanz](https://x.com/mr_igor_sanz) |
-| Original post | 28k views · 1.4k likes · 96 reposts · 345 bookmarks · 18 replies (as of 2026-12-26) |
+| Original post | 29k views · 1.4k likes · 98 reposts · 346 bookmarks · 18 replies (as of 2026-12-27) |
 
 ## Output
 
