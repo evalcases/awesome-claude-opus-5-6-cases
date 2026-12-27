@@ -10,7 +10,7 @@ Two similar 3D portraits of a short-haired person rendered side by side in Blend
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@kobe_acc](https://x.com/kobe_acc) |
-| Original post | 64k views · 777 likes · 35 reposts · 526 bookmarks · 22 replies (as of 2026-12-26) |
+| Original post | 65k views · 776 likes · 36 reposts · 530 bookmarks · 22 replies (as of 2026-12-27) |
 
 ## Output
 
