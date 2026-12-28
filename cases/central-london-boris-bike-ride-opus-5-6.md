@@ -9,7 +9,7 @@ A browser game where you ride a Boris bike through a rebuilt central London. The
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@altantutar](https://x.com/altantutar) |
-| Original post | 172k views · 824 likes · 77 reposts · 977 bookmarks · 81 replies (as of 2026-12-27) |
+| Original post | 182k views · 842 likes · 78 reposts · 992 bookmarks · 84 replies (as of 2026-12-27) |
 
 ## Output
 

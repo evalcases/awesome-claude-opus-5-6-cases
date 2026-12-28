@@ -9,7 +9,7 @@ A shop interface for UEFN effects that previews each effect in 3D when selected.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@Corgitonnerre85](https://x.com/Corgitonnerre85) |
-| Original post | 7.6k views · 162 likes · 1 reposts · 139 bookmarks · 4 replies (as of 2026-12-27) |
+| Original post | 7.9k views · 164 likes · 1 reposts · 140 bookmarks · 4 replies (as of 2026-12-27) |
 
 ## Output
 

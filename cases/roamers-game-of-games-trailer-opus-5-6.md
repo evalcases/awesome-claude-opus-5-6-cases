@@ -9,7 +9,7 @@ A trailer for ROAMERS, a game of games with kart racing, an obby, power washing,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RiotIksar](https://x.com/RiotIksar) |
-| Original post | 6.4k views · 54 likes · 1 reposts · 20 bookmarks · 8 replies (as of 2026-12-27) |
+| Original post | 6.7k views · 62 likes · 1 reposts · 24 bookmarks · 10 replies (as of 2026-12-27) |
 
 ## Output
 
