@@ -10,7 +10,7 @@ An animated film built around a blinking cursor, made from 24 Blender scenes cre
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@aneelheisy](https://x.com/aneelheisy) |
-| Original post | 3.6k views · 66 likes · 6 reposts · 1 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 3.6k views · 66 likes · 6 reposts · 1 bookmarks · 2 replies (as of 2026-12-28) |
 
 ## Output
 

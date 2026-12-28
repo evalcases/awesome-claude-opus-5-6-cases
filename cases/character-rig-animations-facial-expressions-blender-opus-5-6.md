@@ -10,7 +10,7 @@ Opus 5.6 modeled a stylized 3D character together with her animations and facial
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 35k views · 499 likes · 26 reposts · 293 bookmarks · 54 replies (as of 2026-12-27) |
+| Original post | 35k views · 502 likes · 26 reposts · 297 bookmarks · 54 replies (as of 2026-12-28) |
 
 ## Prompt
 

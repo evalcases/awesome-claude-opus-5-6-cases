@@ -10,7 +10,7 @@ A flythrough of the Infinity Castle from Demon Slayer, built with Opus 5.6 in Bl
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@xZ_production](https://x.com/xZ_production) |
-| Original post | 20k views · 684 likes · 116 reposts · 1 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 20k views · 670 likes · 116 reposts · 3 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 
