@@ -10,7 +10,7 @@ A 3v3 browser multiplayer FPS game built in 3 hours using Claude Opus 5.6, Three
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Electronynet](https://x.com/Electronynet) |
-| Original post | 14k views · 81 likes · 2 reposts · 46 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 14k views · 81 likes · 2 reposts · 46 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 

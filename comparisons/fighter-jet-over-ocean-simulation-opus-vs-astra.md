@@ -9,7 +9,7 @@ A split-screen comparison between Claude Opus 5.6 (top) and GPT-6.3 Astra (botto
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@xraykh_](https://x.com/xraykh_) |
-| Original post | 32k views · 63 likes · 6 reposts · 33 bookmarks · 1 replies (as of 2026-12-27) |
+| Original post | 33k views · 63 likes · 5 reposts · 33 bookmarks · 1 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 

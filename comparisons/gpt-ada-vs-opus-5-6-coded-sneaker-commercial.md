@@ -9,7 +9,7 @@ Side-by-side comparison of GPT Ada (top) and Claude Opus 5.6 (bottom) generating
 | Models | [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AHSeslami](https://x.com/AHSeslami) |
-| Original post | 9.9k views · 93 likes · 2 reposts · 55 bookmarks · 3 replies (as of 2026-12-27) |
+| Original post | 10k views · 93 likes · 2 reposts · 55 bookmarks · 3 replies (as of 2026-12-28) |
 
 ## Side-by-side output
 

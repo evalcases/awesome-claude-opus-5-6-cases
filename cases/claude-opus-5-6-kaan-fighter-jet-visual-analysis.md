@@ -9,7 +9,7 @@ A 58-second visual analysis demo by Claude Opus 5.6 (Max effort) highlighting KA
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@tahaa_yasin](https://x.com/tahaa_yasin) |
-| Original post | 122k views · 449 likes · 40 reposts · 240 bookmarks · 5 replies (as of 2026-12-27) |
+| Original post | 124k views · 454 likes · 40 reposts · 234 bookmarks · 5 replies (as of 2026-12-28) |
 
 ## Output
 
