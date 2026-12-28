@@ -10,7 +10,7 @@ A medieval battle scene built in Blender, with cavalry dropping through a frozen
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@startvoyager](https://x.com/startvoyager) |
-| Original post | 164k views · 252 likes · 12 reposts · 81 bookmarks · 9 replies (as of 2026-12-27) |
+| Original post | 164k views · 253 likes · 12 reposts · 81 bookmarks · 9 replies (as of 2026-12-28) |
 
 ## Output
 
