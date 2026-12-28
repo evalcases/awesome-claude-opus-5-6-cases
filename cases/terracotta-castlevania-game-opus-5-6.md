@@ -9,7 +9,7 @@ A Castlevania-style game with a Terracotta Warrior theme, based on the story of 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Saccc_c](https://x.com/Saccc_c) |
-| Original post | 220k views · 728 likes · 63 reposts · 416 bookmarks · 167 replies (as of 2026-12-27) |
+| Original post | 251k views · 786 likes · 68 reposts · 443 bookmarks · 166 replies (as of 2026-12-28) |
 
 ## Output
 

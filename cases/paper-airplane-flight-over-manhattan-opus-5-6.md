@@ -9,7 +9,7 @@ A game where you fly a paper airplane anywhere in Manhattan, made with Opus 5.6.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@danielmagill_](https://x.com/danielmagill_) |
-| Original post | 137k views · 1k likes · 66 reposts · 644 bookmarks · 101 replies (as of 2026-12-27) |
+| Original post | 137k views · 1k likes · 67 reposts · 645 bookmarks · 102 replies (as of 2026-12-28) |
 
 ## Output
 

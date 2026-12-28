@@ -10,7 +10,7 @@ Claude Opus 5.6 generated 3D assets and programmed flocking fish, underwater lig
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 21k views · 247 likes · 120 reposts · 111 bookmarks · 20 replies (as of 2026-12-27) |
+| Original post | 22k views · 248 likes · 121 reposts · 111 bookmarks · 20 replies (as of 2026-12-28) |
 
 ## Output
 
