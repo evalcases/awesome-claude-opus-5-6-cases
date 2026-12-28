@@ -9,7 +9,7 @@ A live-action adaptation of an anime about robbers who still haven't made a doll
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@Xmbluee](https://x.com/Xmbluee) |
-| Original post | 287k views · 1.9k likes · 402 reposts · 946 bookmarks · 19 replies (as of 2026-12-27) |
+| Original post | 309k views · 2.1k likes · 419 reposts · 1.1k bookmarks · 20 replies (as of 2026-12-28) |
 
 ## Output
 

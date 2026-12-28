@@ -9,7 +9,7 @@ A coded animation that walks through 6 million years of human evolution, moving 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bigoma_x](https://x.com/bigoma_x) |
-| Original post | 13k views · 509 likes · 69 reposts · 46 bookmarks · 247 replies (as of 2026-12-27) |
+| Original post | 13k views · 510 likes · 69 reposts · 46 bookmarks · 247 replies (as of 2026-12-28) |
 
 ## Output
 

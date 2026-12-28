@@ -9,7 +9,7 @@ An anime scene is turned into a live-action adaptation, with Claude Opus 5.6 wri
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 311k views · 1.3k likes · 293 reposts · 643 bookmarks · 22 replies (as of 2026-12-27) |
+| Original post | 325k views · 1.4k likes · 297 reposts · 665 bookmarks · 22 replies (as of 2026-12-28) |
 
 ## Output
 
