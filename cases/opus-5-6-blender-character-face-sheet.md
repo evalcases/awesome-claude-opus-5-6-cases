@@ -10,7 +10,7 @@ Claude Opus 5.6 iteratively corrected an anime character face in Blender, shown 
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@IHayato](https://x.com/IHayato) |
-| Original post | 9.7k views · 66 likes · 3 reposts · 70 bookmarks · 1 replies (as of 2026-12-27) |
+| Original post | 9.9k views · 66 likes · 3 reposts · 70 bookmarks · 1 replies (as of 2026-12-28) |
 
 ## Output
 

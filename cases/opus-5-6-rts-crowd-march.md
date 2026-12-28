@@ -9,7 +9,7 @@ An Unreal Engine RTS made with Claude Opus 5.6 shows thousands of blue units flo
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BeyondTheBoxCN](https://x.com/BeyondTheBoxCN) |
-| Original post | 23k views · 362 likes · 26 reposts · 252 bookmarks · 18 replies (as of 2026-12-27) |
+| Original post | 23k views · 362 likes · 26 reposts · 251 bookmarks · 18 replies (as of 2026-12-28) |
 
 ## Output
 
