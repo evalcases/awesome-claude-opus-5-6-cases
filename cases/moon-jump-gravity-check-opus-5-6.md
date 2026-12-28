@@ -9,7 +9,7 @@ A tracking overlay follows John Young's backpack through an Apollo 16 jump and p
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@rektbutwiser](https://x.com/rektbutwiser) |
-| Original post | 3.4M views · 5.1k likes · 373 reposts · 1.7k bookmarks · 341 replies (as of 2026-12-27) |
+| Original post | 3.6M views · 5.2k likes · 381 reposts · 1.8k bookmarks · 345 replies (as of 2026-12-28) |
 
 ## Output
 
