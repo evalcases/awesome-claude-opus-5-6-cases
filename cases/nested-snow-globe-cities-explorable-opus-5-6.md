@@ -9,7 +9,7 @@ Claude Opus 5.6 built mini-models of 500 cities as snow globes nested within one
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@edwinarbus](https://x.com/edwinarbus) |
-| Original post | 559k views · 3.4k likes · 258 reposts · 2.2k bookmarks · 250 replies (as of 2026-12-27) |
+| Original post | 575k views · 3.4k likes · 260 reposts · 2.2k bookmarks · 250 replies (as of 2026-12-28) |
 
 ## Output
 

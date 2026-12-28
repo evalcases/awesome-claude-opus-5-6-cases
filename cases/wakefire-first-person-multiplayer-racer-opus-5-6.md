@@ -9,7 +9,7 @@ Wakefire, a first-person multiplayer browser racer with up to 6 riders, peer-to-
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Alexxcastlee](https://x.com/Alexxcastlee) |
-| Original post | 35k views · 127 likes · 10 reposts · 58 bookmarks · 55 replies (as of 2026-12-27) |
+| Original post | 36k views · 128 likes · 10 reposts · 58 bookmarks · 55 replies (as of 2026-12-28) |
 
 ## Output
 
