@@ -10,7 +10,7 @@ Claude Opus 5.6 coded four 3D animation scenes in Blender with textures and an H
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 27k views · 379 likes · 273 reposts · 114 bookmarks · 15 replies (as of 2026-12-27) |
+| Original post | 27k views · 379 likes · 273 reposts · 115 bookmarks · 15 replies (as of 2026-12-28) |
 
 ## Output
 
