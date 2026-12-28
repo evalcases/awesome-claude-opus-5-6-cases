@@ -9,7 +9,7 @@ A VFX breakdown of REIRIE "斑" that Opus 5.6 assembled from a work folder, expo
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Ray_T6L](https://x.com/Ray_T6L) |
-| Original post | 3k views · 107 likes · 15 reposts · 40 bookmarks · 2 replies (as of 2026-12-27) |
+| Original post | 40k views · 1k likes · 113 reposts · 441 bookmarks · 6 replies (as of 2026-12-28) |
 
 ## Output
 

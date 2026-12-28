@@ -9,7 +9,7 @@ An isometric action RPG inspired by Bloodborne, built with Opus 5.6 over three d
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MengTo](https://x.com/MengTo) |
-| Original post | 793k views · 5.9k likes · 295 reposts · 3.7k bookmarks · 426 replies (as of 2026-12-27) |
+| Original post | 838k views · 6k likes · 302 reposts · 3.7k bookmarks · 432 replies (as of 2026-12-28) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A browser skateboarding game built with Claude Opus 5.6 and Higgsfield MCP, play
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 1.3M views · 4.4k likes · 519 reposts · 2.6k bookmarks · 252 replies (as of 2026-12-27) |
+| Original post | 1.3M views · 4.5k likes · 528 reposts · 2.7k bookmarks · 262 replies (as of 2026-12-28) |
 
 ## Output
 
