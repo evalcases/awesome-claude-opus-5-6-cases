@@ -9,7 +9,7 @@ Claude Opus 5.6 continued a 3D anime base model, refining the eyelash shape duri
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@zenmai_lab555](https://x.com/zenmai_lab555) |
-| Original post | 6.5k views · 109 likes · 5 reposts · 91 bookmarks · 0 replies (as of 2026-12-27) |
+| Original post | 6.6k views · 109 likes · 5 reposts · 92 bookmarks · 0 replies (as of 2026-12-28) |
 
 ## Output
 
