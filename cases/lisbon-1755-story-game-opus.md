@@ -9,7 +9,7 @@ A browser story game recreates Lisbon in the days before the 1755 earthquake, bu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@nick_shatilo](https://x.com/nick_shatilo) |
-| Original post | 54k views · 467 likes · 56 reposts · 238 bookmarks · 30 replies (as of 2026-12-27) |
+| Original post | 56k views · 470 likes · 56 reposts · 240 bookmarks · 30 replies (as of 2026-12-28) |
 
 ## Output
 

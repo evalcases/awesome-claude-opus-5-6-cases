@@ -9,7 +9,7 @@ The first episode of Doe, a short made with Opus 5.6, Astra 6.3, and Seedance 2.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@dogacan](https://x.com/dogacan) |
-| Original post | 15k views · 262 likes · 7 reposts · 1 bookmarks · 138 replies (as of 2026-12-27) |
+| Original post | 16k views · 265 likes · 7 reposts · 1 bookmarks · 139 replies (as of 2026-12-28) |
 
 ## Output
 

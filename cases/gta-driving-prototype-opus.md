@@ -9,7 +9,7 @@ After about an hour with Claude Opus 5.6, a GTA-style prototype already lets the
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@mbangulaa51](https://x.com/mbangulaa51) |
-| Original post | 24k views · 109 likes · 1 reposts · 29 bookmarks · 6 replies (as of 2026-12-27) |
+| Original post | 24k views · 109 likes · 1 reposts · 29 bookmarks · 6 replies (as of 2026-12-28) |
 
 ## Output
 
