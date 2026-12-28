@@ -9,7 +9,7 @@ A sequence of scenes made in Roblox Studio with the new Claude Opus 5.6, includi
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@raredropstudio](https://x.com/raredropstudio) |
-| Original post | 23k views · 261 likes · 9 reposts · 125 bookmarks · 17 replies (as of 2026-12-27) |
+| Original post | 23k views · 261 likes · 9 reposts · 126 bookmarks · 16 replies (as of 2026-12-28) |
 
 ## Output
 
