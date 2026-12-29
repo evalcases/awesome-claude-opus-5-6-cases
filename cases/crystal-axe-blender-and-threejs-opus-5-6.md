@@ -10,7 +10,7 @@ The same ornate crystal axe, with crystal blades, gold Greek-key collars, a glow
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Three.js |
 | Author | [@shmopixbzn](https://x.com/shmopixbzn) |
-| Original post | 47k views · 630 likes · 34 reposts · 606 bookmarks · 29 replies (as of 2026-12-28) |
+| Original post | 47k views · 630 likes · 34 reposts · 606 bookmarks · 29 replies (as of 2026-12-29) |
 
 ## Output
 
