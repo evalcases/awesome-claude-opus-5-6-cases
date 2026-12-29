@@ -10,7 +10,7 @@ A third-person samurai game scene in a rainy feudal Japanese village, shown as t
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Blender |
 | Author | [@semichenkko](https://x.com/semichenkko) |
-| Original post | 214k views · 1.2k likes · 68 reposts · 2.4k bookmarks · 42 replies (as of 2026-12-28) |
+| Original post | 216k views · 1.2k likes · 68 reposts · 2.4k bookmarks · 42 replies (as of 2026-12-29) |
 
 ## Prompt
 
