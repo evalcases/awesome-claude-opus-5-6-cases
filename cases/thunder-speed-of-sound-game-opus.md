@@ -9,7 +9,7 @@ A game scene where thunder reaches the player at the real speed of sound, with v
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Atum0x](https://x.com/Atum0x) |
-| Original post | 22k views · 274 likes · 7 reposts · 121 bookmarks · 14 replies (as of 2026-12-28) |
+| Original post | 26k views · 288 likes · 8 reposts · 126 bookmarks · 16 replies (as of 2026-12-29) |
 
 ## Output
 

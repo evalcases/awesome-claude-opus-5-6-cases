@@ -9,7 +9,7 @@ A turntable video and image of a rabbit character whose hair was rebuilt as a 3D
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@towa_aidev](https://x.com/towa_aidev) |
-| Original post | 26k views · 316 likes · 23 reposts · 416 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 27k views · 323 likes · 23 reposts · 421 bookmarks · 1 replies (as of 2026-12-29) |
 
 ## Output
 

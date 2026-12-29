@@ -10,7 +10,7 @@ An architectural drawing set for a 4,668 sq ft home, generated as an editable DX
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Tags | CAD, Python |
 | Author | [@claudeskills101](https://x.com/claudeskills101) |
-| Original post | 7.7k views · 41 likes · 5 reposts · 76 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 9.1k views · 42 likes · 6 reposts · 86 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ An isometric Fallout-inspired game that Opus 5.6 made in 36 hours. The author sa
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MengTo](https://x.com/MengTo) |
-| Original post | 77k views · 1.1k likes · 65 reposts · 693 bookmarks · 88 replies (as of 2026-12-28) |
+| Original post | 78k views · 1.1k likes · 65 reposts · 695 bookmarks · 89 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A wrestling-game scene used to ask whether WWE is scripted, with on-screen choic
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ektelligence](https://x.com/ektelligence) |
-| Original post | 163k views · 211 likes · 4 reposts · 97 bookmarks · 21 replies (as of 2026-12-28) |
+| Original post | 253k views · 259 likes · 6 reposts · 127 bookmarks · 28 replies (as of 2026-12-29) |
 
 ## Output
 

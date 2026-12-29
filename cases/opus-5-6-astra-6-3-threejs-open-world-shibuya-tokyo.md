@@ -10,7 +10,7 @@ Interactive Three.js open-world recreation of Tokyo focusing on Shibuya, where p
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@norio](https://x.com/norio) |
-| Original post | 4k views · 71 likes · 6 reposts · 50 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 99k views · 1.2k likes · 132 reposts · 641 bookmarks · 50 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A split-screen comparison of the same 10-second shot of a red plane flying throu
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 8.3k views · 42 likes · 2 reposts · 12 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 8.7k views · 43 likes · 2 reposts · 12 bookmarks · 1 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

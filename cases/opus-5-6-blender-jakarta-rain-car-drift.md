@@ -10,7 +10,7 @@ Full 3D cinematic animation of two cars drifting through Bundaran HI in Jakarta 
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@Rifqiartstudio](https://x.com/Rifqiartstudio) |
-| Original post | 7.9k views · 149 likes · 14 reposts · 49 bookmarks · 23 replies (as of 2026-12-28) |
+| Original post | 269k views · 1.8k likes · 252 reposts · 695 bookmarks · 141 replies (as of 2026-12-29) |
 
 ## Output
 

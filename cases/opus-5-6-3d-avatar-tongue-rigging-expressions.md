@@ -9,7 +9,7 @@
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@zzfujixx](https://x.com/zzfujixx) |
-| Original post | 2.6k views · 60 likes · 4 reposts · 74 bookmarks · 1 replies (as of 2026-12-28) |
+| Original post | 22k views · 412 likes · 30 reposts · 486 bookmarks · 4 replies (as of 2026-12-29) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A simulated 2027 news broadcast generated after asking Opus 5.6 to predict the y
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@kevinxu](https://x.com/kevinxu) |
-| Original post | 8.4M views · 4.9k likes · 412 reposts · 4.4k bookmarks · 313 replies (as of 2026-12-28) |
+| Original post | 16M views · 5.6k likes · 490 reposts · 5k bookmarks · 366 replies (as of 2026-12-29) |
 
 ## Output
 
