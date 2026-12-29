@@ -9,7 +9,7 @@ A 7.5-minute documentary about how AI might take over the world, for which Opus 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@wjsidiss](https://x.com/wjsidiss) |
-| Original post | 24k views · 161 likes · 7 reposts · 217 bookmarks · 7 replies (as of 2026-12-28) |
+| Original post | 24k views · 160 likes · 7 reposts · 214 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Prompt
 
