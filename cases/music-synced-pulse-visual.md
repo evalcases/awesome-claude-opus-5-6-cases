@@ -9,7 +9,7 @@ Opus 5.6 redid a circular visual of glowing spiral lobes that pulse in sync with
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@QiaochuYuan](https://x.com/QiaochuYuan) |
-| Original post | 2.4k views · 58 likes · 2 reposts · 22 bookmarks · 9 replies (as of 2026-12-28) |
+| Original post | 6.4k views · 160 likes · 6 reposts · 65 bookmarks · 17 replies (as of 2026-12-29) |
 
 ## Output
 
