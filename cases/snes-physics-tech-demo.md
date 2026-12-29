@@ -13,7 +13,7 @@ Claude Opus 5.6 helped build a technical demo that runs on a stock Super Nintend
 
 ## Output
 
-[![SNES Technical Demo with Live Fire, Liquid, Hair, and Cloth Physics — watch on EvalCases](https://files.evalcases.com/cases/snes-physics-tech-demo/x-poster-0d34a5a2f4b3.jpg)](https://www.evalcases.com/cases/snes-physics-tech-demo)
+[![SNES Technical Demo with Live Fire, Liquid, Hair, and Cloth Physics — watch on EvalCases](https://files.evalcases.com/cases/snes-physics-tech-demo/poster-ce46a1d42ba4.jpg)](https://www.evalcases.com/cases/snes-physics-tech-demo)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/snes-physics-tech-demo)
 

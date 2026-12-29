@@ -13,7 +13,7 @@ A side-scrolling MapleStory-style action game in which a character fights giant 
 
 ## Output
 
-[![MapleStory-Style Boss Battle in an Ice Cave — watch on EvalCases](https://files.evalcases.com/cases/maple-style-ice-cave-boss-game/x-poster-657c0e173f80.jpg)](https://www.evalcases.com/cases/maple-style-ice-cave-boss-game)
+[![MapleStory-Style Boss Battle in an Ice Cave — watch on EvalCases](https://files.evalcases.com/cases/maple-style-ice-cave-boss-game/poster-3e1850c22293.jpg)](https://www.evalcases.com/cases/maple-style-ice-cave-boss-game)
 
 ▶ [Watch the video on EvalCases](https://www.evalcases.com/cases/maple-style-ice-cave-boss-game)
 
