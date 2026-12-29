@@ -9,7 +9,7 @@ A piano synthesizer that generates sound entirely through physical modeling, vis
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@firefoxist](https://x.com/firefoxist) |
-| Original post | 10k views · 230 likes · 35 reposts · 112 bookmarks · 13 replies (as of 2026-12-29) |
+| Original post | 164k views · 2.5k likes · 348 reposts · 1.7k bookmarks · 80 replies (as of 2026-12-29) |
 
 ## Output
 

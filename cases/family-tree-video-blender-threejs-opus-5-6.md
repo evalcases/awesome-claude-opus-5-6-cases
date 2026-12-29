@@ -10,7 +10,7 @@ A video built from the author's family tree, with scenes built in code using Ble
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Three.js |
 | Author | [@kececienes](https://x.com/kececienes) |
-| Original post | 74k views · 289 likes · 8 reposts · 241 bookmarks · 18 replies (as of 2026-12-29) |
+| Original post | 74k views · 289 likes · 8 reposts · 240 bookmarks · 18 replies (as of 2026-12-29) |
 
 ## Output
 

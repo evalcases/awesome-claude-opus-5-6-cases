@@ -9,7 +9,7 @@ An illustrated map showing the Roman Empire's population density, cities, coloni
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@Euthenos_](https://x.com/Euthenos_) |
-| Original post | 2.6k views · 55 likes · 5 reposts · 31 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 31k views · 574 likes · 53 reposts · 283 bookmarks · 20 replies (as of 2026-12-29) |
 
 ## Output
 
