@@ -9,7 +9,7 @@ Side-by-side skateboarding game scenes from the same prompt, with Opus 4.8 on to
 | Models | [Claude Opus 4.8](https://www.evalcases.com/models/claude-opus-4-8) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 62k views · 473 likes · 227 reposts · 81 bookmarks · 19 replies (as of 2026-12-28) |
+| Original post | 63k views · 479 likes · 229 reposts · 83 bookmarks · 20 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

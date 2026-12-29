@@ -9,7 +9,7 @@ A virtual art-history walk through a painted landscape, prepared with Claude Opu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@bosunatiklama](https://x.com/bosunatiklama) |
-| Original post | 119k views · 758 likes · 50 reposts · 541 bookmarks · 13 replies (as of 2026-12-28) |
+| Original post | 120k views · 754 likes · 50 reposts · 537 bookmarks · 13 replies (as of 2026-12-29) |
 
 ## Output
 
