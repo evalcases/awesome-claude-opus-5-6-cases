@@ -9,7 +9,7 @@ A surfing game built with Claude Opus 5.6, showing a surfer riding waves, with a
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@carsales_guy](https://x.com/carsales_guy) |
-| Original post | 6k views · 81 likes · 1 reposts · 36 bookmarks · 31 replies (as of 2026-12-28) |
+| Original post | 6.7k views · 92 likes · 2 reposts · 43 bookmarks · 35 replies (as of 2026-12-29) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A colorful math game that adapts difficulty to a 7-year-old player, made with Cl
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@BeardyBrandon](https://x.com/BeardyBrandon) |
-| Original post | 58k views · 674 likes · 57 reposts · 648 bookmarks · 39 replies (as of 2026-12-28) |
+| Original post | 87k views · 851 likes · 72 reposts · 831 bookmarks · 50 replies (as of 2026-12-29) |
 
 ## Prompt
 

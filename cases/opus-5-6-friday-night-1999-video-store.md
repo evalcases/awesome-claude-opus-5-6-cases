@@ -9,7 +9,7 @@ A camcorder-style walk through a 1999 video rental store, dated October 29, 1999
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@andrewmichaelio](https://x.com/andrewmichaelio) |
-| Original post | 14k views · 478 likes · 46 reposts · 148 bookmarks · 8 replies (as of 2026-12-28) |
+| Original post | 19k views · 581 likes · 57 reposts · 187 bookmarks · 7 replies (as of 2026-12-29) |
 
 ## Output
 
