@@ -10,7 +10,7 @@ A browser-based Formula 1 racing game with dynamic weather and physics built ove
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Adidotdev](https://x.com/Adidotdev) |
-| Original post | 12k views · 213 likes · 14 reposts · 136 bookmarks · 31 replies (as of 2026-12-28) |
+| Original post | 12k views · 212 likes · 15 reposts · 135 bookmarks · 32 replies (as of 2026-12-29) |
 
 ## Prompt
 
