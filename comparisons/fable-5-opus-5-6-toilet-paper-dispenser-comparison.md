@@ -9,7 +9,7 @@ A side-by-side comparison shows a Fable 5 Three.js toilet paper dispenser sketch
 | Models | [Claude Fable 5](https://www.evalcases.com/models/claude-fable-5) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@thebrunchguy](https://x.com/thebrunchguy) |
-| Original post | 6.4k views · 46 likes · 4 reposts · 27 bookmarks · 4 replies (as of 2026-12-28) |
+| Original post | 6.4k views · 45 likes · 4 reposts · 27 bookmarks · 4 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

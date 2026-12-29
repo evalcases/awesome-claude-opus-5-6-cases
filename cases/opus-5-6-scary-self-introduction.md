@@ -9,7 +9,7 @@ Claude Opus 5.6 made a short, somewhat scary video introducing itself.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@arasmehe](https://x.com/arasmehe) |
-| Original post | 57k views · 1.2k likes · 62 reposts · 527 bookmarks · 24 replies (as of 2026-12-28) |
+| Original post | 58k views · 1.2k likes · 64 reposts · 548 bookmarks · 24 replies (as of 2026-12-29) |
 
 ## Output
 
