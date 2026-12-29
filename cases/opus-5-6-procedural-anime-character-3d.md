@@ -9,7 +9,7 @@ Two 3D turntable videos of an anime character, the later one built procedurally 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@AllegrettoJP](https://x.com/AllegrettoJP) |
-| Original post | 74k views · 586 likes · 53 reposts · 881 bookmarks · 2 replies (as of 2026-12-28) |
+| Original post | 75k views · 587 likes · 54 reposts · 881 bookmarks · 2 replies (as of 2026-12-29) |
 
 ## Output
 

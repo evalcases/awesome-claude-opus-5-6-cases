@@ -9,7 +9,7 @@ A stacked comparison of the same horse-riding scene labeled At Launch, Today, an
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@AI_Screening](https://x.com/AI_Screening) |
-| Original post | 7.6k views · 45 likes · 1 reposts · 7 bookmarks · 5 replies (as of 2026-12-28) |
+| Original post | 9.2k views · 46 likes · 1 reposts · 7 bookmarks · 5 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

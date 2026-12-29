@@ -9,7 +9,7 @@ An interactive website where users build mini planets: a small 3D planet can be 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@kevin_t_ngo](https://x.com/kevin_t_ngo) |
-| Original post | 52k views · 1.4k likes · 107 reposts · 804 bookmarks · 78 replies (as of 2026-12-28) |
+| Original post | 53k views · 1.4k likes · 107 reposts · 806 bookmarks · 78 replies (as of 2026-12-29) |
 
 ## Output
 
