@@ -9,7 +9,7 @@ A Formula 1 game shows the Monaco harbor and a street circuit lined with spectat
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@JaydenDavisNC](https://x.com/JaydenDavisNC) |
-| Original post | 17k views · 226 likes · 15 reposts · 124 bookmarks · 30 replies (as of 2026-12-28) |
+| Original post | 26k views · 248 likes · 16 reposts · 140 bookmarks · 31 replies (as of 2026-12-29) |
 
 ## Output
 

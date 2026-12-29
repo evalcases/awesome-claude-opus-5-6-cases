@@ -9,7 +9,7 @@ A stacked comparison of the same Minato vs Sasuke clip, with Astra 6.3 on top an
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@0xglonix](https://x.com/0xglonix) |
-| Original post | 102k views · 665 likes · 53 reposts · 290 bookmarks · 12 replies (as of 2026-12-28) |
+| Original post | 104k views · 695 likes · 57 reposts · 305 bookmarks · 12 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ Three stacked mech-select screens are labeled Opus 5.6, Sonnet 5.6, and GPT-6.3 
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@umorakk](https://x.com/umorakk) |
-| Original post | 6.6k views · 189 likes · 1 reposts · 62 bookmarks · 0 replies (as of 2026-12-28) |
+| Original post | 6.6k views · 190 likes · 1 reposts · 56 bookmarks · 0 replies (as of 2026-12-29) |
 
 ## Side-by-side output
 

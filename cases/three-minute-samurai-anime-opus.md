@@ -9,7 +9,7 @@ A samurai anime scene shows two swordsmen in a snowy red shrine corridor.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 21k views · 286 likes · 186 reposts · 40 bookmarks · 15 replies (as of 2026-12-28) |
+| Original post | 23k views · 296 likes · 187 reposts · 40 bookmarks · 15 replies (as of 2026-12-29) |
 
 ## Output
 
