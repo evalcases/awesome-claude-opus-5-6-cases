@@ -9,7 +9,7 @@ A browser game in which the player controls a chicken running the wrong way down
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MarioNawfal](https://x.com/MarioNawfal) |
-| Original post | 126k views · 521 likes · 39 reposts · 124 bookmarks · 30 replies (as of 2026-12-29) |
+| Original post | 127k views · 521 likes · 39 reposts · 124 bookmarks · 30 replies (as of 2026-12-30) |
 
 ## Output
 

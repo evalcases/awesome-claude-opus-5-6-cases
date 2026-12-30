@@ -9,7 +9,7 @@ Claude Opus 5.6 and GPT-6.3 Astra built a rifle that runs as a web page and can 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 9.5k views · 67 likes · 0 reposts · 15 bookmarks · 5 replies (as of 2026-12-29) |
+| Original post | 9.6k views · 67 likes · 0 reposts · 15 bookmarks · 5 replies (as of 2026-12-30) |
 
 ## Output
 
