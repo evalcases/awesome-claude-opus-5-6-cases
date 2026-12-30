@@ -9,7 +9,7 @@ A single HTML file renders an interactive human in the browser, with controls fo
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@studio_yebisu](https://x.com/studio_yebisu) |
-| Original post | 6.3k views · 69 likes · 10 reposts · 56 bookmarks · 3 replies (as of 2026-12-29) |
+| Original post | 31k views · 384 likes · 51 reposts · 302 bookmarks · 5 replies (as of 2026-12-30) |
 
 ## Output
 
