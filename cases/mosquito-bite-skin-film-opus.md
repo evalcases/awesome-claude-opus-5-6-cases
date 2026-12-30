@@ -9,7 +9,7 @@ A 60-second 3D film built with Claude Opus 5.6 showing what happens inside the s
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@bigoma_x](https://x.com/bigoma_x) |
-| Original post | 40k views · 702 likes · 75 reposts · 131 bookmarks · 249 replies (as of 2026-12-30) |
+| Original post | 41k views · 706 likes · 76 reposts · 131 bookmarks · 250 replies (as of 2026-12-30) |
 
 ## Output
 

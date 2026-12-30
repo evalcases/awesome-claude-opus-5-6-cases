@@ -9,7 +9,7 @@ A cinematic world imagined with Claude Opus 5.6 where light moves at only 4 mete
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@gshota666](https://x.com/gshota666) |
-| Original post | 307k views · 738 likes · 51 reposts · 381 bookmarks · 67 replies (as of 2026-12-30) |
+| Original post | 312k views · 764 likes · 52 reposts · 391 bookmarks · 65 replies (as of 2026-12-30) |
 
 ## Output
 
