@@ -10,7 +10,7 @@ A first-person remake of a Call of Duty scene, rebuilt in Blender with Claude Op
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@0xCarnagee](https://x.com/0xCarnagee) |
-| Original post | 10k views · 73 likes · 6 reposts · 74 bookmarks · 4 replies (as of 2026-12-29) |
+| Original post | 11k views · 74 likes · 6 reposts · 74 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 
