@@ -9,7 +9,7 @@ A first-person browser game called PULP, where the player slices hyper-real frui
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ErnestoSOFTWARE](https://x.com/ErnestoSOFTWARE) |
-| Original post | 27k views · 321 likes · 18 reposts · 233 bookmarks · 47 replies (as of 2026-12-29) |
+| Original post | 28k views · 323 likes · 18 reposts · 235 bookmarks · 47 replies (as of 2026-12-30) |
 
 ## Output
 

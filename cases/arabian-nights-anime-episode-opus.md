@@ -9,7 +9,7 @@ Claude Opus 5.6 turned a tale from Arabian Nights into a six-minute anime episod
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@thewahkeen](https://x.com/thewahkeen) |
-| Original post | 57k views · 758 likes · 235 reposts · 357 bookmarks · 26 replies (as of 2026-12-29) |
+| Original post | 63k views · 799 likes · 239 reposts · 380 bookmarks · 26 replies (as of 2026-12-30) |
 
 ## Output
 

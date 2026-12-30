@@ -9,7 +9,7 @@ The same character reference is turned into full-body 3D models at Opus 5.6 effo
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@harddeluxe](https://x.com/harddeluxe) |
-| Original post | 5.8k views · 47 likes · 0 reposts · 93 bookmarks · 0 replies (as of 2026-12-29) |
+| Original post | 5.9k views · 47 likes · 0 reposts · 93 bookmarks · 0 replies (as of 2026-12-30) |
 
 ## Output
 

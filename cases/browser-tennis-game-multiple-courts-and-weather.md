@@ -9,7 +9,7 @@ A tennis game features giant stadiums, clay, grass, hard, and indoor courts, plu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@pepegollll](https://x.com/pepegollll) |
-| Original post | 5.8k views · 50 likes · 7 reposts · 62 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 17k views · 139 likes · 15 reposts · 165 bookmarks · 3 replies (as of 2026-12-30) |
 
 ## Output
 

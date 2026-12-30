@@ -9,7 +9,7 @@ Claude Opus 5.6 helped build a technical demo that runs on a stock Super Nintend
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Jackmudr](https://x.com/Jackmudr) |
-| Original post | 58k views · 693 likes · 70 reposts · 284 bookmarks · 16 replies (as of 2026-12-29) |
+| Original post | 60k views · 697 likes · 70 reposts · 283 bookmarks · 17 replies (as of 2026-12-30) |
 
 ## Output
 
