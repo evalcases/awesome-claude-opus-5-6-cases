@@ -9,7 +9,7 @@ A hyperrealistic skydiving game that runs fully in the browser without a game en
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@woodxbt](https://x.com/woodxbt) |
-| Original post | 397k views · 3.2k likes · 158 reposts · 2.3k bookmarks · 146 replies (as of 2026-12-29) |
+| Original post | 474k views · 3.5k likes · 186 reposts · 2.6k bookmarks · 165 replies (as of 2026-12-30) |
 
 ## Output
 

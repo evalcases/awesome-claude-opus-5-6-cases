@@ -9,7 +9,7 @@ A playable game about finding a grandfather's cold wallet of one million bitcoin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@wolfyxbt](https://x.com/wolfyxbt) |
-| Original post | 64k views · 292 likes · 17 reposts · 83 bookmarks · 121 replies (as of 2026-12-29) |
+| Original post | 66k views · 294 likes · 17 reposts · 83 bookmarks · 121 replies (as of 2026-12-30) |
 
 ## Output
 

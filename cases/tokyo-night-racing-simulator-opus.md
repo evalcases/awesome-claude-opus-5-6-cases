@@ -9,7 +9,7 @@ A playable racing simulator runs through a neon city at night, with position, la
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@aytyen](https://x.com/aytyen) |
-| Original post | 103k views · 646 likes · 388 reposts · 272 bookmarks · 54 replies (as of 2026-12-29) |
+| Original post | 106k views · 648 likes · 389 reposts · 275 bookmarks · 54 replies (as of 2026-12-30) |
 
 ## Output
 

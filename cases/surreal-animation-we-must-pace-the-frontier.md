@@ -9,7 +9,7 @@ A surreal one-minute coded animation transforms a familiar AI slogan into distor
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@chetaslua](https://x.com/chetaslua) |
-| Original post | 6.8k views · 145 likes · 2 reposts · 22 bookmarks · 18 replies (as of 2026-12-29) |
+| Original post | 19k views · 322 likes · 9 reposts · 66 bookmarks · 23 replies (as of 2026-12-30) |
 
 ## Output
 
