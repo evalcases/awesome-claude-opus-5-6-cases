@@ -9,7 +9,7 @@ A side-scrolling MapleStory-style action game in which a character fights giant 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@i_like_ai0](https://x.com/i_like_ai0) |
-| Original post | 95k views · 305 likes · 24 reposts · 131 bookmarks · 11 replies (as of 2026-12-29) |
+| Original post | 100k views · 312 likes · 25 reposts · 134 bookmarks · 11 replies (as of 2026-12-30) |
 
 ## Output
 
