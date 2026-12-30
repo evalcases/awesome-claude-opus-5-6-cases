@@ -9,7 +9,7 @@ A motion-graphics video recreated entirely in code by Opus 5.6 from a reference 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@athrix_codes](https://x.com/athrix_codes) |
-| Original post | 98k views · 2.3k likes · 62 reposts · 1.8k bookmarks · 77 replies (as of 2026-12-29) |
+| Original post | 100k views · 2.3k likes · 63 reposts · 1.9k bookmarks · 79 replies (as of 2026-12-30) |
 
 ## Output
 
