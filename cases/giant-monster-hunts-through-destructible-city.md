@@ -10,7 +10,7 @@ An Unreal Engine game in which a giant monster chases the player through a fully
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine, Python |
 | Author | [@TokenGremlin](https://x.com/TokenGremlin) |
-| Original post | 7.5k views · 118 likes · 6 reposts · 30 bookmarks · 36 replies (as of 2026-12-29) |
+| Original post | 14k views · 207 likes · 15 reposts · 70 bookmarks · 53 replies (as of 2026-12-30) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A 3D reconstruction of the blobfish, built from the bones with Claude Opus 5.6 i
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@lumpusai](https://x.com/lumpusai) |
-| Original post | 237k views · 2.8k likes · 67 reposts · 536 bookmarks · 15 replies (as of 2026-12-29) |
+| Original post | 244k views · 2.8k likes · 67 reposts · 552 bookmarks · 15 replies (as of 2026-12-30) |
 
 ## Output
 

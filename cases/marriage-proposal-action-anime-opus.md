@@ -9,7 +9,7 @@ A 9-minute action anime adapted from a marriage proposal, with Opus 5.6 writing,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@tessmoro](https://x.com/tessmoro) |
-| Original post | 27k views · 547 likes · 223 reposts · 170 bookmarks · 10 replies (as of 2026-12-29) |
+| Original post | 31k views · 618 likes · 227 reposts · 214 bookmarks · 10 replies (as of 2026-12-30) |
 
 ## Output
 

@@ -9,7 +9,7 @@
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@sammyrusso03](https://x.com/sammyrusso03) |
-| Original post | 61k views · 182 likes · 28 reposts · 84 bookmarks · 154 replies (as of 2026-12-29) |
+| Original post | 69k views · 192 likes · 28 reposts · 88 bookmarks · 170 replies (as of 2026-12-30) |
 
 ## Output
 

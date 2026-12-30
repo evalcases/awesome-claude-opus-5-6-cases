@@ -9,7 +9,7 @@ Claude Opus 5.6 coded every stage of an 18-shot, 580-frame Cinema 4D product com
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 26k views · 448 likes · 279 reposts · 125 bookmarks · 7 replies (as of 2026-12-29) |
+| Original post | 27k views · 450 likes · 280 reposts · 125 bookmarks · 7 replies (as of 2026-12-30) |
 
 ## Output
 
