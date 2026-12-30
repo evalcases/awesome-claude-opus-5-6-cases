@@ -9,7 +9,7 @@ A looping animation turns a Christmas illustration into a moving scene with blin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [image-illustration-character](https://www.evalcases.com/categories/image-illustration-character) |
 | Author | [@makeryinc](https://x.com/makeryinc) |
-| Original post | 4.4k views · 37 likes · 5 reposts · 42 bookmarks · 0 replies (as of 2026-12-30) |
+| Original post | 4.5k views · 36 likes · 5 reposts · 42 bookmarks · 0 replies (as of 2026-12-30) |
 
 ## Output
 
