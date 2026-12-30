@@ -10,7 +10,7 @@ A browser open-world racing game built in Three.js with Claude Opus 5.6 and GPT-
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@junchengyan](https://x.com/junchengyan) |
-| Original post | 166k views · 621 likes · 34 reposts · 220 bookmarks · 18 replies (as of 2026-12-29) |
+| Original post | 234k views · 877 likes · 44 reposts · 314 bookmarks · 27 replies (as of 2026-12-30) |
 
 ## Output
 
