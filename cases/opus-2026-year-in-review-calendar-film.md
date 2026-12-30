@@ -10,7 +10,7 @@ A motion-graphics recap of 2026 moves through monthly calendars, news clippings,
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@wolfyxbt](https://x.com/wolfyxbt) |
-| Original post | 5k views · 51 likes · 4 reposts · 7 bookmarks · 28 replies (as of 2026-12-29) |
+| Original post | 185k views · 723 likes · 71 reposts · 255 bookmarks · 209 replies (as of 2026-12-30) |
 
 ## Output
 
