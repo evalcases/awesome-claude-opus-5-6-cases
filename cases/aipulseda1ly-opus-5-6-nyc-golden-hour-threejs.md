@@ -10,7 +10,7 @@ Claude Opus 5.6 generated a 2,920-line Three.js HTML file with real-scale NYC la
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@aipulseda1ly](https://x.com/aipulseda1ly) |
-| Original post | 14k views · 101 likes · 5 reposts · 64 bookmarks · 8 replies (as of 2026-12-29) |
+| Original post | 14k views · 101 likes · 5 reposts · 64 bookmarks · 8 replies (as of 2026-12-30) |
 
 ## Output
 
