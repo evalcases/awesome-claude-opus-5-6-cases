@@ -10,7 +10,7 @@ A katana decorated with pink cherry blossoms and petals on a dark background, fr
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Three.js |
 | Author | [@dottermon](https://x.com/dottermon) |
-| Original post | 181k views · 3.2k likes · 129 reposts · 1.7k bookmarks · 48 replies (as of 2026-12-29) |
+| Original post | 182k views · 3.2k likes · 129 reposts · 1.7k bookmarks · 48 replies (as of 2026-12-30) |
 
 ## Output
 
