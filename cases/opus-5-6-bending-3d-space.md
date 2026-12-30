@@ -10,7 +10,7 @@ Claude Opus 5.6 generated assets and synchronized geometry deformation, particle
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 19k views · 227 likes · 122 reposts · 102 bookmarks · 14 replies (as of 2026-12-29) |
+| Original post | 19k views · 227 likes · 122 reposts · 102 bookmarks · 14 replies (as of 2026-12-30) |
 
 ## Output
 
