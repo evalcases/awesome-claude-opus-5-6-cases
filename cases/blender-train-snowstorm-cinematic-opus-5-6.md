@@ -10,7 +10,7 @@ A cinematic Blender scene that starts as grey rails and a bridge, then becomes a
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@0xDeniAi](https://x.com/0xDeniAi) |
-| Original post | 151k views · 1.2k likes · 64 reposts · 1.8k bookmarks · 72 replies (as of 2026-12-29) |
+| Original post | 152k views · 1.3k likes · 64 reposts · 1.8k bookmarks · 72 replies (as of 2026-12-30) |
 
 ## Output
 

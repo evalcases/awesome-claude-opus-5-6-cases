@@ -9,7 +9,7 @@ A side-by-side comparison of the same rabbit prompt. The left panel is labeled O
 | Models | [Claude Opus 4.5](https://www.evalcases.com/models/claude-opus-4-5) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@charliejhills](https://x.com/charliejhills) |
-| Original post | 18k views · 132 likes · 2 reposts · 84 bookmarks · 23 replies (as of 2026-12-29) |
+| Original post | 19k views · 134 likes · 2 reposts · 84 bookmarks · 23 replies (as of 2026-12-30) |
 
 ## Side-by-side output
 

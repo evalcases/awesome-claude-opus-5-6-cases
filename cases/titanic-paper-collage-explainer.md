@@ -9,7 +9,7 @@ A paper-collage explainer recounts the Titanic story, with storyboarding, script
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@overhaulscales](https://x.com/overhaulscales) |
-| Original post | 4.5k views · 44 likes · 6 reposts · 82 bookmarks · 0 replies (as of 2026-12-29) |
+| Original post | 14k views · 131 likes · 9 reposts · 222 bookmarks · 4 replies (as of 2026-12-30) |
 
 ## Output
 

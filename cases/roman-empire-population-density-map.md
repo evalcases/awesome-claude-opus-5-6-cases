@@ -9,7 +9,7 @@ A code-generated map shows population density across the Roman Empire, along wit
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [2D graphics](https://www.evalcases.com/categories/graphics-2d) |
 | Author | [@SampsaRydman](https://x.com/SampsaRydman) |
-| Original post | 8.6k views · 159 likes · 1 reposts · 13 bookmarks · 19 replies (as of 2026-12-29) |
+| Original post | 72k views · 990 likes · 66 reposts · 238 bookmarks · 64 replies (as of 2026-12-30) |
 
 ## Output
 

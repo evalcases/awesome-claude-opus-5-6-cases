@@ -9,7 +9,7 @@ A playable game where you build wetlands, vivariums and terrariums and add littl
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ChrisGPT](https://x.com/ChrisGPT) |
-| Original post | 12k views · 95 likes · 1 reposts · 21 bookmarks · 7 replies (as of 2026-12-29) |
+| Original post | 12k views · 95 likes · 1 reposts · 21 bookmarks · 7 replies (as of 2026-12-30) |
 
 ## Output
 

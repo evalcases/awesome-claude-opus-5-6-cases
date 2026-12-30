@@ -9,7 +9,7 @@ A split-screen comparison of a Fortnite-style drop, with Opus 5.6 building an is
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-Ada](https://github.com/evalcases/awesome-gpt-ada-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@tekari0](https://x.com/tekari0) |
-| Original post | 5.9k views · 47 likes · 4 reposts · 12 bookmarks · 2 replies (as of 2026-12-29) |
+| Original post | 6k views · 46 likes · 4 reposts · 12 bookmarks · 2 replies (as of 2026-12-30) |
 
 ## Side-by-side output
 
