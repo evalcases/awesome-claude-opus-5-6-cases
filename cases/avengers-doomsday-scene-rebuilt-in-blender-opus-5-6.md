@@ -10,7 +10,7 @@ Opus 5.6 rebuilt an Avengers: Doomsday scene in Blender using only code: 825 fra
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 70k views · 192 likes · 4 reposts · 67 bookmarks · 10 replies (as of 2026-12-30) |
+| Original post | 70k views · 192 likes · 4 reposts · 67 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Output
 
