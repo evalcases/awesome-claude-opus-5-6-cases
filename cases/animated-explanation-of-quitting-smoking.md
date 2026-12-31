@@ -9,7 +9,7 @@ The author asked Opus 5.6 to make a video about quitting smoking; the resulting 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@0xumutcan](https://x.com/0xumutcan) |
-| Original post | 6.6k views · 46 likes · 3 reposts · 57 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 72k views · 725 likes · 66 reposts · 642 bookmarks · 32 replies (as of 2026-12-31) |
 
 ## Output
 

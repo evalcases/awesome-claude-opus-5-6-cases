@@ -9,7 +9,7 @@ A 2-minute anime film rewriting a tragic scene from Frankenstein, directed and e
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 447k views · 6.6k likes · 553 reposts · 3.2k bookmarks · 40 replies (as of 2026-12-30) |
+| Original post | 518k views · 7.7k likes · 600 reposts · 3.7k bookmarks · 42 replies (as of 2026-12-31) |
 
 ## Output
 

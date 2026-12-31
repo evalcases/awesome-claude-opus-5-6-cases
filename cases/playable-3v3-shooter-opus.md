@@ -10,7 +10,7 @@ A first-person 3v3 shooter shows players capturing node 09 inside a stone hall, 
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 47k views · 248 likes · 10 reposts · 111 bookmarks · 25 replies (as of 2026-12-30) |
+| Original post | 47k views · 248 likes · 10 reposts · 110 bookmarks · 25 replies (as of 2026-12-31) |
 
 ## Output
 

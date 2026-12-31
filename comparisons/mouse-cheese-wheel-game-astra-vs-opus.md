@@ -9,7 +9,7 @@ A split-screen game comparison shows a mouse in a scarf balancing on a wheel of 
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@cyrilXBT](https://x.com/cyrilXBT) |
-| Original post | 7.5k views · 45 likes · 9 reposts · 5 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 7.6k views · 45 likes · 9 reposts · 5 bookmarks · 9 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

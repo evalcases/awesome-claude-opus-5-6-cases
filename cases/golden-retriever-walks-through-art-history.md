@@ -9,7 +9,7 @@ A 15-minute film follows a golden retriever through scenes inspired by different
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CodeByPoonam](https://x.com/CodeByPoonam) |
-| Original post | 7.5k views · 96 likes · 10 reposts · 40 bookmarks · 14 replies (as of 2026-12-30) |
+| Original post | 8.6k views · 106 likes · 15 reposts · 51 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 

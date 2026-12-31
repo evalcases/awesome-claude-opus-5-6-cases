@@ -10,7 +10,7 @@ Claude Opus 5.6 connected to Higgsfield MCP created an 824-frame 4K animated fig
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Python |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 31k views · 452 likes · 281 reposts · 120 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 31k views · 452 likes · 281 reposts · 120 bookmarks · 9 replies (as of 2026-12-31) |
 
 ## Output
 
