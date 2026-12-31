@@ -9,7 +9,7 @@ Opus 5.6 made a 24-second film in which code types itself and builds a Christmas
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@charliejhills](https://x.com/charliejhills) |
-| Original post | 24k views · 109 likes · 1 reposts · 93 bookmarks · 5 replies (as of 2026-12-30) |
+| Original post | 24k views · 109 likes · 1 reposts · 92 bookmarks · 5 replies (as of 2026-12-31) |
 
 ## Prompt
 

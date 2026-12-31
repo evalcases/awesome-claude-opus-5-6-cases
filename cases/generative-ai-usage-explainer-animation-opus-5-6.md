@@ -9,7 +9,7 @@ A 75-second motion-graphics explainer on generative AI usage in Japan, the US, G
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@shota7180](https://x.com/shota7180) |
-| Original post | 6.4k views · 33 likes · 4 reposts · 15 bookmarks · 6 replies (as of 2026-12-30) |
+| Original post | 6.4k views · 33 likes · 4 reposts · 15 bookmarks · 6 replies (as of 2026-12-31) |
 
 ## Prompt
 
