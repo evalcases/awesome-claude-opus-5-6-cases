@@ -10,7 +10,7 @@ Opus 5.6 built volumetric fire and smoke from GPU particles for three.js, with l
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Tags | Three.js |
 | Author | [@sea3dformat](https://x.com/sea3dformat) |
-| Original post | 9.9k views · 153 likes · 12 reposts · 126 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 10k views · 155 likes · 12 reposts · 127 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 
