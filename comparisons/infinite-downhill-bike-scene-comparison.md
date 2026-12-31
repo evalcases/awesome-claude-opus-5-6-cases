@@ -9,7 +9,7 @@ Two language models create side-by-side versions of an infinite downhill 3D scen
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@SammmAing](https://x.com/SammmAing) |
-| Original post | 4.5k views · 62 likes · 9 reposts · 57 bookmarks · 8 replies (as of 2026-12-31) |
+| Original post | 4.6k views · 62 likes · 9 reposts · 57 bookmarks · 8 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

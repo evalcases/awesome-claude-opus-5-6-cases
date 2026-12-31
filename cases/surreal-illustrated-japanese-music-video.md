@@ -9,7 +9,7 @@ A surreal Japanese music video combines illustrated characters, bold typography,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@k_matsumaru](https://x.com/k_matsumaru) |
-| Original post | 3.1k views · 83 likes · 6 reposts · 21 bookmarks · 12 replies (as of 2026-12-31) |
+| Original post | 31k views · 539 likes · 42 reposts · 240 bookmarks · 28 replies (as of 2026-12-31) |
 
 ## Output
 
