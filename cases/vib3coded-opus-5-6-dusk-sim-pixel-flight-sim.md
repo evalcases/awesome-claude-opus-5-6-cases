@@ -10,7 +10,7 @@ A self-contained single-HTML 3D pixel-art fighter-jet flying toy built by Claude
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Canvas, WebGL / WebGPU |
 | Author | [@vib3coded](https://x.com/vib3coded) |
-| Original post | 42k views · 646 likes · 61 reposts · 312 bookmarks · 49 replies (as of 2026-12-30) |
+| Original post | 42k views · 647 likes · 61 reposts · 312 bookmarks · 50 replies (as of 2026-12-31) |
 
 ## Prompt
 
