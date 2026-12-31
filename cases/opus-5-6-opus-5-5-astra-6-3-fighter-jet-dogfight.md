@@ -9,7 +9,7 @@ A 229-second aerial dogfight animation combining Opus 5.5 modeling, Opus 5.6 sce
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Fenrir117](https://x.com/Fenrir117) |
-| Original post | 3.2k views · 77 likes · 16 reposts · 40 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 3.2k views · 77 likes · 16 reposts · 40 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 

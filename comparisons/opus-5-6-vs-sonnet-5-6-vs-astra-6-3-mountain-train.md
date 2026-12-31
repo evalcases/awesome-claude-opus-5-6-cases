@@ -9,7 +9,7 @@ A labeled side-by-side of a yellow mountain train scene made by Opus 5.6, Sonnet
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@FabianoFirmo](https://x.com/FabianoFirmo) |
-| Original post | 5.4k views · 15 likes · 0 reposts · 2 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 5.4k views · 15 likes · 0 reposts · 2 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

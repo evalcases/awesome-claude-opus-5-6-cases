@@ -9,7 +9,7 @@ A full anime episode in which Claude Opus 5.6, connected to Higgsfield Anime Stu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 22k views · 288 likes · 201 reposts · 95 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 22k views · 288 likes · 201 reposts · 95 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 
