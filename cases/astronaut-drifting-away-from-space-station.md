@@ -9,7 +9,7 @@ A coded simulation follows an astronaut who loses their grip on a space station 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@aryanlabde](https://x.com/aryanlabde) |
-| Original post | 6.9k views · 28 likes · 4 reposts · 11 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 112k views · 260 likes · 14 reposts · 140 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 
