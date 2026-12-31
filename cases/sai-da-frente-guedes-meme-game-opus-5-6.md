@@ -9,7 +9,7 @@ A browser game based on the Portuguese meme "sai da frente Guedes", with a man r
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@microchipgnu](https://x.com/microchipgnu) |
-| Original post | 14k views · 150 likes · 10 reposts · 35 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 14k views · 150 likes · 10 reposts · 35 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 

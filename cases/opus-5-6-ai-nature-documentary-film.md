@@ -9,7 +9,7 @@ A nearly 10-minute comic nature documentary about AI terms, conceived, scripted,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ozansihay](https://x.com/ozansihay) |
-| Original post | 8.4k views · 58 likes · 5 reposts · 25 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 8.5k views · 57 likes · 5 reposts · 25 bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 

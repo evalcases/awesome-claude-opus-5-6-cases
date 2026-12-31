@@ -9,7 +9,7 @@ Three runs of the same snowy mountain railway prompt stacked in one video: GPT-6
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@FinanceYF5](https://x.com/FinanceYF5) |
-| Original post | 21k views · 26 likes · 1 reposts · 3 bookmarks · 16 replies (as of 2026-12-30) |
+| Original post | 21k views · 26 likes · 1 reposts · 3 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

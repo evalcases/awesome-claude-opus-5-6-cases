@@ -9,7 +9,7 @@ Clips from two snowboarding games, one made by Astra 6.3 (top) and one by Opus 5
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ethanplusai](https://x.com/ethanplusai) |
-| Original post | 10k views · 89 likes · 4 reposts · 37 bookmarks · 23 replies (as of 2026-12-30) |
+| Original post | 10k views · 89 likes · 4 reposts · 37 bookmarks · 23 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

@@ -10,7 +10,7 @@ A first-person Blender film built with Claude Opus 5.6, crossing a ladder over a
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@0xCarnagee](https://x.com/0xCarnagee) |
-| Original post | 88k views · 737 likes · 53 reposts · 1.1k bookmarks · 23 replies (as of 2026-12-30) |
+| Original post | 89k views · 742 likes · 53 reposts · 1.2k bookmarks · 24 replies (as of 2026-12-31) |
 
 ## Prompt
 
