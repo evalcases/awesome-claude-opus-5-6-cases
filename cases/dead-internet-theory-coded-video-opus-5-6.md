@@ -9,7 +9,7 @@ A video meant to make the viewer feel the dead internet theory, made 100% in cod
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 17k views · 118 likes · 9 reposts · 20 bookmarks · 47 replies (as of 2026-12-31) |
+| Original post | 17k views · 117 likes · 9 reposts · 20 bookmarks · 47 replies (as of 2026-12-31) |
 
 ## Prompt
 

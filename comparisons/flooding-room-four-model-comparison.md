@@ -9,7 +9,7 @@ A vertical four-way comparison of Gemini 4 Carbon, Claude Opus 5.6, Grok 4.7, an
 | Models | [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Opus 5.6](../README.md) vs [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 235k views · 774 likes · 67 reposts · 378 bookmarks · 102 replies (as of 2026-12-31) |
+| Original post | 237k views · 783 likes · 68 reposts · 381 bookmarks · 101 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 
