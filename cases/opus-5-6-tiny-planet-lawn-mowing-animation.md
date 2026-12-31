@@ -10,7 +10,7 @@ A 48-second one-take 4K animation of a man mowing the lawn on a tiny planet, bui
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Python |
 | Author | [@devteamdrew](https://x.com/devteamdrew) |
-| Original post | 175k views · 2.6k likes · 117 reposts · 1.3k bookmarks · 218 replies (as of 2026-12-30) |
+| Original post | 196k views · 2.7k likes · 120 reposts · 1.4k bookmarks · 221 replies (as of 2026-12-31) |
 
 ## Output
 

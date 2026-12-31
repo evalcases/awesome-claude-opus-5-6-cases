@@ -10,7 +10,7 @@ A recorded spinning-top battle is recreated with dramatic camera angles, sparks,
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@hanifproduktif](https://x.com/hanifproduktif) |
-| Original post | 36k views · 225 likes · 25 reposts · 64 bookmarks · 35 replies (as of 2026-12-30) |
+| Original post | 50k views · 229 likes · 24 reposts · 66 bookmarks · 42 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A glasses-style driving view labels nearby cars and marks an open gap, with spee
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@WhaleNoName](https://x.com/WhaleNoName) |
-| Original post | 5.1k views · 61 likes · 2 reposts · 18 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 5.2k views · 61 likes · 2 reposts · 18 bookmarks · 3 replies (as of 2026-12-31) |
 
 ## Output
 

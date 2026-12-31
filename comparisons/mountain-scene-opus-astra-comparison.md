@@ -9,7 +9,7 @@ A stacked comparison from the same prompt, with Claude Opus 5.6 on top and GPT-6
 | Models | [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@ShawnCT_](https://x.com/ShawnCT_) |
-| Original post | 20k views · 114 likes · 15 reposts · 12 bookmarks · 48 replies (as of 2026-12-30) |
+| Original post | 20k views · 114 likes · 15 reposts · 12 bookmarks · 48 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 
