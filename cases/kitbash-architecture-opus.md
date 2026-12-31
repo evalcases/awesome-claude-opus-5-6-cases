@@ -9,7 +9,7 @@ Opus 5.6 explores kitbash architecture by combining ordinary parts such as satel
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@shion_takk](https://x.com/shion_takk) |
-| Original post | 6.7k views · 39 likes · 3 reposts · 30 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 7.2k views · 39 likes · 3 reposts · 30 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 

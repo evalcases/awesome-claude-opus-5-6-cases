@@ -9,7 +9,7 @@ A snowboarding game made with Opus 5.6 shows a rider racing downhill ahead of an
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@venetian_hg](https://x.com/venetian_hg) |
-| Original post | 5.7k views · 9 likes · 1 reposts · 9 bookmarks · 5 replies (as of 2026-12-30) |
+| Original post | 5.8k views · 9 likes · 1 reposts · 9 bookmarks · 5 replies (as of 2026-12-31) |
 
 ## Output
 

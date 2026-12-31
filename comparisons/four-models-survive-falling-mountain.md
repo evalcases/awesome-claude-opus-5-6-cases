@@ -9,7 +9,7 @@ Four models react differently when rocks fall, with three fleeing and Grok 4.7 a
 | Models | [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 33k views · 86 likes · 6 reposts · 55 bookmarks · 21 replies (as of 2026-12-30) |
+| Original post | 328k views · 912 likes · 59 reposts · 483 bookmarks · 144 replies (as of 2026-12-31) |
 
 ## Side-by-side output
 

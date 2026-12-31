@@ -10,7 +10,7 @@ Before-and-after scenes show a game character gaining accurate footing, hand pla
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@0xpeepai](https://x.com/0xpeepai) |
-| Original post | 5.9k views · 79 likes · 0 reposts · 266 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 6k views · 79 likes · 0 reposts · 286 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 

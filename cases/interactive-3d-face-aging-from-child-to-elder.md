@@ -9,7 +9,7 @@ A realistic browser-rendered face can be manipulated and shown at different ages
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@gchampeau](https://x.com/gchampeau) |
-| Original post | 6.5k views · 53 likes · 8 reposts · 55 bookmarks · 1 replies (as of 2026-12-30) |
+| Original post | 7k views · 58 likes · 8 reposts · 58 bookmarks · 1 replies (as of 2026-12-31) |
 
 ## Output
 

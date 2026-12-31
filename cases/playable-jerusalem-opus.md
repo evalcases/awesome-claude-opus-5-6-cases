@@ -10,7 +10,7 @@ A browser world lets you ride through reconstructed Jerusalem, with tens of thou
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@HodTzdaka](https://x.com/HodTzdaka) |
-| Original post | 30k views · 331 likes · 33 reposts · 266 bookmarks · 41 replies (as of 2026-12-30) |
+| Original post | 30k views · 331 likes · 33 reposts · 266 bookmarks · 41 replies (as of 2026-12-31) |
 
 ## Output
 

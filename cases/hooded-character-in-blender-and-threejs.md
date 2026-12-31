@@ -10,7 +10,7 @@ Two versions of the same hooded character compare a Blender model on the left wi
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Three.js |
 | Author | [@alucardiox](https://x.com/alucardiox) |
-| Original post | 32k views · 229 likes · 14 reposts · 541 bookmarks · 12 replies (as of 2026-12-30) |
+| Original post | 36k views · 247 likes · 16 reposts · 583 bookmarks · 14 replies (as of 2026-12-31) |
 
 ## Output
 

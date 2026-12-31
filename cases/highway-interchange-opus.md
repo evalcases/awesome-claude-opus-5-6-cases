@@ -9,7 +9,7 @@ Opus 5.6 modeled a highway interchange, shown beside the photo and 3DGS referenc
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@kotohibi_3d](https://x.com/kotohibi_3d) |
-| Original post | 3.5k views · 44 likes · 0 reposts · 28 bookmarks · 2 replies (as of 2026-12-30) |
+| Original post | 4.1k views · 44 likes · 0 reposts · 28 bookmarks · 2 replies (as of 2026-12-31) |
 
 ## Output
 
