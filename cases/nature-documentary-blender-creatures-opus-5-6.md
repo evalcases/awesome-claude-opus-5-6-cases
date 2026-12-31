@@ -10,7 +10,7 @@ A nature documentary made in pure code, showing procedurally modeled creatures s
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 41k views · 463 likes · 210 reposts · 115 bookmarks · 21 replies (as of 2026-12-30) |
+| Original post | 42k views · 463 likes · 210 reposts · 115 bookmarks · 21 replies (as of 2026-12-31) |
 
 ## Output
 

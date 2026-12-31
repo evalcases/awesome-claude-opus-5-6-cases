@@ -9,7 +9,7 @@ An interactive browser face written as code by Claude Opus 5.6. Viewers can pull
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@bynia_m](https://x.com/bynia_m) |
-| Original post | 9.2k views · 40 likes · 1 reposts · 34 bookmarks · 13 replies (as of 2026-12-30) |
+| Original post | 9.2k views · 40 likes · 1 reposts · 34 bookmarks · 13 replies (as of 2026-12-31) |
 
 ## Output
 

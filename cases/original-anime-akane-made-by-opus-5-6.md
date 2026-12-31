@@ -9,7 +9,7 @@ An original anime, AKANE, whose script, storyboard, shots and editing Claude Opu
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@CHIBIKURO_QnQ](https://x.com/CHIBIKURO_QnQ) |
-| Original post | 13k views · 225 likes · 172 reposts · 32 bookmarks · 9 replies (as of 2026-12-30) |
+| Original post | 13k views · 225 likes · 172 reposts · 32 bookmarks · 9 replies (as of 2026-12-31) |
 
 ## Output
 

@@ -9,7 +9,7 @@ A yellow bird flies between green pipes through a lush 3D forest while collectin
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@qatnology](https://x.com/qatnology) |
-| Original post | 20k views · 85 likes · 2 reposts · 53 bookmarks · 3 replies (as of 2026-12-30) |
+| Original post | 22k views · 87 likes · 2 reposts · 54 bookmarks · 3 replies (as of 2026-12-31) |
 
 ## Output
 

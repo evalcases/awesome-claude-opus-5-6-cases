@@ -9,7 +9,7 @@ An illustrated explainer video about why charging an electric car slows after 80
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@EVTR__](https://x.com/EVTR__) |
-| Original post | 15k views · 66 likes · 7 reposts · 32 bookmarks · 10 replies (as of 2026-12-30) |
+| Original post | 15k views · 66 likes · 7 reposts · 32 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Output
 
