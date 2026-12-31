@@ -9,7 +9,7 @@ A fantasy ARPG called Dark World, with a storyline and a large skill set, built 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@alexphandesign](https://x.com/alexphandesign) |
-| Original post | 9.9k views · 82 likes · 10 reposts · 86 bookmarks · 11 replies (as of 2026-12-30) |
+| Original post | 9.9k views · 81 likes · 10 reposts · 86 bookmarks · 10 replies (as of 2026-12-31) |
 
 ## Output
 

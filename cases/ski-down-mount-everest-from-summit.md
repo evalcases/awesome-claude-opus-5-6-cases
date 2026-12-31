@@ -9,7 +9,7 @@ A browser skiing game lets the player descend Mount Everest from its summit thro
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@ark_deliev](https://x.com/ark_deliev) |
-| Original post | 12k views · 94 likes · 10 reposts · 84 bookmarks · 14 replies (as of 2026-12-30) |
+| Original post | 14k views · 97 likes · 10 reposts · 87 bookmarks · 16 replies (as of 2026-12-31) |
 
 ## Output
 

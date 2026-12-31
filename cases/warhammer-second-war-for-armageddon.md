@@ -9,7 +9,7 @@ A five-minute Warhammer 40K episode depicts soldiers and armored warriors fighti
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@BibonV](https://x.com/BibonV) |
-| Original post | 424k views · 7k likes · 660 reposts · 2.9k bookmarks · 120 replies (as of 2026-12-30) |
+| Original post | 582k views · 8.6k likes · 793 reposts · 3.5k bookmarks · 135 replies (as of 2026-12-31) |
 
 ## Output
 

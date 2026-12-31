@@ -9,7 +9,7 @@ A Home Screen widget showing a tiny room, cut open like a dollhouse, where a lit
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@the_romaniuk](https://x.com/the_romaniuk) |
-| Original post | 15k views · 40 likes · 1 reposts · 63 bookmarks · 4 replies (as of 2026-12-30) |
+| Original post | 15k views · 42 likes · 1 reposts · 63 bookmarks · 4 replies (as of 2026-12-31) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A cinematic animation opens on an illuminated book and builds a world around a s
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@wjsidiss](https://x.com/wjsidiss) |
-| Original post | 251k views · 737 likes · 79 reposts · 1.2k bookmarks · 11 replies (as of 2026-12-30) |
+| Original post | 251k views · 736 likes · 78 reposts · 1.2k bookmarks · 12 replies (as of 2026-12-31) |
 
 ## Output
 
