@@ -9,7 +9,7 @@ Claude Opus 5.6 and GPT-6.3 Astra built an Unreal Engine RPG with a story, cutsc
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 29k views · 287 likes · 26 reposts · 150 bookmarks · 74 replies (as of 2026-12-31) |
+| Original post | 30k views · 287 likes · 26 reposts · 151 bookmarks · 74 replies (as of 2027-01-01) |
 
 ## Output
 

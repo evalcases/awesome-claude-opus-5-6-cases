@@ -10,7 +10,7 @@ An entire city constructed in Blender with Claude Opus 5.6 using 148 million tok
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender |
 | Author | [@axultan](https://x.com/axultan) |
-| Original post | 1.9M views · 5.3k likes · 634 reposts · 2.8k bookmarks · 289 replies (as of 2026-12-31) |
+| Original post | 1.9M views · 5.3k likes · 631 reposts · 2.8k bookmarks · 288 replies (as of 2027-01-01) |
 
 ## Output
 

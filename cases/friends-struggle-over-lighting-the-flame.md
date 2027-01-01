@@ -9,7 +9,7 @@ A fantasy short in which lighting a flame means never returning home, putting tw
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@DRPC777](https://x.com/DRPC777) |
-| Original post | 13k views · 88 likes · 19 reposts · 9 bookmarks · 30 replies (as of 2026-12-31) |
+| Original post | 14k views · 83 likes · 18 reposts · 7 bookmarks · 31 replies (as of 2027-01-01) |
 
 ## Output
 

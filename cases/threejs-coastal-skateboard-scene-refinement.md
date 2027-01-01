@@ -10,7 +10,7 @@ Two versions of the same skateboarding scene show how a refined prompt adds wet 
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@SahilExec](https://x.com/SahilExec) |
-| Original post | 7.4k views · 57 likes · 1 reposts · 39 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 7.4k views · 57 likes · 1 reposts · 39 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 
