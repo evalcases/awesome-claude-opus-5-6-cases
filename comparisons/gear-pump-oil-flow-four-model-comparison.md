@@ -9,7 +9,7 @@ The same gear-pump prompt is shown side by side for Claude Fable 5.2, Astra 6.3,
 | Models | [Claude Fable 5.2](https://github.com/evalcases/awesome-claude-fable-5-2-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) vs [Grok 4.7](https://github.com/evalcases/awesome-grok-4-7-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@kinderlayer](https://x.com/kinderlayer) |
-| Original post | 211k views · 184 likes · 7 reposts · 150 bookmarks · 59 replies (as of 2026-12-31) |
+| Original post | 214k views · 186 likes · 7 reposts · 152 bookmarks · 59 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

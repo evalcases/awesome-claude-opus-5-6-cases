@@ -9,7 +9,7 @@ A graphics-only remaster of the Nintendo 64 game Banjo-Kazooie that preserves th
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Nick_Locascio](https://x.com/Nick_Locascio) |
-| Original post | 3.4M views · 9.1k likes · 763 reposts · 3.7k bookmarks · 704 replies (as of 2026-12-31) |
+| Original post | 3.5M views · 9.1k likes · 764 reposts · 3.7k bookmarks · 707 replies (as of 2027-01-01) |
 
 ## Output
 

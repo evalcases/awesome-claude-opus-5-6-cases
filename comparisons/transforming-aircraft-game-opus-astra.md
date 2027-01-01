@@ -10,7 +10,7 @@ Claude Opus 5.6 and ChatGPT-6.3 Astra each built a Three.js game where the aircr
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@pr0mptcat](https://x.com/pr0mptcat) |
-| Original post | 5.9k views · 91 likes · 11 reposts · 30 bookmarks · 23 replies (as of 2026-12-31) |
+| Original post | 5.9k views · 91 likes · 11 reposts · 30 bookmarks · 23 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

@@ -9,7 +9,7 @@ A browser-based American football game with full teams, stadium crowds, and on-s
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@M__Houser](https://x.com/M__Houser) |
-| Original post | 28k views · 118 likes · 10 reposts · 67 bookmarks · 26 replies (as of 2026-12-31) |
+| Original post | 28k views · 119 likes · 10 reposts · 67 bookmarks · 26 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -10,7 +10,7 @@ The same ornate dagger, with a gold feather guard and violet blade, built by Opu
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender, Three.js |
 | Author | [@shmopixbzn](https://x.com/shmopixbzn) |
-| Original post | 61k views · 455 likes · 24 reposts · 479 bookmarks · 33 replies (as of 2026-12-31) |
+| Original post | 61k views · 454 likes · 24 reposts · 477 bookmarks · 33 replies (as of 2027-01-01) |
 
 ## Output
 
