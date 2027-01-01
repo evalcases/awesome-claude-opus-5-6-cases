@@ -9,7 +9,7 @@ A Blender scene made with Opus 5.6, staged as overnight parking-garage camera fo
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@my04014912](https://x.com/my04014912) |
-| Original post | 23k views · 9 likes · 3 reposts · 3 bookmarks · 0 replies (as of 2026-12-31) |
+| Original post | 23k views · 9 likes · 3 reposts · 3 bookmarks · 0 replies (as of 2027-01-01) |
 
 ## Output
 

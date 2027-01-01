@@ -9,7 +9,7 @@ Three-way vertical comparison of Claude Opus 5.6, Claude Sonnet 5.6, and GPT-6.3
 | Models | [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@EnvolDev](https://x.com/EnvolDev) |
-| Original post | 8.3k views · 39 likes · 4 reposts · 5 bookmarks · 7 replies (as of 2026-12-31) |
+| Original post | 8.4k views · 39 likes · 4 reposts · 5 bookmarks · 7 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

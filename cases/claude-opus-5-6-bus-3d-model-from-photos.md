@@ -9,7 +9,7 @@ Six views of a bus 3D model that Claude Opus 5.6 built from photographs without 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@0c103a](https://x.com/0c103a) |
-| Original post | 23k views · 483 likes · 72 reposts · 212 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 23k views · 485 likes · 72 reposts · 211 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 

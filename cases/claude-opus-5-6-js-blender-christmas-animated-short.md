@@ -10,7 +10,7 @@ A 62-second Christmas animated short film written entirely in JavaScript by Clau
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@Saccc_c](https://x.com/Saccc_c) |
-| Original post | 7.3k views · 109 likes · 2 reposts · 26 bookmarks · 38 replies (as of 2026-12-31) |
+| Original post | 7.4k views · 109 likes · 2 reposts · 26 bookmarks · 38 replies (as of 2027-01-01) |
 
 ## Output
 

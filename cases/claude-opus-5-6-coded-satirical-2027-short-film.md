@@ -9,7 +9,7 @@ A 125-second satirical short film with visuals and music generated entirely in c
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@vibeeval](https://x.com/vibeeval) |
-| Original post | 14k views · 185 likes · 14 reposts · 90 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 14k views · 185 likes · 14 reposts · 90 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Prompt
 
