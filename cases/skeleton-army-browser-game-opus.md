@@ -10,7 +10,7 @@ A browser game where the player commands 5,000 skeletons that form bridges and c
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Haruk9an](https://x.com/Haruk9an) |
-| Original post | 115k views · 1.2k likes · 77 reposts · 485 bookmarks · 110 replies (as of 2026-12-31) |
+| Original post | 116k views · 1.2k likes · 77 reposts · 496 bookmarks · 110 replies (as of 2027-01-01) |
 
 ## Output
 

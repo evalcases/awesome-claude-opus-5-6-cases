@@ -9,7 +9,7 @@ A split-screen comparison shows Claude Opus 4.5 and Claude Opus 5.6 generating a
 | Models | [Claude Opus 4.5](https://www.evalcases.com/models/claude-opus-4-5) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 14k views · 116 likes · 13 reposts · 16 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 14k views · 116 likes · 13 reposts · 16 bookmarks · 13 replies (as of 2027-01-01) |
 
 ## Prompt
 
