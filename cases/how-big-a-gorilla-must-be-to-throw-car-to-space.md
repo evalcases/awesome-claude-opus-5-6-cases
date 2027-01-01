@@ -9,7 +9,7 @@ A code-generated explainer film calculates the size a gorilla would need to thro
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@emollick](https://x.com/emollick) |
-| Original post | 82k views · 692 likes · 39 reposts · 96 bookmarks · 181 replies (as of 2026-12-31) |
+| Original post | 84k views · 696 likes · 38 reposts · 96 bookmarks · 182 replies (as of 2027-01-01) |
 
 ## Output
 

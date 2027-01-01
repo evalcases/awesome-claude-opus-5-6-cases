@@ -10,7 +10,7 @@ A cinematic film made entirely in code, responding to a request to make the auth
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Three.js |
 | Author | [@maymunakli](https://x.com/maymunakli) |
-| Original post | 38k views · 111 likes · 3 reposts · 59 bookmarks · 8 replies (as of 2026-12-31) |
+| Original post | 38k views · 112 likes · 3 reposts · 59 bookmarks · 8 replies (as of 2027-01-01) |
 
 ## Prompt
 

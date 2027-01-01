@@ -10,7 +10,7 @@ A continuous first-person Blender animation follows a house cat exploring the ou
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@RezAIT00](https://x.com/RezAIT00) |
-| Original post | 176k views · 2.2k likes · 138 reposts · 955 bookmarks · 129 replies (as of 2026-12-31) |
+| Original post | 183k views · 2.4k likes · 152 reposts · 1k bookmarks · 130 replies (as of 2027-01-01) |
 
 ## Output
 

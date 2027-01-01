@@ -9,7 +9,7 @@ Gameplay from a cozy 3D game the author built with Opus 5.6 over about a day.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@cliffwc](https://x.com/cliffwc) |
-| Original post | 19k views · 380 likes · 34 reposts · 264 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 19k views · 381 likes · 34 reposts · 265 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Output
 
