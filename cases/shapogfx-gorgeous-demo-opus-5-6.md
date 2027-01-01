@@ -9,7 +9,7 @@ A demo shown on a small display, made by Opus 5.6 after the author only asked it
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@shapoco](https://x.com/shapoco) |
-| Original post | 9k views · 154 likes · 31 reposts · 31 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 9k views · 154 likes · 31 reposts · 30 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

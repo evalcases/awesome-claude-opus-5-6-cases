@@ -10,7 +10,7 @@ A full-scale 3D restaurant lets staff move objects, save layouts, and compare de
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Three.js |
 | Author | [@showheyohtaki](https://x.com/showheyohtaki) |
-| Original post | 3.9k views · 52 likes · 1 reposts · 40 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 51k views · 259 likes · 10 reposts · 328 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Prompt
 

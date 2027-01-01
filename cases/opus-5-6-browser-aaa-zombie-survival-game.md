@@ -9,7 +9,7 @@ Third-person 3D zombie survival shooter running directly in the browser with 450
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@theozguratillay](https://x.com/theozguratillay) |
-| Original post | 5.9k views · 74 likes · 3 reposts · 44 bookmarks · 10 replies (as of 2026-12-31) |
+| Original post | 6k views · 75 likes · 3 reposts · 45 bookmarks · 10 replies (as of 2027-01-01) |
 
 ## Output
 

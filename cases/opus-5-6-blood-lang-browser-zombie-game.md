@@ -9,7 +9,7 @@ Browser-based zombie horde game featuring hundreds of thousands of zombies, buil
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@webdevcody](https://x.com/webdevcody) |
-| Original post | 13k views · 318 likes · 13 reposts · 199 bookmarks · 15 replies (as of 2026-12-31) |
+| Original post | 14k views · 358 likes · 14 reposts · 235 bookmarks · 15 replies (as of 2027-01-01) |
 
 ## Output
 
