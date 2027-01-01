@@ -9,7 +9,7 @@ A six-minute animated explainer about the singularity has scenes, animations, an
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@leob1one](https://x.com/leob1one) |
-| Original post | 99k views · 36 likes · 8 reposts · 22 bookmarks · 2 replies (as of 2027-01-01) |
+| Original post | 110k views · 43 likes · 8 reposts · 28 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

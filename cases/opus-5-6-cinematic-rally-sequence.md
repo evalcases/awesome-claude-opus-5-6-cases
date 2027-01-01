@@ -9,7 +9,7 @@ A cinematic rally sequence built with code and Higgsfield MCP, credited to Claud
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@higgsfield_ai](https://x.com/higgsfield_ai) |
-| Original post | 27k views · 311 likes · 144 reposts · 102 bookmarks · 47 replies (as of 2027-01-01) |
+| Original post | 27k views · 309 likes · 142 reposts · 100 bookmarks · 47 replies (as of 2027-01-01) |
 
 ## Output
 

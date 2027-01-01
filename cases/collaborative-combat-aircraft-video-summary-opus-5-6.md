@@ -9,7 +9,7 @@ A video summary of the author's posts on Collaborative Combat Aircraft, NGAD and
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@NatSecLedger](https://x.com/NatSecLedger) |
-| Original post | 14k views · 267 likes · 24 reposts · 114 bookmarks · 5 replies (as of 2027-01-01) |
+| Original post | 15k views · 275 likes · 24 reposts · 118 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

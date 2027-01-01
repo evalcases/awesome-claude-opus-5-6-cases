@@ -9,7 +9,7 @@ A short animated ad with a small illustrated girl in a red coat, a wall of tiny 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@TEDchris](https://x.com/TEDchris) |
-| Original post | 8.1k views · 41 likes · 4 reposts · 16 bookmarks · 6 replies (as of 2027-01-01) |
+| Original post | 8.1k views · 41 likes · 3 reposts · 16 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

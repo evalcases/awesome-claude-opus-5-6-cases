@@ -9,7 +9,7 @@ A gangster anime that Claude Opus 5.6 scripted, generated scene by scene and edi
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 21k views · 275 likes · 193 reposts · 41 bookmarks · 12 replies (as of 2027-01-01) |
+| Original post | 21k views · 275 likes · 194 reposts · 42 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Output
 

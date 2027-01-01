@@ -9,7 +9,7 @@ Opus 5.6 directed a live-action adaptation of an anime, generating each shot wit
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-drama](https://www.evalcases.com/categories/video-drama) |
 | Author | [@madmadhere](https://x.com/madmadhere) |
-| Original post | 513k views · 4.7k likes · 639 reposts · 2.6k bookmarks · 63 replies (as of 2027-01-01) |
+| Original post | 515k views · 4.7k likes · 639 reposts · 2.6k bookmarks · 63 replies (as of 2027-01-01) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A cinematic code animation of a stagecoach chase through a desert canyon at nigh
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Lionieio](https://x.com/Lionieio) |
-| Original post | 8.1k views · 138 likes · 43 reposts · 43 bookmarks · 99 replies (as of 2027-01-01) |
+| Original post | 8.1k views · 137 likes · 42 reposts · 42 bookmarks · 99 replies (as of 2027-01-01) |
 
 ## Output
 

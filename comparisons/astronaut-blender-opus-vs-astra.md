@@ -10,7 +10,7 @@ A top-and-bottom comparison of the same Blender brief: an astronaut sitting by a
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Tags | Blender |
 | Author | [@RoundtableSpace](https://x.com/RoundtableSpace) |
-| Original post | 9.4k views · 69 likes · 3 reposts · 14 bookmarks · 9 replies (as of 2027-01-01) |
+| Original post | 9.6k views · 70 likes · 3 reposts · 15 bookmarks · 9 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

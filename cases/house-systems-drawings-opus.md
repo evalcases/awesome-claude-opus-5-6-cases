@@ -9,7 +9,7 @@ A walkthrough of house engineering drawings, including HVAC, plumbing, and elect
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@itsdeclan](https://x.com/itsdeclan) |
-| Original post | 64k views · 126 likes · 2 reposts · 24 bookmarks · 24 replies (as of 2027-01-01) |
+| Original post | 64k views · 127 likes · 2 reposts · 24 bookmarks · 24 replies (as of 2027-01-01) |
 
 ## Output
 
