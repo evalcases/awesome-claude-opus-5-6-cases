@@ -9,7 +9,7 @@ A 3D browser game inspired by Angry Birds, with 52 levels and different animal c
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Jeremybtc](https://x.com/Jeremybtc) |
-| Original post | 17k views · 150 likes · 15 reposts · 35 bookmarks · 59 replies (as of 2026-12-31) |
+| Original post | 19k views · 152 likes · 15 reposts · 38 bookmarks · 59 replies (as of 2027-01-01) |
 
 ## Prompt
 

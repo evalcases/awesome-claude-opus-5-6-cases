@@ -9,7 +9,7 @@ A browser soccer match shows players, a scoreboard, and a minimap on a stadium p
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Leo_Elory](https://x.com/Leo_Elory) |
-| Original post | 1M views · 2.3k likes · 120 reposts · 1.1k bookmarks · 251 replies (as of 2026-12-31) |
+| Original post | 1M views · 2.3k likes · 119 reposts · 1.1k bookmarks · 252 replies (as of 2027-01-01) |
 
 ## Output
 

@@ -9,7 +9,7 @@ Two versions of a dolphin-riding ocean game, built from the same prompt, play si
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Games](https://www.evalcases.com/categories/game) |
 | Author | [@shownotover](https://x.com/shownotover) |
-| Original post | 24k views · 100 likes · 8 reposts · 30 bookmarks · 33 replies (as of 2026-12-31) |
+| Original post | 25k views · 100 likes · 8 reposts · 30 bookmarks · 33 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

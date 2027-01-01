@@ -9,7 +9,7 @@ A stacked comparison animates the same stills with code, including a blue butter
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@neeraj7105](https://x.com/neeraj7105) |
-| Original post | 10k views · 117 likes · 13 reposts · 14 bookmarks · 52 replies (as of 2026-12-31) |
+| Original post | 10k views · 117 likes · 13 reposts · 14 bookmarks · 52 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

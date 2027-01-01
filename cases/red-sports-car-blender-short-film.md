@@ -10,7 +10,7 @@ A 60-second Blender short film following a red sports car from a dark garage ont
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@Bitcoin_Dani](https://x.com/Bitcoin_Dani) |
-| Original post | 5.6k views · 44 likes · 1 reposts · 10 bookmarks · 11 replies (as of 2026-12-31) |
+| Original post | 5.8k views · 47 likes · 1 reposts · 11 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Output
 

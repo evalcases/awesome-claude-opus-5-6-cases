@@ -10,7 +10,7 @@ A short Blender animation showing an anime-styled character from behind as hair,
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender |
 | Author | [@notjazii](https://x.com/notjazii) |
-| Original post | 7.4k views · 156 likes · 4 reposts · 19 bookmarks · 54 replies (as of 2026-12-31) |
+| Original post | 7.9k views · 159 likes · 4 reposts · 21 bookmarks · 54 replies (as of 2027-01-01) |
 
 ## Output
 

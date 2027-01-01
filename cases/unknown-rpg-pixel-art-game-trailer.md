@@ -9,7 +9,7 @@ A trailer for the pixel-art game Unknown RPG shows characters fighting monsters 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@joshiscoding](https://x.com/joshiscoding) |
-| Original post | 26k views · 225 likes · 14 reposts · 109 bookmarks · 19 replies (as of 2026-12-31) |
+| Original post | 29k views · 233 likes · 15 reposts · 125 bookmarks · 19 replies (as of 2027-01-01) |
 
 ## Output
 

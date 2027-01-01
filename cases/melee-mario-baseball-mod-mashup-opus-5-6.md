@@ -9,7 +9,7 @@ A gameplay clip of a mod mashup that puts Melee characters into Mario Baseball. 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Nick_Locascio](https://x.com/Nick_Locascio) |
-| Original post | 427k views · 2.7k likes · 237 reposts · 866 bookmarks · 61 replies (as of 2026-12-31) |
+| Original post | 429k views · 2.7k likes · 237 reposts · 867 bookmarks · 61 replies (as of 2027-01-01) |
 
 ## Output
 

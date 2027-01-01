@@ -9,7 +9,7 @@ A first-person physics simulation of an astronaut approaching and crossing a bla
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@lautimba](https://x.com/lautimba) |
-| Original post | 269k views · 1.6k likes · 169 reposts · 527 bookmarks · 41 replies (as of 2026-12-31) |
+| Original post | 378k views · 1.9k likes · 184 reposts · 599 bookmarks · 47 replies (as of 2027-01-01) |
 
 ## Output
 
