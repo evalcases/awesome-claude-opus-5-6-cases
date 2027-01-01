@@ -10,7 +10,7 @@ A finished anime-style 3D character model with white twin tails, built in Blende
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Tags | Blender |
 | Author | [@Vtuber7144](https://x.com/Vtuber7144) |
-| Original post | 267k views · 1.2k likes · 95 reposts · 1.1k bookmarks · 19 replies (as of 2026-12-31) |
+| Original post | 273k views · 1.2k likes · 95 reposts · 1.1k bookmarks · 19 replies (as of 2027-01-01) |
 
 ## Output
 

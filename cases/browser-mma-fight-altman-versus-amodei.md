@@ -9,7 +9,7 @@ A browser-based MMA game lets players choose Sam Altman or Dario Amodei in a rea
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@woodxbt](https://x.com/woodxbt) |
-| Original post | 78k views · 343 likes · 17 reposts · 256 bookmarks · 45 replies (as of 2026-12-31) |
+| Original post | 79k views · 342 likes · 17 reposts · 255 bookmarks · 45 replies (as of 2027-01-01) |
 
 ## Output
 

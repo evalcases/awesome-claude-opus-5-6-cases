@@ -9,7 +9,7 @@ Opus 5.6 made a jet racing game called Lowburner in about 3 hours. It runs for f
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@AyomipoOduntan](https://x.com/AyomipoOduntan) |
-| Original post | 3.9k views · 32 likes · 4 reposts · 36 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 3.9k views · 31 likes · 4 reposts · 36 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 

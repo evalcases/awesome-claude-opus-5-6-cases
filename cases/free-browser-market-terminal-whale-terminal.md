@@ -9,7 +9,7 @@ Whale Terminal is a browser-based financial dashboard with market prices, liquid
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@WhaleNoName](https://x.com/WhaleNoName) |
-| Original post | 77k views · 465 likes · 122 reposts · 568 bookmarks · 46 replies (as of 2026-12-31) |
+| Original post | 78k views · 465 likes · 122 reposts · 568 bookmarks · 48 replies (as of 2027-01-01) |
 
 ## Output
 

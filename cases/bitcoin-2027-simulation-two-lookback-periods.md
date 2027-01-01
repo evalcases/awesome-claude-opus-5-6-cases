@@ -9,7 +9,7 @@ An animated visualization shows two Bitcoin simulations for 2027 that reach diff
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@ardizor](https://x.com/ardizor) |
-| Original post | 42k views · 23 likes · 2 reposts · 18 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 42k views · 23 likes · 2 reposts · 19 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 

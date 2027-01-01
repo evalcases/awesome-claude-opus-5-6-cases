@@ -9,7 +9,7 @@ Opus 5.6 repaired bumps and color noise in a 3D Gaussian splatting road that had
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@DuckbillStudio](https://x.com/DuckbillStudio) |
-| Original post | 5.5k views · 58 likes · 10 reposts · 16 bookmarks · 2 replies (as of 2026-12-31) |
+| Original post | 5.6k views · 58 likes · 10 reposts · 16 bookmarks · 2 replies (as of 2027-01-01) |
 
 ## Output
 

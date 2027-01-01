@@ -10,7 +10,7 @@ Opus 5.6 built a fighter jet game with three.js, shown flying over water and mou
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@Lionieio](https://x.com/Lionieio) |
-| Original post | 52k views · 458 likes · 129 reposts · 326 bookmarks · 123 replies (as of 2026-12-31) |
+| Original post | 52k views · 458 likes · 129 reposts · 326 bookmarks · 123 replies (as of 2027-01-01) |
 
 ## Output
 

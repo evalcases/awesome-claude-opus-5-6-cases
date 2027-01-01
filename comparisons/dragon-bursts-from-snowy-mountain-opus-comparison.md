@@ -9,7 +9,7 @@ Two models animate the same prompt of a dragon waking inside a snowy mountain an
 | Models | [Claude Opus 4.6](https://www.evalcases.com/models/claude-opus-4-6) vs [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music), [Comparisons](https://www.evalcases.com/categories/comparison) |
 | Author | [@xGremlin](https://x.com/xGremlin) |
-| Original post | 5.1k views · 30 likes · 2 reposts · 2 bookmarks · 1 replies (as of 2026-12-31) |
+| Original post | 5.2k views · 31 likes · 2 reposts · 2 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Prompt
 

@@ -10,7 +10,7 @@ A montage of four browser games made with Opus 5.6 in Claude Code, including a s
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Three.js |
 | Author | [@MrAndy](https://x.com/MrAndy) |
-| Original post | 12k views · 167 likes · 10 reposts · 152 bookmarks · 21 replies (as of 2026-12-31) |
+| Original post | 12k views · 170 likes · 10 reposts · 153 bookmarks · 21 replies (as of 2027-01-01) |
 
 ## Prompt
 
