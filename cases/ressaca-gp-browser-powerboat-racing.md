@@ -9,7 +9,7 @@ A 3D browser powerboat race with competing boats, lap times, and changing water 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@R0qu3R1b31r0](https://x.com/R0qu3R1b31r0) |
-| Original post | 7.7k views · 6 likes · 1 reposts · 4 bookmarks · 0 replies (as of 2026-12-31) |
+| Original post | 29k views · 58 likes · 5 reposts · 21 bookmarks · 1 replies (as of 2027-01-01) |
 
 ## Output
 

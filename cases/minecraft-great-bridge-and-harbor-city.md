@@ -10,7 +10,7 @@ A timelapse shows a Minecraft suspension bridge and a detailed harbor city being
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Minecraft |
 | Author | [@minefinitygg](https://x.com/minefinitygg) |
-| Original post | 3.9k views · 49 likes · 1 reposts · 27 bookmarks · 3 replies (as of 2026-12-31) |
+| Original post | 19k views · 163 likes · 5 reposts · 89 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Prompt
 

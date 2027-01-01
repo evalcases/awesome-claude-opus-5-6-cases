@@ -10,7 +10,7 @@ Two Blender renders show a knight confronting a skeletal dragon, comparing a fin
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Tags | Blender, Python |
 | Author | [@semichenkko](https://x.com/semichenkko) |
-| Original post | 4.8k views · 43 likes · 6 reposts · 68 bookmarks · 5 replies (as of 2026-12-31) |
+| Original post | 67k views · 395 likes · 29 reposts · 620 bookmarks · 11 replies (as of 2027-01-01) |
 
 ## Prompt
 
