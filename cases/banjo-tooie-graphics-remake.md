@@ -9,7 +9,7 @@ A graphics remake of Banjo-Tooie runs on top of the original Nintendo 64 ROM.
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Nick_Locascio](https://x.com/Nick_Locascio) |
-| Original post | 385k views · 2k likes · 173 reposts · 765 bookmarks · 145 replies (as of 2026-12-31) |
+| Original post | 436k views · 2.1k likes · 176 reposts · 808 bookmarks · 151 replies (as of 2027-01-01) |
 
 ## Output
 

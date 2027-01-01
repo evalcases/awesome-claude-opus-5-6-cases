@@ -9,7 +9,7 @@ Three explorable sky-city builds stacked in one video, labeled Astra 6.3 on top,
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [Claude Opus 5.6](../README.md) vs [Claude Sonnet 5.6](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@anshuc](https://x.com/anshuc) |
-| Original post | 20k views · 148 likes · 8 reposts · 62 bookmarks · 13 replies (as of 2026-12-31) |
+| Original post | 22k views · 156 likes · 8 reposts · 64 bookmarks · 12 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

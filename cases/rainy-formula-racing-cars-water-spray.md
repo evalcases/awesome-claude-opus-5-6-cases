@@ -9,7 +9,7 @@ Formula racing cars speed through heavy rain, throwing up water before several c
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@Celes_tine__](https://x.com/Celes_tine__) |
-| Original post | 5.1k views · 218 likes · 28 reposts · 4 bookmarks · 140 replies (as of 2026-12-31) |
+| Original post | 5.2k views · 186 likes · 26 reposts · 4 bookmarks · 140 replies (as of 2027-01-01) |
 
 ## Output
 
