@@ -9,7 +9,7 @@ A science-fiction horror short shows a gigantic dark alien object and creatures 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-fantasy-scifi](https://www.evalcases.com/categories/video-fantasy-scifi) |
 | Author | [@adilinthewild](https://x.com/adilinthewild) |
-| Original post | 697k views · 2.9k likes · 393 reposts · 1.3k bookmarks · 67 replies (as of 2026-12-31) |
+| Original post | 719k views · 3k likes · 399 reposts · 1.3k bookmarks · 68 replies (as of 2027-01-01) |
 
 ## Output
 

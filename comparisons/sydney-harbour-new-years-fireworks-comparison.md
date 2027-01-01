@@ -9,7 +9,7 @@ Three models recreate Sydney Harbour's New Year's Eve fireworks from the same co
 | Models | [Gemini Helium](https://www.evalcases.com/models/gemini-helium) vs [Claude Opus 5.6](../README.md) vs [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [Simulations & effects](https://www.evalcases.com/categories/simulation) |
 | Author | [@arena](https://x.com/arena) |
-| Original post | 13k views · 149 likes · 4 reposts · 18 bookmarks · 29 replies (as of 2026-12-31) |
+| Original post | 36k views · 383 likes · 16 reposts · 53 bookmarks · 50 replies (as of 2027-01-01) |
 
 ## Side-by-side output
 

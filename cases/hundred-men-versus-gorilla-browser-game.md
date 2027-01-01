@@ -9,7 +9,7 @@ A browser game pits one hundred frightened men against a powerful gorilla in a g
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Leo_Elory](https://x.com/Leo_Elory) |
-| Original post | 3.7k views · 65 likes · 13 reposts · 21 bookmarks · 14 replies (as of 2026-12-31) |
+| Original post | 2.9M views · 15k likes · 1k reposts · 4.2k bookmarks · 814 replies (as of 2027-01-01) |
 
 ## Prompt
 

@@ -9,7 +9,7 @@ A red-haired woman speaks and gestures to the camera in a vertical social-media-
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@BrunoF566](https://x.com/BrunoF566) |
-| Original post | 5.4k views · 34 likes · 5 reposts · 52 bookmarks · 4 replies (as of 2026-12-31) |
+| Original post | 5.6k views · 35 likes · 5 reposts · 53 bookmarks · 4 replies (as of 2027-01-01) |
 
 ## Output
 
