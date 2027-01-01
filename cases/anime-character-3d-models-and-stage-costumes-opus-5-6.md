@@ -9,7 +9,7 @@ Opus 5.6 turned more anime characters into 3D models faithful to the original il
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@kiyoshi_shin](https://x.com/kiyoshi_shin) |
-| Original post | 11k views · 116 likes · 15 reposts · 106 bookmarks · 6 replies (as of 2026-12-31) |
+| Original post | 11k views · 116 likes · 15 reposts · 106 bookmarks · 6 replies (as of 2027-01-01) |
 
 ## Output
 

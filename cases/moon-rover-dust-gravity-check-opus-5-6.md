@@ -9,7 +9,7 @@ Claude Opus 5.6 tracks dust from a moon rover wheel and estimates lunar gravity 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Interfaces & web](https://www.evalcases.com/categories/interface) |
 | Author | [@rektbutwiser](https://x.com/rektbutwiser) |
-| Original post | 329k views · 467 likes · 44 reposts · 120 bookmarks · 46 replies (as of 2026-12-31) |
+| Original post | 330k views · 469 likes · 44 reposts · 121 bookmarks · 47 replies (as of 2027-01-01) |
 
 ## Output
 

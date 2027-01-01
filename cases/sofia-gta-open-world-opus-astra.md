@@ -9,7 +9,7 @@ A browser open-world game set in Sofia, where the player can walk, drive, fight,
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@aantonov_](https://x.com/aantonov_) |
-| Original post | 254k views · 2.4k likes · 178 reposts · 1.2k bookmarks · 261 replies (as of 2026-12-31) |
+| Original post | 267k views · 2.4k likes · 181 reposts · 1.2k bookmarks · 263 replies (as of 2027-01-01) |
 
 ## Output
 
