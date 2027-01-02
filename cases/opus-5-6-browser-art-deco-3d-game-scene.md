@@ -9,7 +9,7 @@ Walkable 3D art-deco interior lobby game scene opening directly in the browser w
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Author | [@0xKense1](https://x.com/0xKense1) |
-| Original post | 7.8k views · 75 likes · 6 reposts · 124 bookmarks · 10 replies (as of 2027-01-01) |
+| Original post | 7.9k views · 76 likes · 7 reposts · 125 bookmarks · 10 replies (as of 2027-01-02) |
 
 ## Output
 

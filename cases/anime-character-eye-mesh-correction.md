@@ -9,7 +9,7 @@ A before-and-after demonstration shows corrections to the eye mesh of an anime-s
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@gznnk_](https://x.com/gznnk_) |
-| Original post | 3.2k views · 76 likes · 3 reposts · 99 bookmarks · 1 replies (as of 2027-01-01) |
+| Original post | 25k views · 411 likes · 19 reposts · 656 bookmarks · 3 replies (as of 2027-01-02) |
 
 ## Output
 

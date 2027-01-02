@@ -9,7 +9,7 @@ A year-in-review animation moves through seasonal scenes, an hourglass, and styl
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Unipioneer](https://x.com/Unipioneer) |
-| Original post | 9.1k views · 57 likes · 2 reposts · 6 bookmarks · 17 replies (as of 2027-01-01) |
+| Original post | 9.5k views · 57 likes · 2 reposts · 7 bookmarks · 17 replies (as of 2027-01-02) |
 
 ## Output
 

@@ -10,7 +10,7 @@ A racing game at Suzuka Circuit shows GT500 cars on the grid, a starting-order l
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Tags | Game Engine |
 | Author | [@v9k2r_](https://x.com/v9k2r_) |
-| Original post | 6.5k views · 74 likes · 4 reposts · 13 bookmarks · 1 replies (as of 2027-01-01) |
+| Original post | 6.5k views · 74 likes · 4 reposts · 13 bookmarks · 1 replies (as of 2027-01-02) |
 
 ## Output
 

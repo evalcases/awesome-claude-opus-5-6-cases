@@ -9,7 +9,7 @@ A browser game in which the player fires from a gunship circling above a town to
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@MelihKarakelle](https://x.com/MelihKarakelle) |
-| Original post | 13k views · 84 likes · 5 reposts · 37 bookmarks · 10 replies (as of 2027-01-01) |
+| Original post | 15k views · 86 likes · 5 reposts · 38 bookmarks · 10 replies (as of 2027-01-02) |
 
 ## Output
 

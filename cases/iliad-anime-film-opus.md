@@ -9,7 +9,7 @@ A full anime adaptation of Homer's Iliad, made by giving Claude Opus 5.6 the 24 
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Animation & video](https://www.evalcases.com/categories/animation-music) |
 | Author | [@Cut_Code](https://x.com/Cut_Code) |
-| Original post | 14k views · 174 likes · 24 reposts · 219 bookmarks · 2 replies (as of 2027-01-01) |
+| Original post | 15k views · 176 likes · 25 reposts · 222 bookmarks · 2 replies (as of 2027-01-02) |
 
 ## Output
 

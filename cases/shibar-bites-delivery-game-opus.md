@@ -9,7 +9,7 @@ A browser game where a shiba inu delivers food through a rich neighborhood and t
 | Model | [Claude Opus 5.6](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@YukaHara1019](https://x.com/YukaHara1019) |
-| Original post | 166k views · 112 likes · 4 reposts · 9 bookmarks · 14 replies (as of 2027-01-01) |
+| Original post | 195k views · 115 likes · 4 reposts · 10 bookmarks · 16 replies (as of 2027-01-02) |
 
 ## Output
 
